@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run *)",
+      "Bash(curl -s -A \"Mozilla/5.0\" https://webkik.co.in/ -o /tmp/webkik_live.html -w \"HTTP_STATUS:%{http_code}\\\\n\")",
+      "Read(//tmp/**)",
+      "Bash(npm install *)",
+      "Bash(npx vite *)",
+      "Bash(tee /tmp/vite.log)",
+      "Bash(curl -s -o /dev/null -w \"status: %{http_code}\\\\n\" --max-time 15 \"http://localhost:3000/\")",
+      "Bash(curl -s -o /dev/null -w \"status: %{http_code}\\\\n\" --max-time 20 \"http://localhost:3000/\")",
+      "Bash(curl -sf --max-time 3 http://localhost:3010/)",
+      "Bash(sed -i 's/waitUntil: \"domcontentloaded\", timeout: 20000/waitUntil: \"load\", timeout: 20000/' ./_verify_tmp.mjs)",
+      "Bash(node ./_verify_tmp.mjs)",
+      "Bash(node -e ' *)",
+      "Bash(curl -sf --max-time 3 http://localhost:3000/)",
+      "Bash(curl -s -o /dev/null -w \"status: %{http_code}\\\\n\" --max-time 10 \"http://localhost:3000/\")",
+      "Bash(curl -s -o /dev/null -w \"status: %{http_code}\\\\n\" --max-time 10 -L \"http://localhost:3000/awards\")"
+    ]
+  }
+}

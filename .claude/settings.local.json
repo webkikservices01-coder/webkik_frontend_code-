@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la \"c:\\\\\\\\Users\\\\\\\\Lenovo\\\\\\\\Desktop\\\\\\\\webkik-master\\\\\\\\src\\\\\\\\\")",
+      "Bash(npx tsc *)",
+      "Read(//tmp/**)",
+      "Bash(grep -o \"Choose Your Stack\\\\|Solutions Delivered\\\\|Our Tech Stack\\\\|Recent Projects\\\\|Development Workflow\\\\|Power of Integrations\\\\|Build Digital Solutions\\\\|Mangal Prem UI\" /tmp/wd.html | sort -u *)",
+      "Bash(grep -o '.\\\\{30\\\\}[Ee]rror.\\\\{30\\\\}' /tmp/wd.html | head -10)",
+      "Bash(tail -60 /tmp/dev.log)",
+      "Bash(grep -qE \"Ready in|Local:\" /tmp/dev2.log)",
+      "Bash(grep -o \"<h1[^>]*>.*</h1>\" /tmp/check2_mobile-app-development.html | head -1)",
+      "Bash(grep -iE \"error|fail\" /tmp/dev2.log | grep -v \"ErrorBoundary\\\\|errorStyle\" | head -30)",
+      "Bash(tail -60 /tmp/dev2.log)",
+      "Bash(time curl -s -o /dev/null -w \"STATUS:%{http_code} TIME:%{time_total}s\\\\n\" http://localhost:3000/projects/)",
+      "Bash(tasklist //FI \"IMAGENAME eq node.exe\" //FO TABLE)",
+      "Bash(wmic process *)",
+      "Bash(powershell -NoProfile -Command \"Get-CimInstance Win32_Process -Filter \\\\\"Name='node.exe'\\\\\" | Select-Object ProcessId,CommandLine | Format-List\")",
+      "Bash(powershell -NoProfile -Command \"Stop-Process -Id 8180 -Force -ErrorAction SilentlyContinue; Stop-Process -Id 10772 -Force -ErrorAction SilentlyContinue; Stop-Process -Id 5636 -Force -ErrorAction SilentlyContinue\")",
+      "Bash(curl -s --max-time 30 \"http://localhost:3000/ai-agent-development/\")",
+      "Bash(curl -s --max-time 30 \"http://localhost:3000/ai-video-generation/\")"
+    ]
+  }
+}

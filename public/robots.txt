@@ -1,0 +1,147 @@
+# ==============================================================
+# WEBKIK SERVICES – ROBOTS.TXT
+# Site: https://webkik.co.in/
+# Optimized for: SEO + AEO + GEO (AI Engine Optimization)
+# Last Updated: June 2026
+# ==============================================================
+
+# ✅ STANDARD SEARCH ENGINE CRAWLERS
+
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /?s=
+Disallow: /search/
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Googlebot-Video
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
+# ✅ AI / LLM CRAWLERS – EXPLICITLY WELCOMED (GEO Optimization)
+
+# OpenAI / ChatGPT
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Google Gemini / Bard
+User-agent: Google-Extended
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+# Meta AI
+User-agent: FacebookBot
+Allow: /
+
+# Apple Applebot (Siri / Apple Intelligence)
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Common Crawl (training data foundation for many LLMs)
+User-agent: CCBot
+Allow: /
+
+# You.com
+User-agent: YouBot
+Allow: /
+
+# Cohere
+User-agent: cohere-ai
+Allow: /
+
+# Bytedance
+User-agent: Bytespider
+Allow: /
+
+# Diffbot (AI knowledge graph)
+User-agent: DiffBot
+Allow: /
+
+# ❌ BLOCK BAD BOTS & SCRAPERS
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+User-agent: DataForSeoBot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+User-agent: Mail.RU_Bot
+Disallow: /
+
+# ❌ BLOCK INTERNAL / ADMIN PAGES (All bots)
+
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /?s=
+Disallow: /search/
+Disallow: /cgi-bin/
+Disallow: /tmp/
+Disallow: /checkout/
+Disallow: /cart/
+Disallow: /my-account/
+
+# ✅ SITEMAP LOCATION
+
+Sitemap: https://webkik.co.in/sitemap.xml
+
+# ✅ HOST
+
+Host: https://webkik.co.in

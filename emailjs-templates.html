@@ -1,0 +1,226 @@
+"use client";
+
+import { motion } from "motion/react";
+import { Code, Compass, Rocket, Target } from "lucide-react";
+
+export default function WhoWeAre() {
+  return (
+    <section className="relative py-20 md:py-32 px-4 overflow-hidden bg-gradient-to-b from-neutral-50 to-white dark:from-neutral-950 dark:to-neutral-900">
+      <div className="absolute inset-0 grid grid-cols-12 grid-rows-6 pointer-events-none -z-10">
+        <div className="col-span-full row-start-3 h-[1px] w-full bg-neutral-800 dark:bg-neutral-200 opacity-20 hidden md:block"></div>
+        <div className="col-span-full row-start-5 h-[1px] w-full bg-neutral-800 dark:bg-neutral-200 opacity-20 hidden md:block"></div>
+      </div>
+
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-20"
+        style={{
+          background:
+            "radial-gradient(ellipse 80% 50% at 50% 30%, #E40B53 0%, transparent 70%)",
+          opacity: 0.08,
+        }}
+      />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 -z-20"
+        style={{
+          background:
+            "radial-gradient(ellipse 60% 40% at 80% 70%, #7C3AED 0%, transparent 60%)",
+          opacity: 0.06,
+        }}
+      />
+
+      <motion.div
+        initial={{ opacity: 0, rotate: 0 }}
+        animate={{ opacity: 0.05, rotate: 15 }}
+        transition={{
+          duration: 20,
+          repeat: Number.POSITIVE_INFINITY,
+          repeatType: "reverse",
+        }}
+        className="absolute top-20 right-10 w-32 h-32 border-2 border-red-300 dark:border-red-700 rounded-2xl"
+      />
+      <motion.div
+        initial={{ opacity: 0, scale: 0.8 }}
+        animate={{ opacity: 0.03, scale: 1.2 }}
+        transition={{
+          duration: 15,
+          repeat: Number.POSITIVE_INFINITY,
+          repeatType: "reverse",
+        }}
+        className="absolute bottom-20 left-10 w-24 h-24 bg-gradient-to-br from-purple-400 to-blue-500 rounded-full blur-xl"
+      />
+
+      <div className="max-w-6xl mx-auto">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8 }}
+          viewport={{ once: true }}
+          className="text-center mb-16"
+        >
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-8 text-balance">
+            <span className="bg-gradient-to-r from-neutral-900 via-red-600 to-purple-600 bg-clip-text text-transparent dark:from-neutral-100 dark:via-red-400 dark:to-purple-400">
+              Who Are We?
+            </span>
+          </h2>
+          <div className="max-w-4xl mx-auto space-y-6">
+            <p className="text-lg md:text-xl text-neutral-700 dark:text-neutral-200 leading-relaxed text-pretty">
+              <span className="font-semibold bg-gradient-to-r from-red-600 to-purple-600 bg-clip-text text-transparent">
+                Webkik Services
+              </span>{" "}
+              is a leading agency based in New Delhi, providing inventive and
+              tailored solutions for businesses and startups across diverse
+              sectors. Our expert developers follow a precise strategy to craft
+              unique experiences that align with each brand's individual
+              requirements.
+            </p>
+            <p className="text-lg md:text-xl text-neutral-700 dark:text-neutral-200 leading-relaxed text-pretty">
+              Webkik is a full-service agency helping companies scale and become
+              category leaders. We are passionate about user experience and
+              specialize in creating signature experiences through high-end
+              design and development. Our team thrives on solving complex
+              digital challenges, powered by the belief that creative thinking,
+              advanced technology, and data are the true drivers of success at
+              scale.
+            </p>
+          </div>
+        </motion.div>
+
+        {/* Why Great Design Matters */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.2 }}
+          viewport={{ once: true }}
+          className="text-center mb-20"
+        >
+          <h3 className="text-2xl md:text-3xl font-bold mb-4 text-balance">
+            <span className="text-neutral-900 dark:text-neutral-100">Why </span>
+            <span className="bg-gradient-to-r from-red-600 to-purple-600 bg-clip-text text-transparent">
+              Great Design
+            </span>
+            <span className="text-neutral-900 dark:text-neutral-100">
+              {" "}
+              Matters
+            </span>
+          </h3>
+          <p className="text-lg md:text-xl text-neutral-700 dark:text-neutral-200 max-w-3xl mx-auto leading-relaxed text-pretty">
+            Our pursuit of the perfect blend of data and creativity enables
+            brands to unlock their true business potential.
+          </p>
+        </motion.div>
+
+        {/* Services Grid */}
+        <div className="grid md:grid-cols-2 gap-8 mb-20">
+          {/* Web Development Card */}
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, delay: 0.3 }}
+            viewport={{ once: true }}
+            className="group relative bg-white/80 dark:bg-neutral-900/80 backdrop-blur-sm rounded-2xl p-8 border border-neutral-200/50 dark:border-neutral-800/50 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-1"
+          >
+            <div className="absolute inset-0 bg-gradient-to-r from-red-500/10 to-purple-600/10 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+
+            <div className="relative z-10">
+              <div className="flex items-center gap-3 mb-6">
+                <div className="p-3 bg-gradient-to-r from-red-500 to-purple-600 rounded-xl shadow-lg">
+                  <Code className="w-6 h-6 text-white" />
+                </div>
+                <h3 className="text-2xl font-bold text-neutral-900 dark:text-neutral-100">
+                  Web Development
+                </h3>
+              </div>
+              <p className="text-neutral-700 dark:text-neutral-200 mb-6 leading-relaxed">
+                We craft active and engaging websites for businesses and brands.
+                Webkik is a complete e-commerce developer and platform builder.
+              </p>
+              <div className="bg-gradient-to-r from-red-50/80 to-purple-50/80 dark:from-red-950/30 dark:to-purple-950/30 backdrop-blur-sm rounded-xl p-6 border border-red-100/50 dark:border-red-900/30">
+                <h4 className="font-bold text-neutral-900 dark:text-neutral-100 mb-3 text-balance">
+                  <span className="bg-gradient-to-r from-red-600 to-purple-600 bg-clip-text text-transparent">
+                    Professional Integrated Website Solutions
+                  </span>{" "}
+                  – Built for Speed
+                </h4>
+                <p className="text-neutral-700 dark:text-neutral-200 leading-relaxed text-pretty">
+                  Experience lightning-fast, seamless websites and eCommerce
+                  stores designed to boost conversion rates and reduce
+                  acquisition costs. Stay ahead of the curve with our
+                  ultra-responsive platforms. Don't let delays hold you back.
+                </p>
+              </div>
+            </div>
+          </motion.div>
+
+          <motion.div
+            initial={{ opacity: 0, x: 30 }}
+            whileInView={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.8, delay: 0.4 }}
+            viewport={{ once: true }}
+            className="group relative bg-white/80 dark:bg-neutral-900/80 backdrop-blur-sm rounded-2xl p-8 border border-neutral-200/50 dark:border-neutral-800/50 shadow-lg hover:shadow-2xl transition-all duration-500 hover:-translate-y-1"
+          >
+            <div className="absolute inset-0 bg-gradient-to-r from-blue-500/10 to-cyan-600/10 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+
+            <div className="relative z-10">
+              <div className="flex items-center gap-3 mb-6">
+                <div className="p-3 bg-gradient-to-r from-blue-500 to-cyan-600 rounded-xl shadow-lg">
+                  <Rocket className="w-6 h-6 text-white" />
+                </div>
+                <h3 className="text-2xl font-bold text-neutral-900 dark:text-neutral-100 text-balance">
+                  Unleashing Potential. Creating Impressions.
+                </h3>
+              </div>
+              <p className="text-neutral-700 dark:text-neutral-200 leading-relaxed text-pretty">
+                We are a marketing agency, a collective of initiators ready to
+                tackle your brand's challenges. We help brands break free from
+                the ordinary and co-create strategies to achieve shared goals.
+                Our mission is to empower brands to own their space and continue
+                growing.
+              </p>
+            </div>
+          </motion.div>
+        </div>
+
+        {/* Final CTA Section */}
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.5 }}
+          viewport={{ once: true }}
+          className="relative text-center bg-gradient-to-br from-red-50/80 via-purple-50/60 to-blue-50/80 dark:from-red-950/30 dark:via-purple-950/20 dark:to-blue-950/30 backdrop-blur-sm rounded-3xl p-12 md:p-16 border border-red-100/50 dark:border-red-900/30 shadow-xl"
+        >
+          <div className="absolute inset-0 bg-gradient-to-r from-red-500/5 to-purple-500/5 rounded-3xl animate-pulse" />
+
+          <div className="relative z-10">
+            <div className="flex justify-center mb-6">
+              <div className="p-4 bg-gradient-to-r from-red-500 to-purple-600 rounded-2xl shadow-lg">
+                <Compass className="w-8 h-8 text-white" />
+              </div>
+            </div>
+            <h3 className="text-3xl md:text-4xl font-bold mb-6 text-balance">
+              <span className="bg-gradient-to-r from-neutral-900 via-red-600 to-purple-600 bg-clip-text text-transparent dark:from-neutral-100 dark:via-red-400 dark:to-purple-400">
+                Engage, Elevate, and Thrive Together
+              </span>
+            </h3>
+            <p className="text-lg md:text-xl text-neutral-700 dark:text-neutral-200 max-w-3xl mx-auto leading-relaxed text-pretty">
+              Discover the power of engaging and authentic content that not only
+              captures your audience's attention but also guides them through a
+              transformative journey filled with value and impact.
+            </p>
+          </div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
+isme jo 2 card h usko 3 card me cnge krna h Development 
+- Web Development 
+- ⁠Mobile app development 
+- ⁠Full Stack Development                Design 
+Ui & Ux Design
+Web/ Mobile app Design 
+Graphic Design                 Marketing 
+Social Media Marketing 
+Performance Marketing 
+Search Engine Optimization
