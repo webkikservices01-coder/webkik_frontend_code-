@@ -26,7 +26,7 @@ const data: ServicePageData = {
         id: "core",
         label: "Core Capabilities",
         cards: [
-          { icon: Bot, iconColor: "text-[#EA0B60]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Custom LLM Training", description: "Fine-tuned on your docs, tone and product knowledge." },
+          { icon: Bot, iconColor: "text-[#E30A5C]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Custom LLM Training", description: "Fine-tuned on your docs, tone and product knowledge." },
           { icon: Wrench, iconColor: "text-blue-500", iconBg: "bg-blue-50 dark:bg-blue-500/10", title: "Tool Calling", description: "Bots that take actions — book, refund, update CRM." },
           { icon: ShieldCheck, iconColor: "text-purple-500", iconBg: "bg-purple-50 dark:bg-purple-500/10", title: "Enterprise Security", description: "SOC2-ready architecture, encryption, private deployments." },
           { icon: Globe, iconColor: "text-green-500", iconBg: "bg-green-50 dark:bg-green-500/10", title: "Multilingual", description: "Native support for 50+ languages out of the box." },
@@ -39,7 +39,7 @@ const data: ServicePageData = {
           { icon: Plug, iconColor: "text-orange-500", iconBg: "bg-orange-50 dark:bg-orange-500/10", title: "100+ Integrations", description: "Slack, HubSpot, Zendesk, Shopify, WhatsApp & more." },
           { icon: BarChart4, iconColor: "text-yellow-500", iconBg: "bg-yellow-50 dark:bg-yellow-500/10", title: "Analytics Dashboard", description: "Track intent, satisfaction, deflection and ROI." },
           { icon: Layers, iconColor: "text-cyan-500", iconBg: "bg-cyan-50 dark:bg-cyan-500/10", title: "Omnichannel", description: "Web, mobile, voice, social — one brain, many surfaces." },
-          { icon: Clock, iconColor: "text-[#EA0B60]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "24/7 Availability", description: "Always on, instant responses, infinite scale." },
+          { icon: Clock, iconColor: "text-[#E30A5C]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "24/7 Availability", description: "Always on, instant responses, infinite scale." },
         ],
       },
     ],

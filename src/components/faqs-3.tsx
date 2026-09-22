@@ -224,14 +224,14 @@ export default function FAQsThree() {
   ];
 
   return (
-    <section className="bg-transparent dark:bg-background font-mono py-12 lg:py-16">
+    <section className="bg-transparent dark:bg-background font-sans py-12 lg:py-16">
       <div className="mx-auto max-w-7xl px-4 md:px-6">
         <div className="flex flex-col gap-10 lg:flex-row lg:gap-16 items-start">
 
           {/* Left Side: Heading (Sticky on Desktop) */}
           <div className="w-full lg:w-1/3 lg:sticky lg:top-24">
             <div className="lg:pr-4 text-center lg:text-left">
-              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#EA0B60] tracking-tight">
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#E30A5C] tracking-tight">
                 Frequently Asked Questions
               </h2>
               <p className="text-neutral-600 dark:text-neutral-400 mt-4 lg:mt-6 text-sm lg:text-base leading-relaxed max-w-2xl mx-auto lg:mx-0">
@@ -245,7 +245,7 @@ export default function FAQsThree() {
                   Contact our{" "}
                   <Link
                     href="/contact"
-                    className="text-[#EA0B60] font-bold hover:underline transition-all"
+                    className="text-[#E30A5C] font-bold hover:underline transition-all"
                   >
                     support team.
                   </Link>
@@ -267,7 +267,7 @@ export default function FAQsThree() {
                     className={cn(
                       "px-5 py-2.5 lg:px-6 lg:py-3 rounded-xl text-sm lg:text-base font-bold transition-all duration-300 border",
                       activeTab === tab.id
-                        ? "bg-[#EA0B60] text-white border-[#EA0B60] shadow-lg"
+                        ? "bg-[#E30A5C] text-white border-[#E30A5C] shadow-lg"
                         : "bg-white dark:bg-neutral-900 text-neutral-600 dark:text-neutral-400 border-neutral-200 dark:border-neutral-800 hover:border-neutral-300 dark:hover:border-neutral-700 hover:bg-neutral-50 dark:hover:bg-neutral-800"
                     )}
                   >
@@ -285,12 +285,12 @@ export default function FAQsThree() {
                   value={item.id}
                   className="bg-white dark:bg-neutral-900 shadow-sm rounded-2xl border border-neutral-200 dark:border-neutral-800 overflow-hidden transition-all hover:shadow-md"
                 >
-                  <AccordionTrigger className="cursor-pointer items-center p-3 lg:px-4 lg:py-3 hover:no-underline data-[state=open]:text-[#EA0B60] transition-all group">
+                  <AccordionTrigger className="cursor-pointer items-center p-3 lg:px-4 lg:py-3 hover:no-underline data-[state=open]:text-[#E30A5C] transition-all group">
                     <div className="flex items-center gap-3 lg:gap-5 text-left w-full">
                       {/* Icon Box */}
                       <div className={cn(
                         "flex size-10 lg:size-12 shrink-0 items-center justify-center rounded-lg lg:rounded-xl bg-neutral-100 dark:bg-neutral-800 text-neutral-500 transition-colors duration-300",
-                        "group-data-[state=open]:bg-[#EA0B60] group-data-[state=open]:text-white"
+                        "group-data-[state=open]:bg-[#E30A5C] group-data-[state=open]:text-white"
                       )}>
                         <DynamicIcon
                           name={item.icon}

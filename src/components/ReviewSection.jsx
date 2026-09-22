@@ -132,16 +132,16 @@
 //                     }}
 //                   >
 //                     {/* Review Text */}
-//                     <p className="text-white text-[15px] font-mono leading-relaxed mb-6">
+//                     <p className="text-white text-[15px] font-sans leading-relaxed mb-6">
 //                       "{item.review}"
 //                     </p>
 
 //                     {/* Client Info */}
 //                     <div className="mt-auto pt-4 border-t border-white/20">
-//                       <h4 className="text-white text-lg font-bold font-mono tracking-wide">
+//                       <h4 className="text-white text-lg font-bold font-sans tracking-wide">
 //                         {item.client}
 //                       </h4>
-//                       <p className="text-white/80 text-xs font-mono uppercase tracking-wider mt-1">
+//                       <p className="text-white/80 text-xs font-sans uppercase tracking-wider mt-1">
 //                         {item.via}
 //                       </p>
 //                     </div>
@@ -321,13 +321,13 @@ export default function ReviewsSection() {
   );
 
   return (
-    <section className=" relative z-10 overflow-hidden bg-transparent font-mono">
+    <section className=" relative z-10 overflow-hidden bg-transparent font-sans">
       
       <div className="container mx-auto px-4 md:px-8 relative z-10">
         
         <div className="text-center mb-10">
           <h2 className="text-3xl md:text-4xl font-bold mb-3 text-neutral-900 dark:text-white">
-            Client <span className="text-[#EA0B60]">Stories</span>
+            Client <span className="text-[#E30A5C]">Stories</span>
           </h2>
           <p className="text-sm md:text-base text-neutral-500 dark:text-neutral-400 max-w-xl mx-auto">
             Real feedback from people who trust Webkik.
@@ -345,13 +345,13 @@ export default function ReviewsSection() {
             {reviewsData.list.map((item, index) => (
               <CarouselItem key={index} className="pl-4 md:basis-1/2 lg:basis-1/3">
                 
-                <div className="h-full bg-white dark:bg-neutral-900/80 border border-neutral-200 dark:border-neutral-800 p-6 rounded-xl shadow-sm hover:shadow-md hover:border-[#EA0B60]/30 transition-all duration-300 flex flex-col relative group backdrop-blur-sm">
+                <div className="h-full bg-white dark:bg-neutral-900/80 border border-neutral-200 dark:border-neutral-800 p-6 rounded-xl shadow-sm hover:shadow-md hover:border-[#E30A5C]/30 transition-all duration-300 flex flex-col relative group backdrop-blur-sm">
                   
-                  <Quote className="absolute top-5 right-5 w-8 h-8 text-neutral-100 dark:text-neutral-800 group-hover:text-[#EA0B60]/10 transition-colors" />
+                  <Quote className="absolute top-5 right-5 w-8 h-8 text-neutral-100 dark:text-neutral-800 group-hover:text-[#E30A5C]/10 transition-colors" />
 
                   <div className="flex gap-0.5 mb-4">
                     {[...Array(5)].map((_, i) => (
-                      <Star key={i} size={14} fill="#EA0B60" className="text-[#EA0B60]" />
+                      <Star key={i} size={14} fill="#E30A5C" className="text-[#E30A5C]" />
                     ))}
                   </div>
 
@@ -364,10 +364,10 @@ export default function ReviewsSection() {
                       <User size={18} />
                     </div>
                     <div>
-                      <h4 className="font-bold text-neutral-900 dark:text-white text-sm">
+                      <p className="font-bold text-neutral-900 dark:text-white text-sm">
                         {item.client}
-                      </h4>
-                      <p className="text-[10px] text-[#EA0B60] font-bold uppercase tracking-wider">
+                      </p>
+                      <p className="text-[10px] text-[#E30A5C] font-bold uppercase tracking-wider">
                         {item.via}
                       </p>
                     </div>

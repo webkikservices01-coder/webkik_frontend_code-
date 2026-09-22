@@ -1,0 +1,2965 @@
+{
+  "/": [
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "alternateName": "Webkik",
+      "url": "https://webkik.co.in/",
+      "description": "Webkik Services is a New Delhi-based digital agency, founded in 2015, offering web design, web and mobile app development, UI/UX, branding, SEO, performance marketing and AI development for startups and businesses.",
+      "foundingDate": "2015",
+      "founder": {
+        "@id": "https://webkik.co.in/#founder"
+      },
+      "telephone": "+91-9953800015",
+      "email": "hello@webkik.co.in",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Second Floor, WZ-52, Near Pillar No. 432, Tagore Garden",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "postalCode": "110027",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+91-9953800015",
+        "email": "hello@webkik.co.in",
+        "areaServed": [
+          "IN",
+          "US"
+        ],
+        "availableLanguage": [
+          "English",
+          "Hindi"
+        ]
+      },
+      "knowsAbout": [
+        "Web Design",
+        "Web Development",
+        "Mobile App Development",
+        "UI/UX Design",
+        "Branding",
+        "Search Engine Optimization",
+        "Answer Engine Optimization",
+        "Generative Engine Optimization",
+        "Performance Marketing",
+        "Social Media Marketing",
+        "AI Chatbot Development",
+        "AI Agent Development"
+      ],
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/#webpage",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services | Web Design, Development & Digital Marketing Agency in New Delhi",
+      "description": "Webkik Services helps startups and businesses grow with web design, app development, branding, SEO and AI solutions.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://webkik.co.in/#founder",
+      "name": "Shubham Khurana",
+      "jobTitle": "Founder & Director",
+      "worksFor": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/shubham-webkik"
+      ]
+    }
+  ],
+  "/about-us": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://webkik.co.in/about-us/#webpage",
+      "url": "https://webkik.co.in/about-us/",
+      "name": "About Webkik Services",
+      "description": "Learn about Webkik Services, a New Delhi digital agency founded in 2015 by Shubham Khurana.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/about-us/#breadcrumb"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "alternateName": "Webkik",
+      "url": "https://webkik.co.in/",
+      "description": "Webkik Services is a New Delhi-based digital agency, founded in 2015, offering web design, web and mobile app development, UI/UX, branding, SEO, performance marketing and AI development for startups and businesses.",
+      "foundingDate": "2015",
+      "founder": {
+        "@id": "https://webkik.co.in/#founder"
+      },
+      "telephone": "+91-9953800015",
+      "email": "hello@webkik.co.in",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Second Floor, WZ-52, Near Pillar No. 432, Tagore Garden",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "postalCode": "110027",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+91-9953800015",
+        "email": "hello@webkik.co.in",
+        "areaServed": [
+          "IN",
+          "US"
+        ],
+        "availableLanguage": [
+          "English",
+          "Hindi"
+        ]
+      },
+      "knowsAbout": [
+        "Web Design",
+        "Web Development",
+        "Mobile App Development",
+        "UI/UX Design",
+        "Branding",
+        "Search Engine Optimization",
+        "Answer Engine Optimization",
+        "Generative Engine Optimization",
+        "Performance Marketing",
+        "Social Media Marketing",
+        "AI Chatbot Development",
+        "AI Agent Development"
+      ],
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://webkik.co.in/#founder",
+      "name": "Shubham Khurana",
+      "jobTitle": "Founder & Director",
+      "worksFor": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/shubham-webkik"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/about-us/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About Us",
+          "item": "https://webkik.co.in/about-us/"
+        }
+      ]
+    }
+  ],
+  "/companyprofile": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://webkik.co.in/companyprofile/#webpage",
+      "url": "https://webkik.co.in/companyprofile/",
+      "name": "Webkik Services Company Profile",
+      "description": "Company profile of Webkik Services covering capabilities, industries served, process and leadership.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/companyprofile/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/companyprofile/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Company Profile",
+          "item": "https://webkik.co.in/companyprofile/"
+        }
+      ]
+    }
+  ],
+  "/projects": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://webkik.co.in/projects/#webpage",
+      "url": "https://webkik.co.in/projects/",
+      "name": "Our Projects | Webkik Services Portfolio",
+      "description": "Portfolio of websites, mobile apps, branding and marketing projects delivered by Webkik Services.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/projects/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/projects/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Projects",
+          "item": "https://webkik.co.in/projects/"
+        }
+      ]
+    }
+  ],
+  "/contact": [
+    {
+      "@type": "ContactPage",
+      "@id": "https://webkik.co.in/contact/#webpage",
+      "url": "https://webkik.co.in/contact/",
+      "name": "Contact Webkik Services",
+      "description": "Contact Webkik Services in New Delhi for web design, app development, SEO and digital marketing enquiries.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/contact/#breadcrumb"
+      }
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "alternateName": "Webkik",
+      "url": "https://webkik.co.in/",
+      "description": "Webkik Services is a New Delhi-based digital agency, founded in 2015, offering web design, web and mobile app development, UI/UX, branding, SEO, performance marketing and AI development for startups and businesses.",
+      "foundingDate": "2015",
+      "founder": {
+        "@id": "https://webkik.co.in/#founder"
+      },
+      "telephone": "+91-9953800015",
+      "email": "hello@webkik.co.in",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Second Floor, WZ-52, Near Pillar No. 432, Tagore Garden",
+        "addressLocality": "New Delhi",
+        "addressRegion": "Delhi",
+        "postalCode": "110027",
+        "addressCountry": "IN"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "telephone": "+91-9953800015",
+        "email": "hello@webkik.co.in",
+        "areaServed": [
+          "IN",
+          "US"
+        ],
+        "availableLanguage": [
+          "English",
+          "Hindi"
+        ]
+      },
+      "knowsAbout": [
+        "Web Design",
+        "Web Development",
+        "Mobile App Development",
+        "UI/UX Design",
+        "Branding",
+        "Search Engine Optimization",
+        "Answer Engine Optimization",
+        "Generative Engine Optimization",
+        "Performance Marketing",
+        "Social Media Marketing",
+        "AI Chatbot Development",
+        "AI Agent Development"
+      ],
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "https://webkik.co.in/#founder",
+      "name": "Shubham Khurana",
+      "jobTitle": "Founder & Director",
+      "worksFor": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/in/shubham-webkik"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/contact/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Contact",
+          "item": "https://webkik.co.in/contact/"
+        }
+      ]
+    }
+  ],
+  "/career-page": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/career-page/#webpage",
+      "url": "https://webkik.co.in/career-page/",
+      "name": "Careers at Webkik Services",
+      "description": "Explore career opportunities in design, development and digital marketing at Webkik Services, New Delhi.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/career-page/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/career-page/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Careers",
+          "item": "https://webkik.co.in/career-page/"
+        }
+      ]
+    }
+  ],
+  "/native-app-development": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/native-app-development/#webpage",
+      "url": "https://webkik.co.in/native-app-development/",
+      "name": "Native App Development Services in New Delhi | Webkik Services",
+      "description": "Custom native iOS and Android app development using Swift and Kotlin for maximum performance, security and device-level integration.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/native-app-development/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/native-app-development/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/native-app-development/#service",
+      "name": "Native App Development",
+      "serviceType": "Mobile Application Development",
+      "category": "Development",
+      "description": "Custom native iOS and Android app development using Swift and Kotlin for maximum performance, security and device-level integration.",
+      "url": "https://webkik.co.in/native-app-development/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Native App Development Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "iOS App Development (Swift)"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Android App Development (Kotlin)"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "App Store & Play Store Deployment"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "App Maintenance & Support"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/native-app-development/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Native App Development",
+          "item": "https://webkik.co.in/native-app-development/"
+        }
+      ]
+    }
+  ],
+  "/hybrid-app-development": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/hybrid-app-development/#webpage",
+      "url": "https://webkik.co.in/hybrid-app-development/",
+      "name": "Hybrid App Development Services in New Delhi | Webkik Services",
+      "description": "Cross-platform hybrid app development with Flutter and React Native to launch on iOS and Android from a single codebase, faster and at lower cost.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/hybrid-app-development/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/hybrid-app-development/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/hybrid-app-development/#service",
+      "name": "Hybrid App Development",
+      "serviceType": "Cross-Platform Mobile App Development",
+      "category": "Development",
+      "description": "Cross-platform hybrid app development with Flutter and React Native to launch on iOS and Android from a single codebase, faster and at lower cost.",
+      "url": "https://webkik.co.in/hybrid-app-development/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Hybrid App Development Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Flutter App Development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "React Native App Development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "MVP Development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "App Store & Play Store Deployment"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/hybrid-app-development/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Hybrid App Development",
+          "item": "https://webkik.co.in/hybrid-app-development/"
+        }
+      ]
+    }
+  ],
+  "/mobile-development": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/mobile-development/#webpage",
+      "url": "https://webkik.co.in/mobile-development/",
+      "name": "Mobile Development Services in New Delhi | Webkik Services",
+      "description": "End-to-end mobile development services covering strategy, UI/UX, native and cross-platform builds, backend APIs, testing and launch.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/mobile-development/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/mobile-development/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/mobile-development/#service",
+      "name": "Mobile Development",
+      "serviceType": "Mobile Application Development",
+      "category": "Development",
+      "description": "End-to-end mobile development services covering strategy, UI/UX, native and cross-platform builds, backend APIs, testing and launch.",
+      "url": "https://webkik.co.in/mobile-development/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Mobile Development Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Mobile App Strategy"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Native & Hybrid Development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Backend & API Development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "QA Testing & Launch"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/mobile-development/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mobile Development",
+          "item": "https://webkik.co.in/mobile-development/"
+        }
+      ]
+    }
+  ],
+  "/ui-ux-design": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/ui-ux-design/#webpage",
+      "url": "https://webkik.co.in/ui-ux-design/",
+      "name": "UI/UX Design Services in New Delhi | Webkik Services",
+      "description": "Research-led UI/UX design for websites, web apps and mobile apps, including wireframes, prototypes, design systems and usability testing.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/ui-ux-design/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/ui-ux-design/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/ui-ux-design/#service",
+      "name": "UI/UX Design",
+      "serviceType": "User Interface and User Experience Design",
+      "category": "Design",
+      "description": "Research-led UI/UX design for websites, web apps and mobile apps, including wireframes, prototypes, design systems and usability testing.",
+      "url": "https://webkik.co.in/ui-ux-design/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "UI/UX Design Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "User Research"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Wireframing & Prototyping"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Design Systems"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Usability Testing"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/ui-ux-design/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "UI/UX Design",
+          "item": "https://webkik.co.in/ui-ux-design/"
+        }
+      ]
+    }
+  ],
+  "/web-mobile-design": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/web-mobile-design/#webpage",
+      "url": "https://webkik.co.in/web-mobile-design/",
+      "name": "Web & Mobile Design Services in New Delhi | Webkik Services",
+      "description": "Responsive website and mobile app design that combines brand-aligned visuals with conversion-focused user journeys.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/web-mobile-design/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/web-mobile-design/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/web-mobile-design/#service",
+      "name": "Web & Mobile Design",
+      "serviceType": "Website and Mobile App Design",
+      "category": "Design",
+      "description": "Responsive website and mobile app design that combines brand-aligned visuals with conversion-focused user journeys.",
+      "url": "https://webkik.co.in/web-mobile-design/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Web & Mobile Design Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Responsive Website Design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Mobile App Screen Design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Landing Page Design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Design Handoff for Developers"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/web-mobile-design/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Web & Mobile Design",
+          "item": "https://webkik.co.in/web-mobile-design/"
+        }
+      ]
+    }
+  ],
+  "/branding": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/branding/#webpage",
+      "url": "https://webkik.co.in/branding/",
+      "name": "Branding Services in New Delhi | Webkik Services",
+      "description": "Brand strategy and identity design including brand positioning, logo, colour palette, typography, brand guidelines and collateral.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/branding/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/branding/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/branding/#service",
+      "name": "Branding",
+      "serviceType": "Brand Identity Design",
+      "category": "Design",
+      "description": "Brand strategy and identity design including brand positioning, logo, colour palette, typography, brand guidelines and collateral.",
+      "url": "https://webkik.co.in/branding/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Branding Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Brand Strategy & Positioning"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Visual Identity Design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Brand Guidelines"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Marketing Collateral"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/branding/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Branding",
+          "item": "https://webkik.co.in/branding/"
+        }
+      ]
+    }
+  ],
+  "/logo-design": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/logo-design/#webpage",
+      "url": "https://webkik.co.in/logo-design/",
+      "name": "Logo Design Services in New Delhi | Webkik Services",
+      "description": "Custom, memorable logo design with multiple concepts, revisions and final files in all formats for print and digital use.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/logo-design/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/logo-design/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/logo-design/#service",
+      "name": "Logo Design",
+      "serviceType": "Logo Design",
+      "category": "Design",
+      "description": "Custom, memorable logo design with multiple concepts, revisions and final files in all formats for print and digital use.",
+      "url": "https://webkik.co.in/logo-design/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Logo Design Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom Logo Concepts"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Logo Revisions"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Vector Source Files"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Logo Usage Guide"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/logo-design/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Logo Design",
+          "item": "https://webkik.co.in/logo-design/"
+        }
+      ]
+    }
+  ],
+  "/creative-motion-graphic": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/creative-motion-graphic/#webpage",
+      "url": "https://webkik.co.in/creative-motion-graphic/",
+      "name": "Creative Motion Graphics Services in New Delhi | Webkik Services",
+      "description": "Creative motion graphics and animated videos for brand explainers, social media ads, product promos and logo animations.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/creative-motion-graphic/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/creative-motion-graphic/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/creative-motion-graphic/#service",
+      "name": "Creative Motion Graphics",
+      "serviceType": "Motion Graphics Design",
+      "category": "Design",
+      "description": "Creative motion graphics and animated videos for brand explainers, social media ads, product promos and logo animations.",
+      "url": "https://webkik.co.in/creative-motion-graphic/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Creative Motion Graphics Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Explainer Videos"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Logo Animation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Social Media Motion Ads"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Product Promo Videos"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/creative-motion-graphic/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Creative Motion Graphics",
+          "item": "https://webkik.co.in/creative-motion-graphic/"
+        }
+      ]
+    }
+  ],
+  "/ai-video-generation": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/ai-video-generation/#webpage",
+      "url": "https://webkik.co.in/ai-video-generation/",
+      "name": "AI Video Generation Services in New Delhi | Webkik Services",
+      "description": "AI-powered video generation for ads, reels, product showcases and avatar-led videos, produced faster and at a fraction of traditional shoot costs.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/ai-video-generation/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/ai-video-generation/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/ai-video-generation/#service",
+      "name": "AI Video Generation",
+      "serviceType": "AI Video Production",
+      "category": "AI",
+      "description": "AI-powered video generation for ads, reels, product showcases and avatar-led videos, produced faster and at a fraction of traditional shoot costs.",
+      "url": "https://webkik.co.in/ai-video-generation/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "AI Video Generation Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI Ad Creatives"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI Avatar Videos"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Product Showcase Videos"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Short-form Reels"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/ai-video-generation/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI Video Generation",
+          "item": "https://webkik.co.in/ai-video-generation/"
+        }
+      ]
+    }
+  ],
+  "/ai-video-illustrations": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/ai-video-illustrations/#webpage",
+      "url": "https://webkik.co.in/ai-video-illustrations/",
+      "name": "AI Video Illustrations Services in New Delhi | Webkik Services",
+      "description": "AI-assisted illustrations and illustrated animated videos for storytelling, explainers, social content and brand campaigns.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/ai-video-illustrations/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/ai-video-illustrations/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/ai-video-illustrations/#service",
+      "name": "AI Video Illustrations",
+      "serviceType": "AI Illustration and Animation",
+      "category": "AI",
+      "description": "AI-assisted illustrations and illustrated animated videos for storytelling, explainers, social content and brand campaigns.",
+      "url": "https://webkik.co.in/ai-video-illustrations/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "AI Video Illustrations Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI Illustrations"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Illustrated Explainer Videos"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Storyboards"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Social Media Visuals"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/ai-video-illustrations/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI Video Illustrations",
+          "item": "https://webkik.co.in/ai-video-illustrations/"
+        }
+      ]
+    }
+  ],
+  "/web-development": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/web-development/#webpage",
+      "url": "https://webkik.co.in/web-development/",
+      "name": "Web Development Services in New Delhi | Webkik Services",
+      "description": "Custom website development on WordPress, Shopify and modern frameworks with fast, secure, SEO-ready and scalable code.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/web-development/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/web-development/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/web-development/#service",
+      "name": "Web Development",
+      "serviceType": "Website Development",
+      "category": "Development",
+      "description": "Custom website development on WordPress, Shopify and modern frameworks with fast, secure, SEO-ready and scalable code.",
+      "url": "https://webkik.co.in/web-development/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Web Development Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "WordPress Development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Shopify Development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom Web Applications"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Website Maintenance"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/web-development/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Web Development",
+          "item": "https://webkik.co.in/web-development/"
+        }
+      ]
+    }
+  ],
+  "/mobile-app-development": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/mobile-app-development/#webpage",
+      "url": "https://webkik.co.in/mobile-app-development/",
+      "name": "Mobile App Development Services in New Delhi | Webkik Services",
+      "description": "Mobile app development for iOS and Android, from MVP to enterprise-grade apps, including UI/UX, backend, integrations and launch.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/mobile-app-development/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/mobile-app-development/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/mobile-app-development/#service",
+      "name": "Mobile App Development",
+      "serviceType": "Mobile Application Development",
+      "category": "Development",
+      "description": "Mobile app development for iOS and Android, from MVP to enterprise-grade apps, including UI/UX, backend, integrations and launch.",
+      "url": "https://webkik.co.in/mobile-app-development/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Mobile App Development Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "iOS App Development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Android App Development"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Cross-Platform Apps"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "App Maintenance"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/mobile-app-development/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Mobile App Development",
+          "item": "https://webkik.co.in/mobile-app-development/"
+        }
+      ]
+    }
+  ],
+  "/full-stack-development": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/full-stack-development/#webpage",
+      "url": "https://webkik.co.in/full-stack-development/",
+      "name": "Full Stack Development Services in New Delhi | Webkik Services",
+      "description": "Full stack development covering frontend, backend, databases, APIs, cloud deployment and DevOps for scalable web applications and SaaS products.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/full-stack-development/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/full-stack-development/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/full-stack-development/#service",
+      "name": "Full Stack Development",
+      "serviceType": "Full Stack Web Development",
+      "category": "Development",
+      "description": "Full stack development covering frontend, backend, databases, APIs, cloud deployment and DevOps for scalable web applications and SaaS products.",
+      "url": "https://webkik.co.in/full-stack-development/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Full Stack Development Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Frontend Development (React, Next.js)"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Backend Development (Node.js, Laravel)"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Database & API Design"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Cloud Deployment"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/full-stack-development/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Full Stack Development",
+          "item": "https://webkik.co.in/full-stack-development/"
+        }
+      ]
+    }
+  ],
+  "/performance-marketing": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/performance-marketing/#webpage",
+      "url": "https://webkik.co.in/performance-marketing/",
+      "name": "Performance Marketing Services in New Delhi | Webkik Services",
+      "description": "ROI-focused performance marketing across Google Ads and Meta Ads with conversion tracking, funnel optimisation and transparent reporting.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/performance-marketing/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/performance-marketing/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/performance-marketing/#service",
+      "name": "Performance Marketing",
+      "serviceType": "Performance Marketing",
+      "category": "Marketing",
+      "description": "ROI-focused performance marketing across Google Ads and Meta Ads with conversion tracking, funnel optimisation and transparent reporting.",
+      "url": "https://webkik.co.in/performance-marketing/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Performance Marketing Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Google Ads Management"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Meta (Facebook & Instagram) Ads"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Conversion Tracking Setup"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Landing Page & Funnel Optimisation"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/performance-marketing/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Performance Marketing",
+          "item": "https://webkik.co.in/performance-marketing/"
+        }
+      ]
+    }
+  ],
+  "/seo": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/seo/#webpage",
+      "url": "https://webkik.co.in/seo/",
+      "name": "SEO Services Services in New Delhi | Webkik Services",
+      "description": "SEO, AEO and GEO services to rank on Google and appear in AI answers from ChatGPT, Gemini and Perplexity through technical, on-page, content and local SEO.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/seo/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/seo/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/seo/#service",
+      "name": "SEO Services",
+      "serviceType": "Search Engine Optimization",
+      "category": "Marketing",
+      "description": "SEO, AEO and GEO services to rank on Google and appear in AI answers from ChatGPT, Gemini and Perplexity through technical, on-page, content and local SEO.",
+      "url": "https://webkik.co.in/seo/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "SEO Services Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Technical SEO"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "On-Page & Content SEO"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Local SEO & Google Business Profile"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AEO & GEO (AI Search Optimization)"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/seo/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "SEO Services",
+          "item": "https://webkik.co.in/seo/"
+        }
+      ]
+    }
+  ],
+  "/social-media-marketing": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/social-media-marketing/#webpage",
+      "url": "https://webkik.co.in/social-media-marketing/",
+      "name": "Social Media Marketing Services in New Delhi | Webkik Services",
+      "description": "Social media marketing covering strategy, content creation, reels, community management and paid social campaigns on Instagram, Facebook and LinkedIn.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/social-media-marketing/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/social-media-marketing/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/social-media-marketing/#service",
+      "name": "Social Media Marketing",
+      "serviceType": "Social Media Marketing",
+      "category": "Marketing",
+      "description": "Social media marketing covering strategy, content creation, reels, community management and paid social campaigns on Instagram, Facebook and LinkedIn.",
+      "url": "https://webkik.co.in/social-media-marketing/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Social Media Marketing Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Social Media Strategy"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Content & Reels Creation"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Community Management"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Paid Social Campaigns"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/social-media-marketing/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Social Media Marketing",
+          "item": "https://webkik.co.in/social-media-marketing/"
+        }
+      ]
+    }
+  ],
+  "/ai-chatbot-development": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/ai-chatbot-development/#webpage",
+      "url": "https://webkik.co.in/ai-chatbot-development/",
+      "name": "AI Chatbot Development Services in New Delhi | Webkik Services",
+      "description": "Custom AI chatbot development for websites, WhatsApp and apps, trained on your business data to handle support, lead capture and bookings 24/7.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/ai-chatbot-development/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/ai-chatbot-development/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/ai-chatbot-development/#service",
+      "name": "AI Chatbot Development",
+      "serviceType": "AI Chatbot Development",
+      "category": "AI",
+      "description": "Custom AI chatbot development for websites, WhatsApp and apps, trained on your business data to handle support, lead capture and bookings 24/7.",
+      "url": "https://webkik.co.in/ai-chatbot-development/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "AI Chatbot Development Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Website AI Chatbots"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "WhatsApp Chatbots"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Custom GPT & LLM Integration"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "CRM & Lead Capture Integration"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/ai-chatbot-development/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI Chatbot Development",
+          "item": "https://webkik.co.in/ai-chatbot-development/"
+        }
+      ]
+    }
+  ],
+  "/ai-agent-development": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/ai-agent-development/#webpage",
+      "url": "https://webkik.co.in/ai-agent-development/",
+      "name": "AI Agent Development Services in New Delhi | Webkik Services",
+      "description": "Custom AI agent development that automates multi-step business workflows such as lead qualification, research, reporting and customer operations.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/ai-agent-development/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/ai-agent-development/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/ai-agent-development/#service",
+      "name": "AI Agent Development",
+      "serviceType": "AI Agent Development",
+      "category": "AI",
+      "description": "Custom AI agent development that automates multi-step business workflows such as lead qualification, research, reporting and customer operations.",
+      "url": "https://webkik.co.in/ai-agent-development/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "AI Agent Development Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Workflow Automation Agents"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Sales & Lead Qualification Agents"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Research & Reporting Agents"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Tool & API Integrations"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/ai-agent-development/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI Agent Development",
+          "item": "https://webkik.co.in/ai-agent-development/"
+        }
+      ]
+    }
+  ],
+  "/ai-website-solutions": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/ai-website-solutions/#webpage",
+      "url": "https://webkik.co.in/ai-website-solutions/",
+      "name": "AI Website Solutions Services in New Delhi | Webkik Services",
+      "description": "AI-powered websites with smart search, personalisation, AI chat assistants and automated content workflows that improve engagement and conversions.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/ai-website-solutions/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/ai-website-solutions/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/ai-website-solutions/#service",
+      "name": "AI Website Solutions",
+      "serviceType": "AI-Powered Website Development",
+      "category": "AI",
+      "description": "AI-powered websites with smart search, personalisation, AI chat assistants and automated content workflows that improve engagement and conversions.",
+      "url": "https://webkik.co.in/ai-website-solutions/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "AI Website Solutions Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI Search & Recommendations"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Personalised Website Experiences"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI Chat Assistants"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "AI Content Automation"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/ai-website-solutions/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AI Website Solutions",
+          "item": "https://webkik.co.in/ai-website-solutions/"
+        }
+      ]
+    }
+  ],
+  "/landing-page-development": [
+    {
+      "@type": "WebPage",
+      "@id": "https://webkik.co.in/landing-page-development/#webpage",
+      "url": "https://webkik.co.in/landing-page-development/",
+      "name": "Landing Page Development Services in New Delhi | Webkik Services",
+      "description": "High-converting landing page design and development for ads, product launches and lead generation, built fast, mobile-first and A/B test ready.",
+      "isPartOf": {
+        "@id": "https://webkik.co.in/#website"
+      },
+      "about": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "mainEntity": {
+        "@id": "https://webkik.co.in/landing-page-development/#service"
+      },
+      "inLanguage": "en-IN",
+      "breadcrumb": {
+        "@id": "https://webkik.co.in/landing-page-development/#breadcrumb"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://webkik.co.in/landing-page-development/#service",
+      "name": "Landing Page Development",
+      "serviceType": "Landing Page Design and Development",
+      "category": "Development",
+      "description": "High-converting landing page design and development for ads, product launches and lead generation, built fast, mobile-first and A/B test ready.",
+      "url": "https://webkik.co.in/landing-page-development/",
+      "provider": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "India"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Startups and Business Owners"
+      },
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Landing Page Development Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Ad Campaign Landing Pages"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Lead Generation Pages"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Product Launch Pages"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "A/B Testing & CRO"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://webkik.co.in/#organization",
+      "name": "Webkik Services",
+      "url": "https://webkik.co.in/",
+      "sameAs": [
+        "https://www.facebook.com/webkikservices/",
+        "https://clutch.co/profile/webkik-services",
+        "https://www.crunchbase.com/organization/webkik-services"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://webkik.co.in/#website",
+      "url": "https://webkik.co.in/",
+      "name": "Webkik Services",
+      "publisher": {
+        "@id": "https://webkik.co.in/#organization"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://webkik.co.in/landing-page-development/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://webkik.co.in/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Landing Page Development",
+          "item": "https://webkik.co.in/landing-page-development/"
+        }
+      ]
+    }
+  ]
+}

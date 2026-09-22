@@ -176,7 +176,8 @@ export default {
     extend: {
       // 👇 Yaha humne Font Family add kiya hai
       fontFamily: {
-        mono: ["Geist Mono", "monospace"],
+        sans: ["Geist Variable", "Geist", "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "Roboto", "Helvetica Neue", "Arial", "sans-serif"],
+        mono: ["ui-monospace", "SFMono-Regular", "Menlo", "Consolas", "monospace"],
       },
       // 👆 End of Font Family
       container: {

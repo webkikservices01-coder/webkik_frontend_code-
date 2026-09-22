@@ -2,7 +2,7 @@ import Link from "@/shims/next-link";
 import { Award, Sparkles, Zap, TrendingUp } from "lucide-react";
 
 const BADGES = [
-  { icon: Award, label: "Award-Winning Designs" },
+  { icon: Award, label: "Pixel-Perfect Designs" },
   { icon: Sparkles, label: "AI-Powered Solutions" },
   { icon: Zap, label: "High-Performance Web Apps" },
   { icon: TrendingUp, label: "Result Driven Marketing" },
@@ -10,7 +10,7 @@ const BADGES = [
 
 export default function CTABanner() {
   return (
-    <section className="relative overflow-hidden bg-gradient-to-br from-[#EA0B60] via-[#c8094f] to-purple-700 py-14 px-4 md:px-8">
+    <section className="relative overflow-hidden bg-gradient-to-br from-[#E30A5C] via-[#c8094f] to-purple-700 py-14 px-4 md:px-8">
       <div className="max-w-7xl mx-auto flex flex-col md:flex-row md:items-center md:justify-between gap-8">
         <div>
           <h2 className="text-2xl md:text-4xl font-bold text-white mb-5 max-w-xl">
@@ -19,7 +19,7 @@ export default function CTABanner() {
           <div className="flex flex-wrap gap-3">
             <Link
               href="/projects"
-              className="bg-white text-[#EA0B60] font-bold rounded-full px-6 py-3 hover:bg-white/90 transition-colors"
+              className="bg-white text-[#E30A5C] font-bold rounded-full px-6 py-3 hover:bg-white/90 transition-colors"
             >
               Our Services
             </Link>

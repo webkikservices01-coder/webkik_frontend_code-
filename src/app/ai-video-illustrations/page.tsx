@@ -22,7 +22,7 @@ const data: ServicePageData = {
     title: "Everything You Need To Ship Visual Work",
     subtitle: "From concept to final cut, at production scale.",
     cards: [
-      { icon: Palette, iconColor: "text-[#EA0B60]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Custom Style Tuning", description: "Train the model on your brand's visual language for consistent output across every asset." },
+      { icon: Palette, iconColor: "text-[#E30A5C]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Custom Style Tuning", description: "Train the model on your brand's visual language for consistent output across every asset." },
       { icon: Shuffle, iconColor: "text-blue-500", iconBg: "bg-blue-50 dark:bg-blue-500/10", title: "Unlimited Variations", description: "Generate dozens of compositions per concept — explore directions without committing." },
       { icon: Zap, iconColor: "text-yellow-500", iconBg: "bg-yellow-50 dark:bg-yellow-500/10", title: "Rapid Turnaround", description: "Concepts in hours, finals in days. Compress weeks of illustration work into a single sprint." },
       { icon: FileImage, iconColor: "text-purple-500", iconBg: "bg-purple-50 dark:bg-purple-500/10", title: "Production-Ready Files", description: "Vector, raster, transparent, animated. Delivered in formats your team actually uses." },

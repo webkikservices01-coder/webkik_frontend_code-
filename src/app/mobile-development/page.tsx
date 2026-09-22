@@ -23,7 +23,7 @@ const data: ServicePageData = {
     cards: [
       {
         icon: Layers,
-        iconColor: "text-[#EA0B60]",
+        iconColor: "text-[#E30A5C]",
         iconBg: "bg-pink-50 dark:bg-pink-500/10",
         title: "Hybrid App",
         description: "One shared codebase wrapped in a native container, built for speed of delivery.",

@@ -13,7 +13,7 @@ export default function BlogDetailClient({ blog }: { blog: any }) {
       {/* Back Navigation */}
       <button
         onClick={() => router.back()}
-        className="flex items-center gap-2 text-[#EA0B60] font-bold text-sm mb-12 hover:gap-3 transition-all group"
+        className="flex items-center gap-2 text-[#E30A5C] font-bold text-sm mb-12 hover:gap-3 transition-all group"
       >
         <ArrowLeft size={18} className="group-hover:-translate-x-1 transition-transform" /> Back to Insights
       </button>
@@ -27,7 +27,7 @@ export default function BlogDetailClient({ blog }: { blog: any }) {
 
         {/* Meta & Title */}
         <div className="flex items-center gap-4 mb-6">
-          <span className="px-3 py-1 rounded-md bg-[#EA0B60]/10 text-[#EA0B60] text-[10px] font-bold uppercase border border-[#EA0B60]/20">
+          <span className="px-3 py-1 rounded-md bg-[#E30A5C]/10 text-[#E30A5C] text-[10px] font-bold uppercase border border-[#E30A5C]/20">
             {blog.category}
           </span>
           <span className="text-neutral-500 text-xs flex items-center gap-1.5 font-bold">
@@ -41,8 +41,8 @@ export default function BlogDetailClient({ blog }: { blog: any }) {
 
         {/* WebKik Team / Founder Info */}
         <div className="flex items-center gap-4 mb-16 py-8 border-y border-neutral-100 dark:border-neutral-800">
-          <div className="w-14 h-14 rounded-full bg-[#EA0B60] flex items-center justify-center text-white font-bold text-2xl shadow-lg shadow-[#EA0B60]/30">
-            <img src="/favicon.ico" alt="webkik services" />
+          <div className="w-14 h-14 rounded-full bg-[#E30A5C] flex items-center justify-center text-white font-bold text-2xl shadow-lg shadow-[#E30A5C]/30">
+            <img src="/logo-mark.png" alt="Webkik logo" />
           </div>
           <div>
             <p className="font-bold text-base text-neutral-900 dark:text-white">{blog.author}</p>
@@ -55,10 +55,10 @@ export default function BlogDetailClient({ blog }: { blog: any }) {
   {blog.contentSection && blog.contentSection.map((item: any, index: number) => (
     <div key={index} className="animate-in fade-in slide-in-from-bottom-4 duration-500">
       {item.type === "heading" ? (
-        <h3 className="text-2xl md:text-3xl font-bold text-neutral-900 dark:text-white mt-16 mb-6 flex items-center gap-3">
-          <span className="w-1.5 h-8 bg-[#EA0B60] rounded-full"></span>
+        <h2 className="text-2xl md:text-3xl font-bold text-neutral-900 dark:text-white mt-16 mb-6 flex items-center gap-3">
+          <span className="w-1.5 h-8 bg-[#E30A5C] rounded-full"></span>
           {item.text}
-        </h3>
+        </h2>
       ) : (
         <p 
           className="mb-6 leading-relaxed text-neutral-700 dark:text-neutral-400"

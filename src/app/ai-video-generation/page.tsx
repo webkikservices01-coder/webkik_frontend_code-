@@ -22,7 +22,7 @@ const data: ServicePageData = {
     title: "Everything You Need To Ship Video",
     subtitle: "From prompt to final cut, rendered in minutes.",
     cards: [
-      { icon: Clapperboard, iconColor: "text-[#EA0B60]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Scene-Aware Generation", description: "Write a prompt or upload a script — the AI parses your intent into structured scenes and shots." },
+      { icon: Clapperboard, iconColor: "text-[#E30A5C]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Scene-Aware Generation", description: "Write a prompt or upload a script — the AI parses your intent into structured scenes and shots." },
       { icon: Music, iconColor: "text-blue-500", iconBg: "bg-blue-50 dark:bg-blue-500/10", title: "AI Soundtrack & Voice", description: "Original music and natural voiceover generated in 50+ languages." },
       { icon: SlidersHorizontal, iconColor: "text-purple-500", iconBg: "bg-purple-50 dark:bg-purple-500/10", title: "Real-Time Editor", description: "Drag clips, swap shots, and regenerate any frame in seconds." },
       { icon: Captions, iconColor: "text-green-500", iconBg: "bg-green-50 dark:bg-green-500/10", title: "Auto Captions", description: "Word-perfect subtitles styled to your brand, exported as SRT or burned in." },

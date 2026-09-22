@@ -7,7 +7,7 @@ const STATS = [
 
 export default function ImpactsBar() {
   return (
-    <section className="bg-gradient-to-r from-[#EA0B60] to-purple-600 py-8 md:py-10 px-4">
+    <section className="bg-gradient-to-r from-[#E30A5C] to-purple-600 py-8 md:py-10 px-4">
       <div className="max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
         {STATS.map((stat) => (
           <div key={stat.label}>

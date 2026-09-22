@@ -35,7 +35,7 @@ export default function PowerOfIntegrations() {
           <span className="text-xs md:text-sm font-bold uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
             Integrations
           </span>
-          <h2 className="text-2xl md:text-4xl font-bold text-[#EA0B60] mt-2 mb-4">Power of Integrations</h2>
+          <h2 className="text-2xl md:text-4xl font-bold text-[#E30A5C] mt-2 mb-4">Power of Integrations</h2>
           <p className="text-neutral-600 dark:text-neutral-400">
             We don&apos;t just build websites — we build connected systems. Your site will integrate seamlessly with the tools that power your business.
           </p>
@@ -56,7 +56,7 @@ export default function PowerOfIntegrations() {
                 {item.tags.map((tag) => (
                   <span
                     key={tag}
-                    className="text-[10px] font-bold uppercase tracking-wide px-2 py-1 rounded bg-gradient-to-r from-[#EA0B60] to-purple-600 text-white"
+                    className="text-[10px] font-bold uppercase tracking-wide px-2 py-1 rounded bg-gradient-to-r from-[#E30A5C] to-purple-600 text-white"
                   >
                     {tag}
                   </span>

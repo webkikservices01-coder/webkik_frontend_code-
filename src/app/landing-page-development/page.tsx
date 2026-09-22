@@ -23,7 +23,7 @@ const data: ServicePageData = {
     cards: [
       {
         icon: ShoppingCart,
-        iconColor: "text-[#EA0B60]",
+        iconColor: "text-[#E30A5C]",
         iconBg: "bg-pink-50 dark:bg-pink-500/10",
         title: "Ecommerce",
         description: "Product pages, promotional campaigns, and collection pages built to maximise sales.",

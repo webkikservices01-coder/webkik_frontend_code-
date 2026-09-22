@@ -6,7 +6,7 @@ import { useRouter, usePathname } from "@/shims/next-navigation";
 import { buildSystemPrompt } from '@/constants/websiteKnowledge';
 
 import type { ChatMessage, ChatSession, UploadedFile, Reaction } from './types';
-import { streamClaude, API_KEY } from './services/anthropic';
+import { streamClaude } from './services/anthropic';
 import {
   loadSessions, saveSessions, createSession, updateSession,
   deleteSession, getActiveSessionId, setActiveSessionId, generateId,
@@ -175,13 +175,6 @@ const ChatbotWidget = () => {
     if (!userText && !attachedFiles.length) return;
     if (isLoading || streamingId) return;
 
-    if (!API_KEY) {
-      if (userText) addMsg({ role: 'user', content: userText });
-      addMsg({ role: 'bot', content: '⚠️ API key missing. Add **VITE_ANTHROPIC_API_KEY** to .env.local' });
-      setInput('');
-      return;
-    }
-
     // Ensure active session exists
     let currentId = activeId;
     if (!currentId) {
@@ -277,7 +270,7 @@ const ChatbotWidget = () => {
       if (reply) setQuickReplies(getQuickReplies(reply));
       if (redirectTo) {
         const target = redirectTo.split('?')[0];
-        if (target !== pathname) setTimeout(() => router.push(redirectTo), 1000);
+        if (target.replace(/\/+$/, '') !== pathname) setTimeout(() => router.push(redirectTo), 1000);
       }
     } catch (err: unknown) {
       setIsLoading(false);
@@ -285,8 +278,6 @@ const ChatbotWidget = () => {
       const msg = err instanceof Error ? err.message : '';
       if (msg.includes('429') || msg.toLowerCase().includes('rate'))
         addMsg({ role: 'bot', content: 'Rate limit reached. Please wait a moment.' });
-      else if (msg.includes('401') || msg.toLowerCase().includes('auth'))
-        addMsg({ role: 'bot', content: '⚠️ API key invalid. Check **VITE_ANTHROPIC_API_KEY** in .env.local' });
       else if (msg.includes('529') || msg.toLowerCase().includes('overload'))
         addMsg({ role: 'bot', content: 'Webkik Bot is busy right now. Please try again in a moment!' });
       else
@@ -323,7 +314,7 @@ const ChatbotWidget = () => {
   const isBusy    = isLoading || !!streamingId;
 
   return (
-    <div className="fixed bottom-6 right-6 z-[100] font-mono">
+    <div className="fixed bottom-6 right-6 z-[100] font-sans">
       <AnimatePresence>
         {isOpen && (
           <motion.div

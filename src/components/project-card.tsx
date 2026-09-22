@@ -118,10 +118,10 @@ export default function ProjectsShowcase() {
       `}} />
 
       {/* ================= PROJECTS SECTION ================= */}
-      <section className="px-4 md:px-8 font-mono bg-transparent" id="projects">
+      <section className="px-4 md:px-8 font-sans bg-transparent" id="projects">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col items-center justify-center mb-10">
-            <motion.h2 className="text-3xl md:text-5xl font-bold text-center text-[#EA0B60] mb-6 tracking-tight">
+            <motion.h2 className="text-3xl md:text-5xl font-bold text-center text-[#E30A5C] mb-6 tracking-tight">
               Projects
             </motion.h2>
             
@@ -134,7 +134,7 @@ export default function ProjectsShowcase() {
                     onClick={() => setActiveTab(tab.id)}
                     className={`px-5 py-2.5 md:px-6 md:py-3 rounded-lg text-sm md:text-base font-bold transition-all duration-300 ${
                       activeTab === tab.id
-                        ? "bg-[#EA0B60] text-white shadow-lg"
+                        ? "bg-[#E30A5C] text-white shadow-lg"
                         : "bg-neutral-100 dark:bg-neutral-900 text-neutral-600 dark:text-neutral-400 hover:bg-neutral-200 dark:hover:bg-neutral-800"
                     }`}
                   >
@@ -175,10 +175,10 @@ export default function ProjectsShowcase() {
       </section>
 
       {/* ================= CASE STUDIES SECTION ================= */}
-      <section className="px-4 md:px-8 font-mono bg-transparent" id="case-studies">
+      <section className="px-4 md:px-8 font-sans bg-transparent" id="case-studies">
         <div className="max-w-7xl mx-auto">
           <div className="flex flex-col items-center justify-center mb-10">
-            <motion.h2 className="text-3xl md:text-5xl font-bold text-center text-[#EA0B60] tracking-tight">
+            <motion.h2 className="text-3xl md:text-5xl font-bold text-center text-[#E30A5C] tracking-tight">
               Case Studies
             </motion.h2>
           </div>
@@ -231,7 +231,7 @@ function ProjectCard({ project }: any) {
           />
         </div>
         <div className="p-5 md:p-6 flex flex-col flex-grow">
-          <h3 className="text-xl md:text-2xl font-bold text-[#EA0B60] mb-2 md:mb-3 tracking-tight">
+          <h3 className="text-xl md:text-2xl font-bold text-[#E30A5C] mb-2 md:mb-3 tracking-tight">
             {project.title}
           </h3>
           <p className="text-sm md:text-base text-neutral-600 dark:text-neutral-400 mb-5 md:mb-6 flex-grow leading-relaxed line-clamp-3">
@@ -239,7 +239,7 @@ function ProjectCard({ project }: any) {
           </p>
           <div className="flex items-center justify-between mt-auto">
             <div className="flex flex-wrap gap-2">
-              <span className="bg-gradient-to-r from-[#EA0B60] to-[#B81D9B] text-[10px] md:text-xs text-white font-bold px-2.5 py-1 md:px-3 md:py-1.5 rounded uppercase tracking-wider shadow-sm">
+              <span className="bg-gradient-to-r from-[#E30A5C] to-[#B81D9B] text-[10px] md:text-xs text-white font-bold px-2.5 py-1 md:px-3 md:py-1.5 rounded uppercase tracking-wider shadow-sm">
                 {project.technologies?.[0] || "Web Design"}
               </span>
               {project.technologies?.[1] && (
@@ -248,7 +248,7 @@ function ProjectCard({ project }: any) {
                 </span>
               )}
             </div>
-            <ArrowUpRight className="text-[#EA0B60] w-5 h-5 md:w-6 md:h-6 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
+            <ArrowUpRight className="text-[#E30A5C] w-5 h-5 md:w-6 md:h-6 transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1" />
           </div>
         </div>
       </div>
@@ -277,7 +277,7 @@ function CaseStudyCard({ study }: any) {
       <div className="p-5 md:p-6 flex flex-col items-start flex-grow">
         
         {/* Project/Brand Name Badge */}
-        <h3 className="text-xl md:text-2xl font-medium text-[#EA0B60] mb-2 md:mb-3 tracking-tight">
+        <h3 className="text-xl md:text-2xl font-medium text-[#E30A5C] mb-2 md:mb-3 tracking-tight">
            {study.projectName || study.brand || "Project"}
          </h3>
 
@@ -289,7 +289,7 @@ function CaseStudyCard({ study }: any) {
         {/* Action Button */}
         <Link
           href={study.link || "#"}
-          className="w-full sm:w-auto text-center px-5 py-2 md:px-6 md:py-2.5 rounded text-white text-xs md:text-sm font-medium transition-all duration-300 shadow-sm hover:shadow-md hover:opacity-90 bg-gradient-to-r from-[#EA0B60] to-[#9900FF]"
+          className="w-full sm:w-auto text-center px-5 py-2 md:px-6 md:py-2.5 rounded text-white text-xs md:text-sm font-medium transition-all duration-300 shadow-sm hover:shadow-md hover:opacity-90 bg-gradient-to-r from-[#E30A5C] to-[#9900FF]"
         >
           View Case Study
         </Link>

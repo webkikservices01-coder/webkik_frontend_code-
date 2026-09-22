@@ -44,3 +44,6 @@ Thumbs.db
 # Misc
 *.tgz
 
+
+# Lighthouse reports
+lighthouse-reports/

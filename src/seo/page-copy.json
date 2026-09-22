@@ -1,0 +1,158 @@
+{
+  "/": {
+    "keyword": "Web Design & Development Company",
+    "title": "Web Design & Development Company | Webkik",
+    "description": "Webkik is a top web design and development company offering mobile apps, branding, SEO and AI solutions to grow your business.",
+    "h1": "Web Design & Development Company – Webkik"
+  },
+  "/about-us": {
+    "keyword": "About Webkik",
+    "title": "About Webkik – Web Design & Development Company",
+    "description": "Learn about Webkik, a trusted web design and development company delivering branding, app and digital marketing solutions since inception.",
+    "h1": "About Webkik – Web Design & Development Company"
+  },
+  "/companyprofile": {
+    "keyword": "Company Profile",
+    "title": "Company Profile | Webkik Web & App Development",
+    "description": "View Webkik's company profile showcasing our web development, app design, branding and digital marketing expertise and achievements.",
+    "h1": "Webkik Company Profile"
+  },
+  "/projects": {
+    "keyword": "Portfolio",
+    "title": "Our Projects & Portfolio | Webkik",
+    "description": "Explore Webkik's portfolio of web design, mobile app and branding projects delivered for clients across diverse industries.",
+    "h1": "Our Projects & Portfolio"
+  },
+  "/contact": {
+    "keyword": "Contact Webkik",
+    "title": "Contact Webkik | Web Design & Development Company",
+    "description": "Get in touch with Webkik for web design, app development, branding and digital marketing services. Request a free quote today.",
+    "h1": "Contact Webkik"
+  },
+  "/career-page": {
+    "keyword": "Careers at Webkik",
+    "title": "Careers at Webkik | Join Our Team",
+    "description": "Explore career opportunities at Webkik. Join our team of web developers, designers and marketers building great digital products.",
+    "h1": "Careers at Webkik"
+  },
+  "/native-app-development": {
+    "keyword": "Native App Development",
+    "title": "Native App Development Company | Webkik",
+    "description": "Webkik builds high-performance native iOS and Android apps tailored to your business needs with seamless UX and scalability.",
+    "h1": "Native App Development Services"
+  },
+  "/hybrid-app-development": {
+    "keyword": "Hybrid App Development",
+    "title": "Hybrid App Development Company | Webkik",
+    "description": "Get cost-effective hybrid app development from Webkik using React Native and Flutter for a seamless cross-platform experience.",
+    "h1": "Hybrid App Development Services"
+  },
+  "/mobile-development": {
+    "keyword": "Mobile Development",
+    "title": "Mobile Development Company | Webkik",
+    "description": "Webkik offers end-to-end mobile development services, building fast, secure and scalable apps for iOS and Android platforms.",
+    "h1": "Mobile Development Services"
+  },
+  "/ui-ux-design": {
+    "keyword": "UI/UX Design",
+    "title": "UI/UX Design Services | Webkik",
+    "description": "Webkik's UI/UX design services create intuitive, user-friendly interfaces that boost engagement and elevate your digital product.",
+    "h1": "UI/UX Design Services"
+  },
+  "/web-mobile-design": {
+    "keyword": "Web & Mobile Design",
+    "title": "Web & Mobile Design Services | Webkik",
+    "description": "Webkik designs responsive web and mobile interfaces that deliver seamless user experience across all devices and screen sizes.",
+    "h1": "Web & Mobile Design Services"
+  },
+  "/branding": {
+    "keyword": "Branding Services",
+    "title": "Branding Services Company | Webkik",
+    "description": "Webkik's branding services help businesses build a strong identity with strategy, design and messaging that connects with customers.",
+    "h1": "Branding Services"
+  },
+  "/logo-design": {
+    "keyword": "Logo Design",
+    "title": "Logo Design Services | Webkik",
+    "description": "Get a unique, professional logo design from Webkik that reflects your brand identity and leaves a lasting impression.",
+    "h1": "Logo Design Services"
+  },
+  "/creative-motion-graphic": {
+    "keyword": "Motion Graphic Design",
+    "title": "Motion Graphic Design Services | Webkik",
+    "description": "Webkik creates engaging motion graphics and animations that bring your brand story to life across digital platforms.",
+    "h1": "Creative Motion Graphic Design"
+  },
+  "/ai-video-generation": {
+    "keyword": "AI Video Generation",
+    "title": "AI Video Generation Services | Webkik",
+    "description": "Webkik offers AI video generation services to create stunning, professional videos quickly for marketing and branding needs.",
+    "h1": "AI Video Generation Services"
+  },
+  "/ai-video-illustrations": {
+    "keyword": "AI Video Illustrations",
+    "title": "AI Video Illustrations | Webkik",
+    "description": "Webkik crafts AI-powered video illustrations that combine creativity and technology to make your brand story visually compelling.",
+    "h1": "AI Video Illustrations"
+  },
+  "/web-development": {
+    "keyword": "Web Development",
+    "title": "Web Development Company | Webkik",
+    "description": "Webkik is a leading web development company building fast, secure and scalable websites tailored to your business goals.",
+    "h1": "Web Development Company"
+  },
+  "/mobile-app-development": {
+    "keyword": "Mobile App Development",
+    "title": "Mobile App Development Company | Webkik",
+    "description": "Webkik delivers custom mobile app development services for iOS and Android, turning your ideas into powerful, scalable apps.",
+    "h1": "Mobile App Development Company"
+  },
+  "/full-stack-development": {
+    "keyword": "Full Stack Development",
+    "title": "Full Stack Development Services | Webkik",
+    "description": "Webkik provides full stack development services covering front-end, back-end and database solutions for robust web applications.",
+    "h1": "Full Stack Development Services"
+  },
+  "/performance-marketing": {
+    "keyword": "Performance Marketing",
+    "title": "Performance Marketing Services | Webkik",
+    "description": "Webkik's performance marketing services drive measurable ROI through data-driven ad campaigns across Google, Meta and more.",
+    "h1": "Performance Marketing Services"
+  },
+  "/seo": {
+    "keyword": "SEO Services",
+    "title": "SEO Services Company | Webkik",
+    "description": "Webkik offers result-driven SEO services to improve rankings, boost organic traffic and grow visibility on search engines.",
+    "h1": "SEO Services"
+  },
+  "/social-media-marketing": {
+    "keyword": "Social Media Marketing",
+    "title": "Social Media Marketing Services | Webkik",
+    "description": "Webkik's social media marketing services build brand awareness and engagement across Instagram, Facebook, LinkedIn and more.",
+    "h1": "Social Media Marketing Services"
+  },
+  "/ai-chatbot-development": {
+    "keyword": "AI Chatbot Development",
+    "title": "AI Chatbot Development Company | Webkik",
+    "description": "Webkik builds smart AI chatbots that automate customer support, boost engagement and streamline business communication.",
+    "h1": "AI Chatbot Development Services"
+  },
+  "/ai-agent-development": {
+    "keyword": "AI Agent Development",
+    "title": "AI Agent Development Company | Webkik",
+    "description": "Webkik develops custom AI agents that automate workflows, enhance productivity and deliver intelligent business solutions.",
+    "h1": "AI Agent Development Services"
+  },
+  "/ai-website-solutions": {
+    "keyword": "AI Website Solutions",
+    "title": "AI Website Solutions | Webkik",
+    "description": "Webkik delivers AI website solutions that combine smart automation and design to create intelligent, high-converting websites.",
+    "h1": "AI Website Solutions"
+  },
+  "/landing-page-development": {
+    "keyword": "Landing Page Development",
+    "title": "Landing Page Development Services | Webkik",
+    "description": "Webkik designs high-converting landing pages optimized for speed, SEO and lead generation to maximize your campaign results.",
+    "h1": "Landing Page Development Services"
+  }
+}

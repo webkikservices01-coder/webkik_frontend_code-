@@ -23,11 +23,11 @@ export default function TechMarquee({
         <span className="text-xs md:text-sm font-bold uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
           {label}
         </span>
-        <h2 className="text-2xl md:text-4xl font-bold text-[#EA0B60] mt-2 mb-4">{title}</h2>
+        <h2 className="text-2xl md:text-4xl font-bold text-[#E30A5C] mt-2 mb-4">{title}</h2>
         <p className="text-neutral-600 dark:text-neutral-400 max-w-2xl mx-auto">{subtitle}</p>
       </div>
 
-      <div className="bg-gradient-to-r from-[#EA0B60] to-purple-600 py-8 md:py-10">
+      <div className="bg-gradient-to-r from-[#E30A5C] to-purple-600 py-8 md:py-10">
         <div className="flex flex-col gap-4">
           <InfiniteSlider speed={40} speedOnHover={15} gap={16}>
             {row1.map((tech) => (

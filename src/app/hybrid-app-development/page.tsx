@@ -22,7 +22,7 @@ const data: ServicePageData = {
     title: "Choose Your Stack",
     subtitle: "One shared codebase, built to run smoothly across every device, platform, and screen size.",
     cards: [
-      { icon: Layers, iconColor: "text-[#EA0B60]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Hybrid Mobile Apps", description: "Cost-effective mobile apps for iOS and Android using one shared codebase and consistent product experience." },
+      { icon: Layers, iconColor: "text-[#E30A5C]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Hybrid Mobile Apps", description: "Cost-effective mobile apps for iOS and Android using one shared codebase and consistent product experience." },
       { icon: Tablet, iconColor: "text-blue-500", iconBg: "bg-blue-50 dark:bg-blue-500/10", title: "Cross-Platform Apps", description: "Apps that work smoothly across phones, tablets, web views, and modern device sizes without duplicating effort." },
       { icon: Sparkles, iconColor: "text-purple-500", iconBg: "bg-purple-50 dark:bg-purple-500/10", title: "AI Mobile Tools", description: "Smart assistants, automation flows, image features, voice experiences, and app-based copilots." },
       { icon: Plug, iconColor: "text-green-500", iconBg: "bg-green-50 dark:bg-green-500/10", title: "Connected App Systems", description: "Hybrid apps integrated with secure logins, dashboards, APIs, payments, notifications, and admin panels." },

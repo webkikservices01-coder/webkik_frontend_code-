@@ -8,6 +8,7 @@ import HeroSection from "@/components/hero";
 import FeaturesSection from "@/components/Feature";
 import WhoWeAre from "@/components/whoAreWe";
 import Footer from "@/components/Footer";
+import Progressive from "@/lib/progressive";
 
 export default function Page() {
   const { theme } = useTheme();
@@ -38,14 +39,14 @@ export default function Page() {
 
       <HeroSection />
       <div className="[&>*]:py-6 md:[&>*]:py-8 mb-10 md:mb-14">
-        <WhoWeAre />
-        <ProjectCard />
-        <ReviewSectionNew />
-        <ContactSection />
-        <FAQsThree />
+        <Progressive minHeight={700}><WhoWeAre /></Progressive>
+        <Progressive minHeight={700}><ProjectCard /></Progressive>
+        <Progressive minHeight={500}><ReviewSectionNew /></Progressive>
+        <Progressive minHeight={700}><ContactSection /></Progressive>
+        <Progressive minHeight={600}><FAQsThree /></Progressive>
       </div>
       
-      <Footer />
+      <Progressive minHeight={400}><Footer /></Progressive>
     </main>
   );
 }

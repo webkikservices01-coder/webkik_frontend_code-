@@ -36,7 +36,7 @@ const data: ServicePageData = {
         label: "CMS To App",
         cards: [
           { icon: RefreshCw, iconColor: "text-green-500", iconBg: "bg-green-50 dark:bg-green-500/10", title: "Real-Time Sync", description: "Products and content update automatically from your website." },
-          { icon: Rocket, iconColor: "text-[#EA0B60]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Push Notifications", description: "Send alerts for offers and new posts directly to users." },
+          { icon: Rocket, iconColor: "text-[#E30A5C]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Push Notifications", description: "Send alerts for offers and new posts directly to users." },
           { icon: Layout, iconColor: "text-purple-500", iconBg: "bg-purple-50 dark:bg-purple-500/10", title: "Brand Customization", description: "Your logo, your colors, your layout. Fully branded experience." },
         ],
       },

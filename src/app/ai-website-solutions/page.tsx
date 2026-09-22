@@ -22,7 +22,7 @@ const data: ServicePageData = {
     title: "What Are AI Website Solutions?",
     subtitle: "Intelligent platforms that automate design, personalize content, and continuously optimize for growth.",
     cards: [
-      { icon: UserCheck, iconColor: "text-[#EA0B60]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Dynamic Personalization", description: "Tailor content and user journeys in real-time based on visitor behavior, preferences, and intent signals." },
+      { icon: UserCheck, iconColor: "text-[#E30A5C]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Dynamic Personalization", description: "Tailor content and user journeys in real-time based on visitor behavior, preferences, and intent signals." },
       { icon: LayoutTemplate, iconColor: "text-blue-500", iconBg: "bg-blue-50 dark:bg-blue-500/10", title: "Automated Design", description: "AI-driven design tools that generate layouts, color systems, typography, and imagery from your brand DNA." },
       { icon: TrendingUp, iconColor: "text-purple-500", iconBg: "bg-purple-50 dark:bg-purple-500/10", title: "Predictive Optimization", description: "Analyze user data to predict trends, anticipate needs, and continuously optimize conversion paths." },
       { icon: FlaskConical, iconColor: "text-green-500", iconBg: "bg-green-50 dark:bg-green-500/10", title: "Continuous A/B Testing", description: "Ongoing experimentation and data-driven iteration that keeps your site improving after launch." },

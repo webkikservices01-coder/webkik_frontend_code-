@@ -23,7 +23,7 @@ export default function StackCards({ label = "What We Build", title, subtitle, t
           <span className="text-xs md:text-sm font-bold uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
             {label}
           </span>
-          <h2 className="text-2xl md:text-4xl font-bold text-[#EA0B60] mt-2 mb-4">{title}</h2>
+          <h2 className="text-2xl md:text-4xl font-bold text-[#E30A5C] mt-2 mb-4">{title}</h2>
           <p className="text-neutral-600 dark:text-neutral-400">{subtitle}</p>
         </div>
 
@@ -35,7 +35,7 @@ export default function StackCards({ label = "What We Build", title, subtitle, t
                 onClick={() => setActiveTab(tab.id)}
                 className={`px-5 py-2.5 rounded-full text-sm font-bold transition-all ${
                   activeTab === tab.id
-                    ? "bg-[#EA0B60] text-white shadow-lg"
+                    ? "bg-[#E30A5C] text-white shadow-lg"
                     : "bg-neutral-100 dark:bg-neutral-900 text-neutral-600 dark:text-neutral-400 hover:bg-neutral-200 dark:hover:bg-neutral-800"
                 }`}
               >
@@ -56,7 +56,7 @@ export default function StackCards({ label = "What We Build", title, subtitle, t
               className="border-2 border-neutral-200 dark:border-neutral-800 rounded-xl p-6 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 bg-white dark:bg-neutral-950"
             >
               <div className={`w-12 h-12 rounded-lg flex items-center justify-center mb-4 ${card.iconBg ?? "bg-pink-50 dark:bg-pink-500/10"}`}>
-                <card.icon className={`w-6 h-6 ${card.iconColor ?? "text-[#EA0B60]"}`} strokeWidth={1.75} />
+                <card.icon className={`w-6 h-6 ${card.iconColor ?? "text-[#E30A5C]"}`} strokeWidth={1.75} />
               </div>
               <h3 className="font-bold text-neutral-900 dark:text-neutral-100 mb-2">{card.title}</h3>
               <p className="text-sm text-neutral-600 dark:text-neutral-400 leading-relaxed mb-3">{card.description}</p>

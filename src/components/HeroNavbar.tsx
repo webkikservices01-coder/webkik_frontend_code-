@@ -96,8 +96,8 @@ function NavbarContent() {
 
   return (
     <header>
-      {/* font-sans ki jagah font-mono use kiya hai */}
-      <nav className="fixed z-50 w-full top-0 font-mono">
+      {/* font-sans ki jagah font-sans use kiya hai */}
+      <nav className="fixed z-50 w-full top-0 font-sans">
         <div
           className={cn(
             "mx-auto transition-all duration-300 w-full",
@@ -110,10 +110,10 @@ function NavbarContent() {
 
             {/* Desktop Left Nav */}
             <div className="hidden lg:flex flex-1 justify-end items-center gap-8 pr-12">
-              <Link href="/" className={cn("text-[17px] font-medium transition-colors hover:text-[#ea0b60]", pathname === "/" ? "text-[#ea0b60]" : "text-gray-800")}>
+              <Link href="/" className={cn("text-[17px] font-medium transition-colors hover:text-[#E30A5C]", pathname === "/" ? "text-[#E30A5C]" : "text-gray-800")}>
                 Home
               </Link>
-              <Link href="/about-us/" className={cn("text-[17px] font-medium transition-colors hover:text-[#ea0b60]", pathname === "/about-us/" ? "text-[#ea0b60]" : "text-gray-800")}>
+              <Link href="/about-us/" className={cn("text-[17px] font-medium transition-colors hover:text-[#E30A5C]", pathname === "/about-us" ? "text-[#E30A5C]" : "text-gray-800")}>
                 About us
               </Link>
 
@@ -122,14 +122,14 @@ function NavbarContent() {
                 onMouseEnter={() => setServicesHovered(true)}
                 onMouseLeave={() => setServicesHovered(false)}
               >
-                <div className={cn("flex items-center gap-1 text-[17px] font-medium transition-colors", servicesHovered || pathname.includes('development') || pathname.includes('design') ? "text-[#ea0b60]" : "text-gray-800")}>
+                <div className={cn("flex items-center gap-1 text-[17px] font-medium transition-colors", servicesHovered || pathname.includes('development') || pathname.includes('design') ? "text-[#E30A5C]" : "text-gray-800")}>
                   Services
-                  {/* {servicesHovered ? <ChevronDown size={18} className="text-[#ea0b60] transition-transform duration-200" /> : <ChevronRight size={18} className="transition-transform duration-200" />} */}
+                  {/* {servicesHovered ? <ChevronDown size={18} className="text-[#E30A5C] transition-transform duration-200" /> : <ChevronRight size={18} className="transition-transform duration-200" />} */}
                   <ChevronDown
   size={18}
   className={cn(
     "transition-transform duration-200",
-    servicesHovered ? "text-[#ea0b60] rotate-180" : "text-gray-800"
+    servicesHovered ? "text-[#E30A5C] rotate-180" : "text-gray-800"
   )}
 />
                 </div>
@@ -158,8 +158,8 @@ function NavbarContent() {
                               className={cn(
                                 "w-full text-left px-5 py-3 rounded-lg text-[15px] font-semibold transition-all duration-200 cursor-pointer",
                                 activeServicesTab === tabId
-                                  ? "bg-[#ea0b60] text-white shadow-sm"
-                                  : "text-gray-600 hover:bg-[#ea0b60]/10 hover:text-[#ea0b60]"
+                                  ? "bg-[#E30A5C] text-white shadow-sm"
+                                  : "text-gray-600 hover:bg-[#E30A5C]/10 hover:text-[#E30A5C]"
                               )}
                             >
                               {servicesTabs[tabId].label}
@@ -187,13 +187,13 @@ function NavbarContent() {
                                     href={item.href}
                                     className={cn(
                                       "text-[15px] block transition-colors leading-snug font-medium relative w-fit group",
-                                      isUrlActive(item.href) ? "text-[#ea0b60]" : "text-gray-600 hover:text-[#ea0b60]"
+                                      isUrlActive(item.href) ? "text-[#E30A5C]" : "text-gray-600 hover:text-[#E30A5C]"
                                     )}
                                   >
                                     {item.name}
                                     <span
                                       className={cn(
-                                        "absolute left-0 bottom-[-2px] h-[2px] bg-[#ea0b60] transition-all duration-300 ease-out",
+                                        "absolute left-0 bottom-[-2px] h-[2px] bg-[#E30A5C] transition-all duration-300 ease-out",
                                         isUrlActive(item.href) ? "w-full" : "w-0 group-hover:w-full"
                                       )}
                                     />
@@ -218,23 +218,23 @@ function NavbarContent() {
             {/* Desktop Right Nav */}
             <div className="hidden lg:flex flex-1 justify-between items-center pl-12">
               <div className="flex items-center gap-8">
-                 <Link href="/blogs" className={cn("text-[17px] font-medium transition-colors hover:text-[#ea0b60]", pathname === "/blogs" ? "text-[#ea0b60]" : "text-gray-800")}>
+                 <Link href="/blogs" className={cn("text-[17px] font-medium transition-colors hover:text-[#E30A5C]", pathname === "/blogs" ? "text-[#E30A5C]" : "text-gray-800")}>
                   Blogs
                 </Link>
-                <Link href="/projects/" className={cn("text-[17px] font-medium transition-colors hover:text-[#ea0b60]", pathname === "/portfolio" ? "text-[#ea0b60]" : "text-gray-800")}>
+                <Link href="/projects/" className={cn("text-[17px] font-medium transition-colors hover:text-[#E30A5C]", pathname === "/projects" ? "text-[#E30A5C]" : "text-gray-800")}>
                   Portfolio
                 </Link>
-                {/* <Link href="/awards" className={cn("text-[17px] font-medium transition-colors hover:text-[#ea0b60]", pathname === "/awards" ? "text-[#ea0b60]" : "text-gray-800")}>
+                {/* <Link href="/awards" className={cn("text-[17px] font-medium transition-colors hover:text-[#E30A5C]", pathname === "/awards" ? "text-[#E30A5C]" : "text-gray-800")}>
                   Awards
                 </Link> */}
-                {/* <Link href="/blogs" className={cn("text-[17px] font-medium transition-colors hover:text-[#ea0b60]", pathname === "/blogs" ? "text-[#ea0b60]" : "text-gray-800")}>
+                {/* <Link href="/blogs" className={cn("text-[17px] font-medium transition-colors hover:text-[#E30A5C]", pathname === "/blogs" ? "text-[#E30A5C]" : "text-gray-800")}>
                   Blogs
                 </Link> */}
               </div>
 
               {/* Contact Button */}
               <div className="relative shrink-0" onMouseEnter={() => setContactHovered(true)} onMouseLeave={() => setContactHovered(false)}>
-                <Button className="bg-[#ea0b60] hover:bg-[#7a1534] text-white rounded-md px-6 py-2 h-11 text-[15px] font-medium transition-all flex items-center gap-1 shadow-md">
+                <Button className="bg-[#E30A5C] hover:bg-[#7a1534] text-white rounded-md px-6 py-2 h-11 text-[15px] font-medium transition-all flex items-center gap-1 shadow-md">
                   Contact Us <ChevronDown size={18} className={cn("transition-transform duration-200", contactHovered && "rotate-180")} />
                 </Button>
 
@@ -247,11 +247,11 @@ function NavbarContent() {
                       className="absolute right-0 top-[100%] mt-2 w-52 bg-white border border-gray-100 rounded-lg shadow-xl z-50 overflow-hidden"
                     >
                       <div className="p-2 flex flex-col gap-1">
-                        <Link href="/contact?mode=book" className="flex items-center gap-2 p-3 text-sm font-medium text-gray-700 hover:bg-[#ea0b60]/10 hover:text-[#ea0b60] rounded-md transition-all">
-                          <Calendar size={16} className="text-[#ea0b60]" /> Book 1 on 1
+                        <Link href="/contact?mode=book" className="flex items-center gap-2 p-3 text-sm font-medium text-gray-700 hover:bg-[#E30A5C]/10 hover:text-[#E30A5C] rounded-md transition-all">
+                          <Calendar size={16} className="text-[#E30A5C]" /> Book 1 on 1
                         </Link>
-                        <Link href="/contact?mode=message" className="flex items-center gap-2 p-3 text-sm font-medium text-gray-700 hover:bg-[#ea0b60]/10 hover:text-[#ea0b60] rounded-md transition-all">
-                          <MessageSquare size={16} className="text-[#ea0b60]" /> Get Quote
+                        <Link href="/contact?mode=message" className="flex items-center gap-2 p-3 text-sm font-medium text-gray-700 hover:bg-[#E30A5C]/10 hover:text-[#E30A5C] rounded-md transition-all">
+                          <MessageSquare size={16} className="text-[#E30A5C]" /> Get Quote
                         </Link>
                       </div>
                     </motion.div>
@@ -262,7 +262,7 @@ function NavbarContent() {
 
             {/* Mobile Menu Toggle */}
             <div className="lg:hidden flex items-center justify-end flex-1">
-              <button onClick={() => setMenuState(!menuState)} className="relative z-20 p-2 text-gray-800">
+              <button type="button" aria-label={menuState ? "Close menu" : "Open menu"} aria-expanded={menuState} onClick={() => setMenuState(!menuState)} className="relative z-20 p-2 text-gray-800">
                 {menuState ? <X size={28} /> : <Menu size={28} />}
               </button>
             </div>
@@ -282,7 +282,7 @@ function NavbarContent() {
                     <li><Link href="/" onClick={() => setMenuState(false)} className="text-[17px] font-medium text-gray-800">Home</Link></li>
                     <li><Link href="/about-us/" onClick={() => setMenuState(false)} className="text-[17px] font-medium text-gray-800">About us</Link></li>
                     <li className="border-y py-4 my-2">
-                      <div className="text-[17px] font-semibold text-[#ea0b60] mb-3">Services</div>
+                      <div className="text-[17px] font-semibold text-[#E30A5C] mb-3">Services</div>
                       <div className="flex flex-col gap-2">
                         {serviceTabOrder.map((tabId) => (
                           <div key={tabId}>
@@ -291,7 +291,7 @@ function NavbarContent() {
                               className={cn(
                                 "w-full flex items-center justify-between px-4 py-2.5 rounded-lg text-[15px] font-semibold transition-all duration-200",
                                 activeMobileTab === tabId
-                                  ? "bg-[#ea0b60] text-white"
+                                  ? "bg-[#E30A5C] text-white"
                                   : "bg-gray-100 text-gray-700"
                               )}
                             >
@@ -311,14 +311,14 @@ function NavbarContent() {
                                   animate={{ opacity: 1, height: "auto" }}
                                   exit={{ opacity: 0, height: 0 }}
                                   transition={{ duration: 0.2 }}
-                                  className="overflow-hidden pl-4 mt-1 border-l-2 border-[#ea0b60]/30"
+                                  className="overflow-hidden pl-4 mt-1 border-l-2 border-[#E30A5C]/30"
                                 >
                                   {servicesTabs[tabId].items.map((item) => (
                                     <li key={item.name} className="py-1.5">
                                       <Link
                                         href={item.href}
                                         onClick={() => setMenuState(false)}
-                                        className="text-sm text-gray-600 font-medium hover:text-[#ea0b60] transition-colors"
+                                        className="text-sm text-gray-600 font-medium hover:text-[#E30A5C] transition-colors"
                                       >
                                         {item.name}
                                       </Link>
@@ -338,10 +338,10 @@ function NavbarContent() {
                   </ul>
 
                   <div className="mt-6 space-y-3">
-                    <Link href="/contact?mode=book" onClick={() => setMenuState(false)} className="flex items-center justify-center w-full gap-2 p-3 bg-[#ea0b60]/10 text-[#ea0b60] rounded-md font-medium text-[15px]">
+                    <Link href="/contact?mode=book" onClick={() => setMenuState(false)} className="flex items-center justify-center w-full gap-2 p-3 bg-[#E30A5C]/10 text-[#E30A5C] rounded-md font-medium text-[15px]">
                       <Calendar size={18} /> Book 1:1 consultation
                     </Link>
-                    <Link href="/contact?mode=message" onClick={() => setMenuState(false)} className="flex items-center justify-center w-full gap-2 p-3 bg-[#ea0b60] text-white rounded-md font-medium text-[15px]">
+                    <Link href="/contact?mode=message" onClick={() => setMenuState(false)} className="flex items-center justify-center w-full gap-2 p-3 bg-[#E30A5C] text-white rounded-md font-medium text-[15px]">
                       <MessageSquare size={18} /> Send a Message
                     </Link>
                   </div>

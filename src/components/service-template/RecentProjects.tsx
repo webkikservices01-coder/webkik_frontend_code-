@@ -28,7 +28,7 @@ export default function RecentProjects({
           <span className="text-xs md:text-sm font-bold uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
             {label}
           </span>
-          <h2 className="text-2xl md:text-4xl font-bold text-[#EA0B60] mt-2 mb-4">{title}</h2>
+          <h2 className="text-2xl md:text-4xl font-bold text-[#E30A5C] mt-2 mb-4">{title}</h2>
           <p className="text-neutral-600 dark:text-neutral-400">{subtitle}</p>
         </div>
 
@@ -52,14 +52,14 @@ export default function RecentProjects({
                 />
               </div>
               <div className="p-5">
-                <p className="text-xs font-bold uppercase tracking-wide text-[#EA0B60] mb-1">{project.category}</p>
+                <p className="text-xs font-bold uppercase tracking-wide text-[#E30A5C] mb-1">{project.category}</p>
                 <h3 className="font-bold text-neutral-900 dark:text-neutral-100 mb-2">{project.title}</h3>
                 {project.tags && (
                   <div className="flex flex-wrap gap-1.5">
                     {project.tags.map((tag) => (
                       <span
                         key={tag}
-                        className="text-[10px] font-bold uppercase tracking-wide px-2 py-1 rounded bg-gradient-to-r from-[#EA0B60] to-purple-600 text-white"
+                        className="text-[10px] font-bold uppercase tracking-wide px-2 py-1 rounded bg-gradient-to-r from-[#E30A5C] to-purple-600 text-white"
                       >
                         {tag}
                       </span>
@@ -74,7 +74,7 @@ export default function RecentProjects({
         <div className="flex justify-center">
           <Link
             href={viewAllHref}
-            className="inline-flex items-center gap-2 bg-[#EA0B60] hover:bg-[#c8094f] text-white font-bold rounded-full px-6 py-3 transition-colors"
+            className="inline-flex items-center gap-2 bg-[#E30A5C] hover:bg-[#c8094f] text-white font-bold rounded-full px-6 py-3 transition-colors"
           >
             View All Projects <ArrowUpRight className="w-4 h-4" />
           </Link>

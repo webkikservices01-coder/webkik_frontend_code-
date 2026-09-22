@@ -14,7 +14,7 @@ export default function BlogDetailPage() {
   }
 
   return (
-    <main className="relative min-h-screen bg-white dark:bg-neutral-950 font-mono text-neutral-900 dark:text-neutral-100">
+    <main className="relative min-h-screen bg-white dark:bg-neutral-950 font-sans text-neutral-900 dark:text-neutral-100">
       <HeroNavbar />
 
       {/* Background Grid Pattern */}

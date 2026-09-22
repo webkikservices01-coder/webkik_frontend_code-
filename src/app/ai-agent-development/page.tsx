@@ -22,7 +22,7 @@ const data: ServicePageData = {
     title: "Everything An Agent Needs To Be Useful",
     subtitle: "Reasoning, memory, and autonomy — engineered into every deployment.",
     cards: [
-      { icon: Bot, iconColor: "text-[#EA0B60]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Custom LLM Training", description: "Fine-tuned on your docs, tone and product knowledge." },
+      { icon: Bot, iconColor: "text-[#E30A5C]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Custom LLM Training", description: "Fine-tuned on your docs, tone and product knowledge." },
       { icon: Wrench, iconColor: "text-blue-500", iconBg: "bg-blue-50 dark:bg-blue-500/10", title: "Tool Calling & Actions", description: "Agents call APIs, query databases and take real actions across your stack." },
       { icon: GitBranch, iconColor: "text-purple-500", iconBg: "bg-purple-50 dark:bg-purple-500/10", title: "Autonomous Workflows", description: "From simple chatbots to multi-step workflows that run with little or no human input." },
       { icon: Globe, iconColor: "text-green-500", iconBg: "bg-green-50 dark:bg-green-500/10", title: "Multi-Channel & Multilingual", description: "Web, WhatsApp, Slack, voice — speaking 50+ languages out of the box." },

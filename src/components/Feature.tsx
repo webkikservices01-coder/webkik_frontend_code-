@@ -110,7 +110,7 @@ export const SkeletonOne = () => {
     <div className="relative flex py-8 px-2 gap-10 h-full">
       <div className="w-full p-5 mx-auto bg-white dark:bg-neutral-900 shadow-2xl group h-full rounded-xl">
         <div className="flex flex-1 w-full h-full flex-col space-y-2">
-          <img
+          <img loading="lazy" decoding="async"
             src="/linear.webp"
             alt="header"
             width={800}
@@ -135,7 +135,7 @@ export const SkeletonThree = () => {
     >
       <div className="w-full mx-auto bg-transparent dark:bg-transparent group h-full">
         <div className="flex flex-1 w-full h-full flex-col space-y-2 relative">
-          <img
+          <img loading="lazy" decoding="async"
             src="https://assets.aceternity.com/fireship.jpg"
             alt="header"
             width={800}
@@ -187,7 +187,7 @@ export const SkeletonTwo = () => {
             whileTap="whileTap"
             className="rounded-xl -mr-4 mt-4 p-1 bg-white dark:bg-neutral-800 dark:border-neutral-700 border border-neutral-100 shrink-0 overflow-hidden"
           >
-            <img
+            <img loading="lazy" decoding="async"
               src={image}
               alt="bali images"
               width="500"
@@ -209,7 +209,7 @@ export const SkeletonTwo = () => {
             whileTap="whileTap"
             className="rounded-xl -mr-4 mt-4 p-1 bg-white dark:bg-neutral-800 dark:border-neutral-700 border border-neutral-100 shrink-0 overflow-hidden"
           >
-            <img
+            <img loading="lazy" decoding="async"
               src={image}
               alt="bali images"
               width="500"

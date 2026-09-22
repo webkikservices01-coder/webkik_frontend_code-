@@ -1,0 +1,52 @@
+# Webkik: Apache rules for Hostinger (copied into dist/ by "npm run build").
+#
+# Every real page is a physical folder with its own index.html (see scripts/prerender.mjs), e.g.
+#   /seo/  ->  seo/index.html   (its own title, canonical, schema and content)
+# so there is deliberately NO "send everything to index.html" SPA rewrite here. That rewrite is what
+# made unknown URLs return 200 with the HOMEPAGE canonical (soft 404). Unknown URLs now return a
+# real 404 using 404.html (which is noindex).
+#
+# NOTE: uploading dist/ replaces any .htaccess already on the server. If the old one had other rules
+# (www redirect, https redirect), merge them into this file before deploying.
+
+DirectoryIndex index.html
+Options -Indexes
+
+# /seo -> /seo/ (301). Matches the trailing-slash canonicals and sitemap.
+DirectorySlash On
+
+ErrorDocument 404 /404.html
+
+# ---- Speed: compression -----------------------------------------------------------------------
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/xml application/json
+  AddOutputFilterByType DEFLATE application/javascript text/javascript application/xml+rss image/svg+xml
+</IfModule>
+
+# ---- Speed: browser caching -------------------------------------------------------------------
+# /assets/* files have a content hash in their name (index-DoprsXVz.js), so they can be cached for a
+# year. Images/fonts/video rarely change. HTML is always revalidated so new deploys show immediately.
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+  ExpiresByType text/javascript "access plus 1 year"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/jpeg "access plus 6 months"
+  ExpiresByType image/webp "access plus 6 months"
+  ExpiresByType image/avif "access plus 6 months"
+  ExpiresByType image/svg+xml "access plus 6 months"
+  ExpiresByType image/x-icon "access plus 6 months"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType video/mp4 "access plus 6 months"
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "\.(js|css)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(html)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>

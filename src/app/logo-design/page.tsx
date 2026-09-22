@@ -3,6 +3,7 @@
 import { Pencil, Grid3X3, Palette, FileCode } from "lucide-react";
 import ServicePageLayout from "@/components/service-template/ServicePageLayout";
 import type { ServicePageData } from "@/components/service-template/types";
+import { logoDesignFaq } from "@/constants/service-faqs";
 
 const data: ServicePageData = {
   hero: {
@@ -24,7 +25,7 @@ const data: ServicePageData = {
     cards: [
       { icon: Pencil, iconColor: "text-blue-500", iconBg: "bg-blue-50 dark:bg-blue-500/10", title: "Minimalist", description: "Clean, simple marks that scale perfectly at any size." },
       { icon: Grid3X3, iconColor: "text-purple-500", iconBg: "bg-purple-50 dark:bg-purple-500/10", title: "Abstract & 3D", description: "Geometric and isometric marks with a modern feel." },
-      { icon: Palette, iconColor: "text-[#EA0B60]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Wordmark", description: "Typography-led logos that build brand recall." },
+      { icon: Palette, iconColor: "text-[#E30A5C]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Wordmark", description: "Typography-led logos that build brand recall." },
       { icon: FileCode, iconColor: "text-green-500", iconBg: "bg-green-50 dark:bg-green-500/10", title: "Mascot & Vintage", description: "Character-driven and retro-inspired logo designs." },
     ],
   },
@@ -49,11 +50,7 @@ const data: ServicePageData = {
       { num: "04", title: "Delivery", description: "You get the final logo in every format imaginable for print and web." },
     ],
   },
-  faq: [
-    { question: "What files do I get?", answer: "We provide high-res JPG, PNG (Transparent), PDF, and fully editable source files (AI/EPS) so you can print it on a billboard or a business card." },
-    { question: "Do I own the copyright?", answer: "Yes. Upon final payment, full intellectual property rights are transferred to you. We just reserve the right to display it in our portfolio." },
-    { question: "How does the revision process work?", answer: "We design initial concepts based on your brief. You pick one, and we refine it (colors, fonts, layout) until you are 100% happy." },
-  ],
+  faq: logoDesignFaq,
 };
 
 export default function LogoDesignPage() {

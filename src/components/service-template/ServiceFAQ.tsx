@@ -18,7 +18,7 @@ export default function ServiceFAQ({ items }: Props) {
           <span className="text-xs md:text-sm font-bold uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
             FAQ
           </span>
-          <h2 className="text-2xl md:text-4xl font-bold text-[#EA0B60] mt-2">
+          <h2 className="text-2xl md:text-4xl font-bold text-[#E30A5C] mt-2">
             Frequently Asked Questions
           </h2>
         </div>

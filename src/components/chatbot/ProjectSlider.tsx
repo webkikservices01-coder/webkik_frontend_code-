@@ -17,7 +17,7 @@ const ProjectCard = ({ slug }: { slug: string }) => {
     <motion.div initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }}
       className="flex-none w-[200px] bg-[#141414] rounded-xl overflow-hidden border border-[#272727] snap-start hover:border-[#3a3a3a] transition-colors">
       <div className="h-[108px] overflow-hidden bg-[#0d0d0d]">
-        <img src={imgSrc} alt={project.title}
+        <img loading="lazy" decoding="async" src={imgSrc} alt={project.title}
           className="w-full h-full object-cover hover:scale-105 transition-transform duration-500" />
       </div>
       <div className="p-2.5 space-y-1.5">

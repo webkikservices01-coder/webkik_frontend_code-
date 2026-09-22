@@ -21,7 +21,7 @@
 // const FEATURES = [
 //   { title: "Great Culture", desc: "Collaborative and friendly environment.", icon: <Monitor className="text-blue-500"/> },
 //   { title: "Flexible Hours", desc: "Focus on output, not hours.", icon: <Coffee className="text-orange-500"/> },
-//   { title: "High Growth", desc: "Work on enterprise-level projects.", icon: <Zap className="text-[#EA0B60]"/> },
+//   { title: "High Growth", desc: "Work on enterprise-level projects.", icon: <Zap className="text-[#E30A5C]"/> },
 //   { 
 //     title: "Mentorship & Learning", // <-- Yeh change kiya hai
 //     desc: "Direct access to seniors & premium courses.", 
@@ -114,7 +114,7 @@
 //   };
 
 //   return (
-//     <main className="min-h-screen relative overflow-x-hidden font-mono bg-white dark:bg-neutral-950 selection:bg-[#EA0B60] selection:text-white">
+//     <main className="min-h-screen relative overflow-x-hidden font-sans bg-white dark:bg-neutral-950 selection:bg-[#E30A5C] selection:text-white">
       
 //       {/* Background Grid */}
 //       <div
@@ -145,11 +145,11 @@
 //           initial="hidden" animate="visible" variants={fadeInUp}
 //           className="text-center mb-16"
 //         >
-//           <span className="px-3 py-1 rounded-full bg-pink-50 dark:bg-pink-900/30 border border-pink-200 dark:border-pink-800 text-[#EA0B60] text-[10px] font-bold tracking-widest uppercase mb-6 inline-flex items-center gap-2">
-//             <span className="w-1.5 h-1.5 rounded-full bg-[#EA0B60] animate-pulse"/> Join The Revolution
+//           <span className="px-3 py-1 rounded-full bg-pink-50 dark:bg-pink-900/30 border border-pink-200 dark:border-pink-800 text-[#E30A5C] text-[10px] font-bold tracking-widest uppercase mb-6 inline-flex items-center gap-2">
+//             <span className="w-1.5 h-1.5 rounded-full bg-[#E30A5C] animate-pulse"/> Join The Revolution
 //           </span>
 //           <h1 className="text-4xl md:text-6xl font-black text-neutral-900 dark:text-white mb-6">
-//             Why Build With <span className="text-[#EA0B60]">Webkik?</span>
+//             Why Build With <span className="text-[#E30A5C]">Webkik?</span>
 //           </h1>
 //           <p className="text-lg text-neutral-600 dark:text-neutral-400 max-w-2xl mx-auto">
 //             We are not just a service company. We are a tech lab. 
@@ -165,7 +165,7 @@
 //                initial={{ opacity: 0, y: 20 }}
 //                whileInView={{ opacity: 1, y: 0 }}
 //                transition={{ delay: i * 0.1 }}
-//                className="p-6 rounded-2xl bg-neutral-50 dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 hover:border-[#EA0B60] transition-colors group"
+//                className="p-6 rounded-2xl bg-neutral-50 dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 hover:border-[#E30A5C] transition-colors group"
 //              >
 //                 <div className="w-10 h-10 bg-white dark:bg-black rounded-lg flex items-center justify-center mb-4 shadow-sm border border-neutral-200 dark:border-neutral-800 group-hover:scale-110 transition-transform">
 //                   {feat.icon}
@@ -192,7 +192,7 @@
 //             className="bg-neutral-50 dark:bg-neutral-900 p-6 md:p-8 rounded-3xl border border-neutral-200 dark:border-neutral-800 shadow-2xl relative overflow-hidden"
 //           >
 //             {/* Decorative Element */}
-//             <div className="absolute top-0 right-0 w-32 h-32 bg-[#EA0B60]/10 blur-[50px] rounded-full pointer-events-none" />
+//             <div className="absolute top-0 right-0 w-32 h-32 bg-[#E30A5C]/10 blur-[50px] rounded-full pointer-events-none" />
 
 //             <div className="grid md:grid-cols-2 gap-6 mb-6">
 //               {/* Name */}
@@ -200,7 +200,7 @@
 //                 <label className="text-xs font-bold uppercase tracking-wider text-neutral-500 dark:text-neutral-400">Full Name</label>
 //                 <input 
 //                   required type="text" name="name" placeholder="John Doe" value={formData.name}
-//                   className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#EA0B60] transition-all"
+//                   className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#E30A5C] transition-all"
 //                   onChange={handleChange}
 //                 />
 //               </div>
@@ -210,7 +210,7 @@
 //                 <label className="text-xs font-bold uppercase tracking-wider text-neutral-500 dark:text-neutral-400">Email Address</label>
 //                 <input 
 //                   required type="email" name="email" placeholder="john@example.com" value={formData.email}
-//                   className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#EA0B60] transition-all"
+//                   className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#E30A5C] transition-all"
 //                   onChange={handleChange}
 //                 />
 //               </div>
@@ -219,14 +219,14 @@
 //             <div className="grid md:grid-cols-2 gap-6 mb-6">
 //                 {/* 1. Select Position */}
 //                 <div className="space-y-2">
-//                     <label className="text-xs font-bold uppercase tracking-wider text-[#EA0B60] flex items-center gap-2">
+//                     <label className="text-xs font-bold uppercase tracking-wider text-[#E30A5C] flex items-center gap-2">
 //                         Select Position <CheckCircle2 className="w-3 h-3"/>
 //                     </label>
 //                     <div className="relative">
 //                         <Briefcase className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-neutral-400"/>
 //                         <select 
 //                         required name="role" value={formData.role}
-//                         className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 pl-10 text-sm appearance-none focus:outline-none focus:ring-2 focus:ring-[#EA0B60] transition-all cursor-pointer text-neutral-700 dark:text-neutral-200"
+//                         className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 pl-10 text-sm appearance-none focus:outline-none focus:ring-2 focus:ring-[#E30A5C] transition-all cursor-pointer text-neutral-700 dark:text-neutral-200"
 //                         onChange={handleChange}
 //                         >
 //                         <option value="" disabled>-- Role --</option>
@@ -249,7 +249,7 @@
 //                         <Clock className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-neutral-400"/>
 //                         <select 
 //                         required name="type" value={formData.type}
-//                         className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 pl-10 text-sm appearance-none focus:outline-none focus:ring-2 focus:ring-[#EA0B60] transition-all cursor-pointer text-neutral-700 dark:text-neutral-200"
+//                         className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 pl-10 text-sm appearance-none focus:outline-none focus:ring-2 focus:ring-[#E30A5C] transition-all cursor-pointer text-neutral-700 dark:text-neutral-200"
 //                         onChange={handleChange}
 //                         >
 //                         <option value="" disabled>-- Type --</option>
@@ -271,7 +271,7 @@
 //                 <UploadCloud className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-neutral-400"/>
 //                 <input 
 //                   type="url" name="portfolio" placeholder="https://github.com/yourusername" value={formData.portfolio}
-//                   className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 pl-10 text-sm focus:outline-none focus:ring-2 focus:ring-[#EA0B60] transition-all"
+//                   className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 pl-10 text-sm focus:outline-none focus:ring-2 focus:ring-[#E30A5C] transition-all"
 //                   onChange={handleChange}
 //                 />
 //               </div>
@@ -282,7 +282,7 @@
 //               <label className="text-xs font-bold uppercase tracking-wider text-neutral-500 dark:text-neutral-400">Why should we hire you?</label>
 //               <textarea 
 //                 rows={4} name="message" placeholder="Tell us about your skills and experience..." value={formData.message}
-//                 className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#EA0B60] transition-all resize-none"
+//                 className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#E30A5C] transition-all resize-none"
 //                 onChange={handleChange}
 //               />
 //             </div>
@@ -290,7 +290,7 @@
 //             {/* Submit Button with Loader */}
 //             <Button 
 //               disabled={isSubmitting}
-//               className="w-full h-12 bg-[#EA0B60] hover:bg-[#c00946] text-white rounded-xl text-base font-bold shadow-lg shadow-[#EA0B60]/25 transition-all hover:-translate-y-1 disabled:opacity-70 disabled:cursor-not-allowed"
+//               className="w-full h-12 bg-[#E30A5C] hover:bg-[#c00946] text-white rounded-xl text-base font-bold shadow-lg shadow-[#E30A5C]/25 transition-all hover:-translate-y-1 disabled:opacity-70 disabled:cursor-not-allowed"
 //             >
 //               {isSubmitting ? (
 //                 <>
@@ -327,6 +327,8 @@ import { Button } from "@/components/ui/button";
 import { useTheme } from "next-themes";
 import HeroNavbar from "@/components/HeroNavbar";
 import Footer from "@/components/Footer";
+import HighlightText from "@/components/HighlightText";
+import { usePageH1 } from "@/seo/usePageH1";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
@@ -336,7 +338,7 @@ const fadeInUp = {
 const FEATURES = [
   { title: "Great Culture", desc: "Collaborative and friendly environment.", icon: <Monitor className="text-blue-500"/> },
   { title: "Flexible Hours", desc: "Focus on output, not hours.", icon: <Coffee className="text-orange-500"/> },
-  { title: "High Growth", desc: "Work on enterprise-level projects.", icon: <Zap className="text-[#EA0B60]"/> },
+  { title: "High Growth", desc: "Work on enterprise-level projects.", icon: <Zap className="text-[#E30A5C]"/> },
   { 
     title: "Mentorship & Learning", 
     desc: "Direct access to seniors & premium courses.", 
@@ -359,6 +361,7 @@ const EMPLOYMENT_TYPES = [
 ];
 
 export default function CareerPage() {
+  const h1 = usePageH1();
   const { theme } = useTheme();
   const isDark = theme === "dark";
   
@@ -415,7 +418,7 @@ export default function CareerPage() {
   };
 
   return (
-    <main className="min-h-screen relative overflow-x-hidden font-mono bg-white dark:bg-neutral-950 selection:bg-[#EA0B60] selection:text-white">
+    <main className="min-h-screen relative overflow-x-hidden font-sans bg-white dark:bg-neutral-950 selection:bg-[#E30A5C] selection:text-white">
       
       {/* Background Grid */}
       <div
@@ -446,12 +449,13 @@ export default function CareerPage() {
           initial="hidden" animate="visible" variants={fadeInUp}
           className="text-center mb-16"
         >
-          <span className="px-3 py-1 rounded-full bg-pink-50 dark:bg-pink-900/30 border border-pink-200 dark:border-pink-800 text-[#EA0B60] text-[10px] font-bold tracking-widest uppercase mb-6 inline-flex items-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#EA0B60] animate-pulse"/> Join The Revolution
+          <span className="px-3 py-1 rounded-full bg-pink-50 dark:bg-pink-900/30 border border-pink-200 dark:border-pink-800 text-[#E30A5C] text-[10px] font-bold tracking-widest uppercase mb-6 inline-flex items-center gap-2">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#E30A5C] animate-pulse"/> Join The Revolution
           </span>
-          <h1 className="text-4xl md:text-6xl font-black text-neutral-900 dark:text-white mb-6">
-            Why Build With <span className="text-[#EA0B60]">Webkik?</span>
+          <h1 className="text-4xl md:text-6xl font-black text-neutral-900 dark:text-white mb-4">
+            <HighlightText text={h1?.text ?? "Careers at Webkik"} highlight="Webkik" className="text-[#E30A5C]" />
           </h1>
+          <p className="text-2xl font-bold text-neutral-800 dark:text-neutral-200 mb-4">Why Build With Webkik?</p>
           <p className="text-lg text-neutral-600 dark:text-neutral-400 max-w-2xl mx-auto">
             We are not just a service company. We are a tech lab. 
             Join us to build high-performance systems, not just websites.
@@ -466,7 +470,7 @@ export default function CareerPage() {
                initial={{ opacity: 0, y: 20 }}
                whileInView={{ opacity: 1, y: 0 }}
                transition={{ delay: i * 0.1 }}
-               className="p-6 rounded-2xl bg-neutral-50 dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 hover:border-[#EA0B60] transition-colors group"
+               className="p-6 rounded-2xl bg-neutral-50 dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 hover:border-[#E30A5C] transition-colors group"
              >
                 <div className="w-10 h-10 bg-white dark:bg-black rounded-lg flex items-center justify-center mb-4 shadow-sm border border-neutral-200 dark:border-neutral-800 group-hover:scale-110 transition-transform">
                   {feat.icon}
@@ -492,14 +496,14 @@ export default function CareerPage() {
             onSubmit={handleSubmit}
             className="bg-neutral-50 dark:bg-neutral-900 p-6 md:p-8 rounded-3xl border border-neutral-200 dark:border-neutral-800 shadow-2xl relative overflow-hidden"
           >
-            <div className="absolute top-0 right-0 w-32 h-32 bg-[#EA0B60]/10 blur-[50px] rounded-full pointer-events-none" />
+            <div className="absolute top-0 right-0 w-32 h-32 bg-[#E30A5C]/10 blur-[50px] rounded-full pointer-events-none" />
 
             <div className="grid md:grid-cols-2 gap-6 mb-6">
               <div className="space-y-2">
                 <label className="text-xs font-bold uppercase tracking-wider text-neutral-500 dark:text-neutral-400">Full Name</label>
                 <input 
                   required type="text" name="name" placeholder="John Doe" value={formData.name}
-                  className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#EA0B60] transition-all"
+                  className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#E30A5C] transition-all"
                   onChange={handleChange}
                 />
               </div>
@@ -507,7 +511,7 @@ export default function CareerPage() {
                 <label className="text-xs font-bold uppercase tracking-wider text-neutral-500 dark:text-neutral-400">Email Address</label>
                 <input 
                   required type="email" name="email" placeholder="john@example.com" value={formData.email}
-                  className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#EA0B60] transition-all"
+                  className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#E30A5C] transition-all"
                   onChange={handleChange}
                 />
               </div>
@@ -515,14 +519,14 @@ export default function CareerPage() {
 
             <div className="grid md:grid-cols-2 gap-6 mb-6">
                 <div className="space-y-2">
-                    <label className="text-xs font-bold uppercase tracking-wider text-[#EA0B60] flex items-center gap-2">
+                    <label className="text-xs font-bold uppercase tracking-wider text-[#E30A5C] flex items-center gap-2">
                         Select Position <CheckCircle2 className="w-3 h-3"/>
                     </label>
                     <div className="relative">
                         <Briefcase className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-neutral-400"/>
                         <select 
                         required name="role" value={formData.role}
-                        className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 pl-10 text-sm appearance-none focus:outline-none focus:ring-2 focus:ring-[#EA0B60] transition-all cursor-pointer text-neutral-700 dark:text-neutral-200"
+                        className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 pl-10 text-sm appearance-none focus:outline-none focus:ring-2 focus:ring-[#E30A5C] transition-all cursor-pointer text-neutral-700 dark:text-neutral-200"
                         onChange={handleChange}
                         >
                         <option value="" disabled>-- Role --</option>
@@ -544,7 +548,7 @@ export default function CareerPage() {
                         <Clock className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-neutral-400"/>
                         <select 
                         required name="type" value={formData.type}
-                        className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 pl-10 text-sm appearance-none focus:outline-none focus:ring-2 focus:ring-[#EA0B60] transition-all cursor-pointer text-neutral-700 dark:text-neutral-200"
+                        className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 pl-10 text-sm appearance-none focus:outline-none focus:ring-2 focus:ring-[#E30A5C] transition-all cursor-pointer text-neutral-700 dark:text-neutral-200"
                         onChange={handleChange}
                         >
                         <option value="" disabled>-- Type --</option>
@@ -565,7 +569,7 @@ export default function CareerPage() {
                 <UploadCloud className="absolute left-4 top-1/2 -translate-y-1/2 w-4 h-4 text-neutral-400"/>
                 <input 
                   type="url" name="portfolio" placeholder="https://github.com/yourusername" value={formData.portfolio}
-                  className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 pl-10 text-sm focus:outline-none focus:ring-2 focus:ring-[#EA0B60] transition-all"
+                  className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 pl-10 text-sm focus:outline-none focus:ring-2 focus:ring-[#E30A5C] transition-all"
                   onChange={handleChange}
                 />
               </div>
@@ -575,14 +579,14 @@ export default function CareerPage() {
               <label className="text-xs font-bold uppercase tracking-wider text-neutral-500 dark:text-neutral-400">Why should we hire you?</label>
               <textarea 
                 rows={4} name="message" placeholder="Tell us about your skills and experience..." value={formData.message}
-                className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#EA0B60] transition-all resize-none"
+                className="w-full bg-white dark:bg-neutral-950 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-[#E30A5C] transition-all resize-none"
                 onChange={handleChange}
               />
             </div>
 
             <Button 
               disabled={isSubmitting}
-              className="w-full h-12 bg-[#EA0B60] hover:bg-[#c00946] text-white rounded-xl text-base font-bold shadow-lg shadow-[#EA0B60]/25 transition-all hover:-translate-y-1 disabled:opacity-70 disabled:cursor-not-allowed"
+              className="w-full h-12 bg-[#E30A5C] hover:bg-[#c00946] text-white rounded-xl text-base font-bold shadow-lg shadow-[#E30A5C]/25 transition-all hover:-translate-y-1 disabled:opacity-70 disabled:cursor-not-allowed"
             >
               {isSubmitting ? (
                 <>

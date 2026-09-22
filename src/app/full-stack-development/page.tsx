@@ -25,7 +25,7 @@ const data: ServicePageData = {
     title: "Intelligent Capabilities",
     subtitle: "From generative AI to data pipelines, built on production-grade infrastructure.",
     cards: [
-      { icon: BrainCircuit, iconColor: "text-[#EA0B60]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Generative AI", description: "Content & code generation using GPT-4 / Claude." },
+      { icon: BrainCircuit, iconColor: "text-[#E30A5C]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Generative AI", description: "Content & code generation using GPT-4 / Claude." },
       { icon: MessageSquareCode, iconColor: "text-blue-500", iconBg: "bg-blue-50 dark:bg-blue-500/10", title: "Smart Chatbots", description: "Customer support agents trained on your data." },
       { icon: ScanFace, iconColor: "text-purple-500", iconBg: "bg-purple-50 dark:bg-purple-500/10", title: "Computer Vision", description: "Object detection, OCR & facial recognition." },
       { icon: BarChart4, iconColor: "text-yellow-500", iconBg: "bg-yellow-50 dark:bg-yellow-500/10", title: "Predictive Analytics", description: "Forecasting trends based on historical data." },

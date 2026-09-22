@@ -14,7 +14,7 @@ type ImageProps = {
   onClick?: React.MouseEventHandler<HTMLImageElement>;
 };
 
-export default function Image({ src, alt, fill, width, height, className, style, draggable, onClick }: ImageProps) {
+export default function Image({ src, alt, fill, width, height, priority, className, style, draggable, onClick }: ImageProps) {
   const fillStyle: React.CSSProperties = fill
     ? { position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: style?.objectFit ?? "cover" }
     : {};
@@ -22,6 +22,9 @@ export default function Image({ src, alt, fill, width, height, className, style,
     <img
       src={src}
       alt={alt}
+      loading={priority ? "eager" : "lazy"}
+      decoding="async"
+      fetchPriority={priority ? "high" : undefined}
       width={!fill ? width : undefined}
       height={!fill ? height : undefined}
       draggable={draggable}

@@ -4,13 +4,71 @@ import Link from "@/shims/next-link";
 import { Button } from "@/components/ui/button";
 import { motion } from "motion/react";
 import LogoCloud from "./LogoComponent";
-import { LavaLamp } from "./LavaLamp";
+import { Component, lazy, Suspense, useEffect, useState, type ReactNode } from "react";
+import HighlightText from "./HighlightText";
+import { usePageH1 } from "@/seo/usePageH1";
 import HeroNavbar from "./HeroNavbar";
 
+// Three.js (~600 KB) is only needed for this decorative background, so it is loaded on demand,
+// after the page is idle and only on wide screens, instead of being modulepreloaded on every page.
+const LavaLamp = lazy(() => import("./LavaLamp").then((m) => ({ default: m.LavaLamp })));
+
+// The background is decorative: if its chunk fails to load (offline, ad-blocker, WebGL unavailable)
+// render nothing instead of letting the error unmount the whole page.
+class Silent extends Component<{ children: ReactNode }, { failed: boolean }> {
+  state = { failed: false };
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+  render() {
+    return this.state.failed ? null : this.props.children;
+  }
+}
+
+// Only run the decorative WebGL shader where it will be smooth: a real GPU, no reduced-motion
+// preference, and a device that is not tiny. On software rendering (headless/remote/old machines)
+// it can freeze or even crash the tab, so it is skipped there and the CSS gradient behind it stays.
+function canRunWebGLBackground(): boolean {
+  try {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return false;
+    const nav = navigator as Navigator & { deviceMemory?: number };
+    if (nav.deviceMemory !== undefined && nav.deviceMemory < 4) return false;
+    if (navigator.hardwareConcurrency !== undefined && navigator.hardwareConcurrency <= 2) return false;
+    const gl = document.createElement("canvas").getContext("webgl");
+    if (!gl) return false;
+    const info = gl.getExtension("WEBGL_debug_renderer_info");
+    const renderer = info ? String(gl.getParameter(info.UNMASKED_RENDERER_WEBGL)) : "";
+    gl.getExtension("WEBGL_lose_context")?.loseContext();
+    return !/swiftshader|llvmpipe|software|basic render/i.test(renderer);
+  } catch {
+    return false;
+  }
+}
+
+function DeferredLavaLamp() {
+  const [show, setShow] = useState(false);
+  useEffect(() => {
+    if (window.__PRERENDER__ || !window.matchMedia("(min-width: 768px)").matches) return;
+    if (!canRunWebGLBackground()) return;
+    const w = window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number };
+    const start = () => setShow(true);
+    const id = w.requestIdleCallback ? w.requestIdleCallback(start, { timeout: 3000 }) : window.setTimeout(start, 1500);
+    return () => (w.requestIdleCallback ? (window as any).cancelIdleCallback?.(id) : clearTimeout(id));
+  }, []);
+  return show ? (
+    <Silent>
+      <Suspense fallback={null}>
+        <LavaLamp />
+      </Suspense>
+    </Silent>
+  ) : null;
+}
+
 export default function HeroSection() {
+  const h1 = usePageH1();
   return (
-    // CHANGE 1: Added 'font-mono' to the section to apply Geist Mono font
-    <section className="relative min-h-screen w-full overflow-hidden pt-0 font-mono">
+    // CHANGE 1: Geist sans (not monospace) for readable body text
+    <section className="relative min-h-screen w-full overflow-hidden pt-0 font-sans">
       <HeroNavbar />
 
       <div className="relative flex flex-col items-center justify-center min-h-[70vh] pt-32 md:pt-44 px-4">
@@ -27,16 +85,16 @@ export default function HeroSection() {
             transition={{ duration: 2, ease: "easeOut" }}
             className="absolute inset-0 pointer-events-none mix-blend-mode-screen"
           >
-            <LavaLamp />
+            <DeferredLavaLamp />
           </motion.div>
 
-          {/* CHANGE 2: Updated Background Blob Color to #EA0B60 */}
+          {/* CHANGE 2: Updated Background Blob Color to #E30A5C */}
           <div
             aria-hidden="true"
             className="pointer-events-none absolute inset-0 -z-20"
             style={{
               background:
-                "radial-gradient(ellipse 60% 40% at 75% 40%, #EA0B60 0%, transparent 80%)",
+                "radial-gradient(ellipse 60% 40% at 75% 40%, #E30A5C 0%, transparent 80%)",
               opacity: 0.15,
               mixBlendMode: "screen",
             }}
@@ -79,14 +137,13 @@ export default function HeroSection() {
           initial={{ opacity: 0, y: 40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.5 }}
-          className="text-center text-4xl md:text-6xl lg:text-7xl font-bold text-neutral-900 dark:text-neutral-100 max-w-5xl mx-auto mb-6"
+          className="text-center text-4xl md:text-5xl lg:text-6xl font-bold text-neutral-900 dark:text-neutral-100 max-w-5xl mx-auto mb-6"
         >
-          We Create{" "}
-          {/* CHANGE 3: Updated Gradient to start with Theme Color */}
-          <span className="bg-gradient-to-r from-[#EA0B60] via-purple-600 to-blue-600 bg-clip-text text-transparent">
-            Digital Experiences
-          </span>{" "}
-          That Matter
+          <HighlightText
+            text={h1?.text ?? "Web Design & Development Company – Webkik"}
+            highlight={h1?.highlight}
+            className="bg-gradient-to-r from-[#E30A5C] via-purple-600 to-blue-600 bg-clip-text text-transparent"
+          />
         </motion.h1>
 
         {/* --- UPDATED TEXT SECTION --- */}
@@ -108,7 +165,7 @@ export default function HeroSection() {
           className="flex flex-col sm:flex-row gap-4 justify-center mb-6"
         >
           {/* CHANGE 4: Updated Button Color */}
-          <Button asChild size="lg" className="bg-[#EA0B60] hover:bg-[#C90952] text-white border-none">
+          <Button asChild size="lg" className="bg-[#E30A5C] hover:bg-[#C90952] text-white border-none">
             <Link href="/about-us">About Us</Link>
           </Button>
           <Button asChild variant="outline" size="lg">

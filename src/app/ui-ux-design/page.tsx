@@ -23,7 +23,7 @@ const data: ServicePageData = {
     cards: [
       { icon: LayoutGrid, iconColor: "text-blue-500", iconBg: "bg-blue-50 dark:bg-blue-500/10", title: "Component Library", description: "A massive set of reusable elements like Buttons, Inputs, and Cards. Developed once, used everywhere." },
       { icon: Type, iconColor: "text-purple-500", iconBg: "bg-purple-50 dark:bg-purple-500/10", title: "Typography", description: "Global font scales and line-heights.", tags: ["Inter / Sans"] },
-      { icon: PaletteIcon, iconColor: "text-[#EA0B60]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Color Palette", description: "Semantic interactive states.", tags: ["#EA0B60", "neutral-900", "neutral-100"] },
+      { icon: PaletteIcon, iconColor: "text-[#E30A5C]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Color Palette", description: "Semantic interactive states.", tags: ["#E30A5C", "neutral-900", "neutral-100"] },
     ],
   },
   tech: {

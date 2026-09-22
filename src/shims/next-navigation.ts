@@ -1,7 +1,10 @@
 import { useLocation, useNavigate, useSearchParams as useRRSearchParams, useParams } from "react-router-dom";
 
+// Internal links use trailing slashes ("/seo/") to match the canonical URLs and the host's
+// redirect rules, so strip it here: code can compare against plain "/seo".
 export function usePathname(): string {
-  return useLocation().pathname;
+  const { pathname } = useLocation();
+  return pathname.length > 1 ? pathname.replace(/\/+$/, "") : pathname;
 }
 
 export function useRouter() {

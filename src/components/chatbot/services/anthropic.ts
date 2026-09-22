@@ -1,4 +1,9 @@
-const API_KEY = import.meta.env.VITE_ANTHROPIC_API_KEY;
+// The chatbot talks to our Cloudflare Worker proxy, which holds the Anthropic API key as a server-side
+// secret and streams Claude's reply back. NEVER put the API key in frontend code or a VITE_ variable:
+// anything in the website bundle is downloadable by every visitor.
+// (The Worker only accepts requests from https://webkik.co.in; override the URL with VITE_CHAT_URL.)
+const CHAT_URL =
+  (import.meta.env.VITE_CHAT_URL as string | undefined) ?? 'https://webkik-chatbot-proxy.harshwebkik.workers.dev';
 
 export const streamClaude = async (
   userText: string,
@@ -6,18 +11,10 @@ export const streamClaude = async (
   systemPrompt: string,
   onToken: (delta: string) => void,
 ): Promise<string> => {
-  const res = await fetch('https://api.anthropic.com/v1/messages', {
+  const res = await fetch(CHAT_URL, {
     method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      'x-api-key': API_KEY!,
-      'anthropic-version': '2023-06-01',
-      'anthropic-dangerous-direct-browser-access': 'true',
-    },
+    headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify({
-      model: 'claude-haiku-4-5-20251001',
-      max_tokens: 700,
-      stream: true,
       system: systemPrompt,
       messages: [...history, { role: 'user', content: userText }],
     }),
@@ -25,7 +22,7 @@ export const streamClaude = async (
 
   if (!res.ok) {
     const e = await res.json().catch(() => ({}));
-    throw new Error((e as { error?: { message?: string } })?.error?.message ?? `API ${res.status}`);
+    throw new Error(`${res.status} ${(e as { error?: { message?: string } })?.error?.message ?? ''}`.trim());
   }
 
   const reader = res.body!.getReader();
@@ -56,4 +53,3 @@ export const streamClaude = async (
   return fullText;
 };
 
-export { API_KEY };

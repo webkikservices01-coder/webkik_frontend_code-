@@ -9,7 +9,7 @@ import Footer from "@/components/Footer";
 
 export default function TermsConditions() {
   return (
-    <main className="min-h-screen bg-white dark:bg-black font-mono relative overflow-hidden">
+    <main className="min-h-screen bg-white dark:bg-black font-sans relative overflow-hidden">
       {/* Background Grid */}
       <div className="fixed inset-0 opacity-[0.03] pointer-events-none z-0"
         style={{ backgroundImage: `linear-gradient(#fff 1px, transparent 1px), linear-gradient(90deg, #fff 1px, transparent 1px)`, backgroundSize: "30px 30px" }} />

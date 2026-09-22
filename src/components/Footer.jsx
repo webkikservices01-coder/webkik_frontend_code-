@@ -33,14 +33,14 @@ const Footer = () => {
 
   // 👇 SOCIAL LINKS YAHAN ADD KIYE HAIN
   const socialLinks = [
-    { icon: Instagram, href: "https://www.instagram.com/webkik_services/?hl=en" },
-    { icon: Linkedin, href: "https://in.linkedin.com/company/webkik-services" },
+    { icon: Instagram, label: "Webkik on Instagram", href: "https://www.instagram.com/webkik_services/?hl=en" },
+    { icon: Linkedin, label: "Webkik on LinkedIn", href: "https://in.linkedin.com/company/webkik-services" },
     // { icon: Twitter, href: "https://twitter.com/" },
-    { icon: Facebook, href: "https://www.facebook.com/webkikservices/" },
+    { icon: Facebook, label: "Webkik on Facebook", href: "https://www.facebook.com/webkikservices/" },
   ];
 
   return (
-    <footer className="relative bg-gradient-to-b from-[#EA0B60] to-[#bd0643] overflow-hidden text-white pt-8 md:pt-10 md:px-20 font-mono">
+    <footer className="relative bg-gradient-to-b from-[#E30A5C] to-[#bd0643] overflow-hidden text-white pt-8 md:pt-10 md:px-20 font-sans">
 
       {/* Background Pattern */}
       <div className="absolute inset-0 opacity-5 bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px]"></div>
@@ -51,7 +51,7 @@ const Footer = () => {
           {/* Column 1: Logo & Social */}
           <div className="space-y-3">
             <Link href="/" className="inline-block bg-white p-4 rounded-2xl shadow-xl shadow-black/5 transition-transform hover:scale-105 cursor-pointer">
-  <img
+  <img loading="lazy" decoding="async"
     src="/logo.png"
     alt="WEBKIK"
     className="h-8 md:h-10 w-auto object-contain"
@@ -62,12 +62,12 @@ const Footer = () => {
             </p>
 
             {/* <div>
-            <h5 className="text-[12px] font-bold uppercase tracking-widest text-white mb-3">Official Partners</h5>
+            <h3 className="text-[12px] font-bold uppercase tracking-widest text-white mb-3">Official Partners</h3>
                <div className="flex flex-wrap gap-3">
                   {partners.map((partner, i) => (
                     // Added 'w-fit' so the box shrinks to fit the image
                     <div key={i} className="flex items-center justify-center bg-white/10 p-2 rounded-lg backdrop-blur-sm w-fit transition-colors">
-                       <img 
+                       <img loading="lazy" decoding="async" 
                           src={partner.logo} 
                           alt={partner.name} 
                           className="h-8 w-auto object-contain drop-shadow-[0_0px_20px_white]" 
@@ -84,9 +84,10 @@ const Footer = () => {
                   <a
                     key={index}
                     href={item.href}
+                    aria-label={item.label}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="group p-2 bg-white/10 rounded-xl hover:bg-white hover:text-[#EA0B60] transition-all duration-300 hover:-translate-y-1 shadow-lg shadow-transparent hover:shadow-black/10"
+                    className="group p-2 bg-white/10 rounded-xl hover:bg-white hover:text-[#E30A5C] transition-all duration-300 hover:-translate-y-1 shadow-lg shadow-transparent hover:shadow-black/10"
                   >
                     <item.icon size={15} className="group-hover:scale-110 transition-transform" />
                   </a>
@@ -104,7 +105,7 @@ const Footer = () => {
 
           {/* Column 2: Services */}
           <div className="space-y-3">
-            <h4 className="font-bold text-base tracking-wide">Services</h4>
+            <h2 className="font-bold text-base tracking-wide">Services</h2>
             <ul className="space-y-2 text-white/80 font-medium">
               {serviceLinks.map((item) => (
                 <li key={item.name}>
@@ -119,7 +120,7 @@ const Footer = () => {
 
           {/* Column 3: Information */}
           <div className="space-y-4">
-            <h4 className="font-bold text-base tracking-wide">Information</h4>
+            <h2 className="font-bold text-base tracking-wide">Information</h2>
             <ul className="space-y-2 text-white/80 font-medium">
               {companyLinks.map((item) => (
                 <li key={item.name}>
@@ -133,7 +134,7 @@ const Footer = () => {
 
           {/* Column 4: Contact & Partners */}
           <div className="space-y-4">
-            <h4 className="font-bold text-base tracking-wide">Contact</h4>
+            <h2 className="font-bold text-base tracking-wide">Contact</h2>
             <div className="space-y-4 text-white/80 font-medium text-sm">
               <div className="flex items-start gap-3">
                 <MapPin className="shrink-0 mt-1 text-white/60" size={18} />
@@ -180,9 +181,9 @@ const Footer = () => {
 
       {/* Marquee Track */}
      <div className="pt-3 mt-6 pb-10 md:pb-2 border-t border-white/20 overflow-hidden">
-    <h5 className="text-[11px] font-bold uppercase tracking-widest text-white/70 mb-4">
+    <h3 className="text-[11px] font-bold uppercase tracking-widest text-white/70 mb-4">
       PARTNER WITH 
-    </h5>
+    </h3>
 
     <div className="relative flex w-full overflow-hidden group">
       {/* Marquee Animation CSS */}
@@ -212,7 +213,7 @@ const Footer = () => {
   key={i} 
   className="flex items-center justify-center bg-white px-2 py-1 md:px2 md:py-2 rounded-xl shadow-sm w-fit shrink-0 transition-transform duration-300 hover:scale-105"
 >
-  <img
+  <img loading="lazy" decoding="async"
     src={partner.logo}
     alt={partner.name}
     // h-7 se h-12 kar diya (mobile) aur h-9 se h-16 (desktop)
@@ -235,7 +236,7 @@ const Footer = () => {
 
       {/* BIG BOTTOM TEXT */}
       <div className="absolute bottom-0 left-0 right-0 mb-5 flex justify-center items-end leading-none overflow-hidden pointer-events-none select-none z-0">
-        <h1
+        <div aria-hidden="true"
           className="text-[16vw] md:text-[7rem] mt-[30px] font-black text-white/30 tracking-tighter leading-[0.75] translate-y-[10%] md:translate-y-[15%]"
           style={{
             textShadow: '0px 4px 15px rgba(0,0,0,0.25)',
@@ -244,7 +245,7 @@ const Footer = () => {
           }}
         >
           WEBKIK
-        </h1>
+        </div>
       </div>
 
     </footer>
@@ -290,10 +291,10 @@ export default Footer;
 //     <footer className="relative w-full overflow-hidden bg-[#050505] text-white pt-24 pb-12 px-6 lg:px-20 font-sans">
       
 //       {/* 1. Subtle Gradient Overlay - Niche pinkish glow ke liye */}
-//       <div className="absolute bottom-0 left-0 w-full h-[500px] bg-gradient-to-t from-[#EA0B60]/20 to-transparent pointer-events-none"></div>
+//       <div className="absolute bottom-0 left-0 w-full h-[500px] bg-gradient-to-t from-[#E30A5C]/20 to-transparent pointer-events-none"></div>
       
 //       {/* 2. Abstract Glow - Premium look ke liye */}
-//       <div className="absolute -bottom-20 -right-20 w-[400px] h-[400px] bg-[#EA0B60]/10 blur-[120px] rounded-full"></div>
+//       <div className="absolute -bottom-20 -right-20 w-[400px] h-[400px] bg-[#E30A5C]/10 blur-[120px] rounded-full"></div>
 
 //       <div className="relative z-10 max-w-7xl mx-auto">
         
@@ -316,14 +317,14 @@ export default Footer;
 
 //           {/* Newsletter / CTA */}
 //           <div className="flex flex-col gap-4">
-//             <span className="text-[10px] uppercase tracking-[0.3em] text-[#EA0B60] font-bold">Stay Updated</span>
-//             <div className="flex bg-white/5 border border-white/10 rounded-full p-1 pl-6 focus-within:border-[#EA0B60]/50 transition-all">
+//             <span className="text-[10px] uppercase tracking-[0.3em] text-[#E30A5C] font-bold">Stay Updated</span>
+//             <div className="flex bg-white/5 border border-white/10 rounded-full p-1 pl-6 focus-within:border-[#E30A5C]/50 transition-all">
 //               <input 
 //                 type="email" 
 //                 placeholder="Your email" 
 //                 className="bg-transparent border-none outline-none text-sm w-48 lg:w-64"
 //               />
-//               <button className="bg-[#EA0B60] hover:bg-[#ff1a75] px-6 py-3 rounded-full text-xs font-bold uppercase transition-all active:scale-95">
+//               <button className="bg-[#E30A5C] hover:bg-[#ff1a75] px-6 py-3 rounded-full text-xs font-bold uppercase transition-all active:scale-95">
 //                 Subscribe
 //               </button>
 //             </div>
@@ -344,12 +345,12 @@ export default Footer;
 //               </h4>
 //               {col.isContact ? (
 //                 <div className="space-y-3">
-//                   <a href="mailto:hello@webkik.com" className="text-lg font-medium hover:text-[#EA0B60] transition-colors">
+//                   <a href="mailto:hello@webkik.com" className="text-lg font-medium hover:text-[#E30A5C] transition-colors">
 //                     hello@webkik.com
 //                   </a>
 //                   <div className="flex gap-4">
 //                     {[Linkedin, Instagram, Twitter].map((Icon, idx) => (
-//                       <a key={idx} href="#" className="p-3 bg-white/5 rounded-full border border-white/10 hover:bg-[#EA0B60] hover:border-[#EA0B60] transition-all group">
+//                       <a key={idx} href="#" className="p-3 bg-white/5 rounded-full border border-white/10 hover:bg-[#E30A5C] hover:border-[#E30A5C] transition-all group">
 //                         <Icon size={18} className="group-hover:scale-110 transition-transform" />
 //                       </a>
 //                     ))}
@@ -368,7 +369,7 @@ export default Footer;
 
 //         {/* Bottom Bar */}
 //         <div className="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
-//           <p className="text-[10px] text-gray-500 font-mono uppercase tracking-widest">
+//           <p className="text-[10px] text-gray-500 font-sans uppercase tracking-widest">
 //             &copy; {year || '2026'} Webkik Studio. All Rights Reserved.
 //           </p>
 //           <div className="flex gap-8 text-[10px] uppercase tracking-widest text-gray-500">

@@ -9,6 +9,8 @@ import Footer from "@/components/Footer";
 import LogoCloud from "../../components/LogoComponent";
 import { Linkedin, Coffee } from "lucide-react";
 import Link from "@/shims/next-link";
+import HighlightText from "@/components/HighlightText";
+import { usePageH1 } from "@/seo/usePageH1";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
@@ -93,11 +95,12 @@ const teamMembers = [
 ];
 
 export default function AboutPage() {
+  const h1 = usePageH1();
   const { theme } = useTheme();
   const isDark = theme === "dark";
 
   return (
-    <main className="min-h-screen bg-white dark:bg-neutral-950 font-mono selection:bg-[#EA0B60] selection:text-white">
+    <main className="min-h-screen bg-white dark:bg-neutral-950 font-sans selection:bg-[#E30A5C] selection:text-white">
       <HeroNavbar />
 
       <div
@@ -122,8 +125,8 @@ export default function AboutPage() {
 
       <section className="relative pt-32 pb-16 px-4 md:px-8 max-w-7xl mx-auto z-10 text-center">
         <motion.div initial="hidden" animate="visible" variants={fadeInUp}>
-            <h1 className="text-5xl md:text-7xl font-black text-neutral-900 dark:text-white mb-6 tracking-tight">
-              We Are <span className="text-[#EA0B60]">WebKik</span>
+            <h1 className="text-4xl md:text-6xl font-black text-neutral-900 dark:text-white mb-6 tracking-tight">
+              <HighlightText text={h1?.text ?? "About Webkik"} highlight={h1?.highlight} className="text-[#E30A5C]" />
             </h1>
             <p className="text-lg md:text-xl text-neutral-600 dark:text-neutral-300 max-w-3xl mx-auto leading-relaxed">
               Based in New Delhi, founded in 2015. We don't just invoice businesses; we build solid, long-term relationships.
@@ -132,14 +135,14 @@ export default function AboutPage() {
       </section>
 
       <section className="relative w-full h-[300px] md:h-[400px] bg-neutral-900 overflow-hidden mb-16">
-         <img src="/webkik-team.jpg" alt="Office Culture" className="w-full h-full object-cover opacity-60" />
+         <img loading="lazy" decoding="async" src="/webkik-team.jpg" alt="Office Culture" className="w-full h-full object-cover opacity-60" />
          <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent" />
       </section>
 
       <section className="py-12 px-4 md:px-8 max-w-7xl mx-auto relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
            <div>
-              <h4 className="text-[#EA0B60] font-bold uppercase tracking-widest text-xs mb-2">Our Story</h4>
+              <h2 className="text-[#E30A5C] font-bold uppercase tracking-widest text-xs mb-2">Our Story</h2>
               <h2 className="text-3xl md:text-4xl font-bold text-neutral-900 dark:text-white mb-6">Since 2015, Creating Inspiring Digital Experiences.</h2>
               <div className="space-y-4 text-sm md:text-base text-neutral-600 dark:text-neutral-400 leading-relaxed text-justify">
                  <p>
@@ -154,9 +157,9 @@ export default function AboutPage() {
               </div>
            </div>
            <div className="relative">
-              <div className="absolute -top-4 -left-4 w-20 h-20 border-t-4 border-l-4 border-[#EA0B60] rounded-tl-3xl"></div>
-              <img src="/story-image.jpeg" alt="Our Journey" className="w-full rounded-2xl shadow-2xl transition-all duration-500" />
-              <div className="absolute -bottom-4 -right-4 w-20 h-20 border-b-4 border-r-4 border-[#EA0B60] rounded-br-3xl"></div>
+              <div className="absolute -top-4 -left-4 w-20 h-20 border-t-4 border-l-4 border-[#E30A5C] rounded-tl-3xl"></div>
+              <img loading="lazy" decoding="async" src="/story-image.jpeg" alt="Our Journey" className="w-full rounded-2xl shadow-2xl transition-all duration-500" />
+              <div className="absolute -bottom-4 -right-4 w-20 h-20 border-b-4 border-r-4 border-[#E30A5C] rounded-br-3xl"></div>
            </div>
         </div>
       </section>
@@ -164,7 +167,7 @@ export default function AboutPage() {
       <section className="py-16 bg-neutral-100 dark:bg-neutral-900 relative my-16">
          <div className="max-w-5xl mx-auto px-4 text-center">
             <div className="mb-6 flex justify-center">
-               <div className="p-4 bg-white dark:bg-neutral-800 rounded-full shadow-lg text-[#EA0B60]">
+               <div className="p-4 bg-white dark:bg-neutral-800 rounded-full shadow-lg text-[#E30A5C]">
                   <Coffee size={32} />
                </div>
             </div>
@@ -175,7 +178,7 @@ export default function AboutPage() {
             <Link
                // onClick={() => window.location.href = '/contact'}
                href={"/contact"}
-               className="bg-[#EA0B60] hover:bg-[#c8094f] text-white rounded-full px-8 py-4 text-sm font-bold shadow-lg transition-transform hover:scale-105"
+               className="bg-[#E30A5C] hover:bg-[#c8094f] text-white rounded-full px-8 py-4 text-sm font-bold shadow-lg transition-transform hover:scale-105"
             >
                Start A Project
             </Link>
@@ -185,7 +188,7 @@ export default function AboutPage() {
       <LogoCloud />
 
       <section className="py-16 px-4 md:px-8 max-w-7xl mx-auto relative z-10">
-         <div className="bg-[#EA0B60] rounded-3xl p-8 md:p-12 text-white shadow-2xl">
+         <div className="bg-[#E30A5C] rounded-3xl p-8 md:p-12 text-white shadow-2xl">
             <div className="grid grid-cols-2 md:grid-cols-5 gap-8 text-center divide-x divide-white/20">
                {stats.map((stat, i) => (
                   <div key={i} className="px-2">
@@ -193,7 +196,7 @@ export default function AboutPage() {
                      <h3 className="text-3xl md:text-5xl font-black mb-2 flex justify-center">
                         <AnimatedCounter value={stat.value} />
                      </h3>
-                     <p className="text-[10px] md:text-xs uppercase tracking-widest font-bold opacity-80">{stat.label}</p>
+                     <p className="text-[10px] md:text-xs uppercase tracking-widest font-bold">{stat.label}</p>
                   </div>
                ))}
             </div>
@@ -204,7 +207,7 @@ export default function AboutPage() {
 
          {/* LEADERSHIP SECTION */}
          <div className="text-center mb-16" >
-            <h4 className="text-[#EA0B60] font-bold uppercase tracking-widest text-xs mb-3">Visionaries</h4>
+            <h4 className="text-[#E30A5C] font-bold uppercase tracking-widest text-xs mb-3">Visionaries</h4>
             <h2 className="text-3xl md:text-5xl font-black text-neutral-900 dark:text-white">Leadership</h2>
          </div>
 
@@ -219,7 +222,7 @@ export default function AboutPage() {
     className="group"
   >
     <div className="relative overflow-hidden rounded-[2rem] w-[350px] h-[400px] mb-5 bg-neutral-200 dark:bg-neutral-800 border mx-auto">
-      <img
+      <img loading="lazy" decoding="async"
         src={leaders[0].image}
         alt={leaders[0].name}
         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -228,7 +231,7 @@ export default function AboutPage() {
 
     <div className="text-center">
       <h3 className="text-2xl font-bold">{leaders[0].name}</h3>
-      <p className="text-sm font-bold text-[#EA0B60] uppercase tracking-widest">
+      <p className="text-sm font-bold text-[#E30A5C] uppercase tracking-widest">
         {leaders[0].role}
       </p>
     </div>
@@ -238,7 +241,7 @@ export default function AboutPage() {
   <div className="relative w-full max-w-4xl h-24 flex justify-center">
 
     {/* Vertical Line */}
-    <div className="absolute top-0 w-[2px] h-[50px] bg-[#EA0B60] overflow-hidden">
+    <div className="absolute top-0 w-[2px] h-[50px] bg-[#E30A5C] overflow-hidden">
       <motion.div
         initial={{ y: "-100%" }}
         animate={{ y: "150%" }}
@@ -252,7 +255,7 @@ export default function AboutPage() {
     </div>
 
     {/* Horizontal Line */}
-    <div className="absolute top-[50px] w-[80%] h-[2px] bg-[#EA0B60] overflow-hidden">
+    <div className="absolute top-[50px] w-[80%] h-[2px] bg-[#E30A5C] overflow-hidden">
       <motion.div
         initial={{ x: "-100%" }}
         animate={{ x: "350%" }}
@@ -266,12 +269,12 @@ export default function AboutPage() {
     </div>
 
     {/* Split Dots */}
-    <div className="absolute top-[45px] left-[10%] w-4 h-4 rounded-full bg-[#EA0B60] animate-pulse" />
+    <div className="absolute top-[45px] left-[10%] w-4 h-4 rounded-full bg-[#E30A5C] animate-pulse" />
 
-    <div className="absolute top-[45px] right-[10%] w-4 h-4 rounded-full bg-[#EA0B60] animate-pulse" />
+    <div className="absolute top-[45px] right-[10%] w-4 h-4 rounded-full bg-[#E30A5C] animate-pulse" />
 
-    <div className="absolute top-[45px] left-1/2 -translate-x-1/2 w-5 h-5 rounded-full border-2 border-[#EA0B60] bg-white">
-      <div className="absolute inset-1 rounded-full bg-[#EA0B60] animate-ping"></div>
+    <div className="absolute top-[45px] left-1/2 -translate-x-1/2 w-5 h-5 rounded-full border-2 border-[#E30A5C] bg-white">
+      <div className="absolute inset-1 rounded-full bg-[#E30A5C] animate-ping"></div>
     </div>
 
   </div>
@@ -299,7 +302,7 @@ export default function AboutPage() {
       >
 
         <div className="relative overflow-hidden rounded-[2rem] w-[300px] h-[340px] mb-5 bg-neutral-200 dark:bg-neutral-800 mx-auto">
-          <img
+          <img loading="lazy" decoding="async"
             src={leader.image}
             alt={leader.name}
             className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
@@ -310,7 +313,7 @@ export default function AboutPage() {
           {leader.name}
         </h3>
 
-        <p className="text-[#EA0B60] uppercase text-sm tracking-widest font-bold">
+        <p className="text-[#E30A5C] uppercase text-sm tracking-widest font-bold">
           {leader.role}
         </p>
 
@@ -323,7 +326,7 @@ export default function AboutPage() {
 
          {/* CORE TEAM SECTION */}
          {/* <div className="text-center mb-12" id="teams">
-            <h4 className="text-[#EA0B60] font-bold uppercase tracking-widest text-xs mb-3">The Squad</h4>
+            <h4 className="text-[#E30A5C] font-bold uppercase tracking-widest text-xs mb-3">The Squad</h4>
             <h2 className="text-3xl md:text-4xl font-bold text-neutral-900 dark:text-white">Core Team</h2>
          </div>
 
@@ -331,7 +334,7 @@ export default function AboutPage() {
             {teamMembers.map((member, i) => (
                <div key={i} className="group relative items-center">
                   <div className="relative overflow-hidden rounded-[2rem]  w-[300px] h-[350px]  mb-5 bg-neutral-100 dark:bg-neutral-800 border border-neutral-200 dark:border-neutral-800 mx-auto">
-                     <img 
+                     <img loading="lazy" decoding="async" 
                         src={member.image} 
                         alt={member.name} 
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-100" 
@@ -339,7 +342,7 @@ export default function AboutPage() {
                   </div>
                   <div className="text-center">
                      <h3 className="text-lg font-bold text-neutral-900 dark:text-white mb-1">{member.name}</h3>
-                     <p className="text-[10px] font-bold text-[#EA0B60] tracking-widest uppercase">{member.role}</p>
+                     <p className="text-[10px] font-bold text-[#E30A5C] tracking-widest uppercase">{member.role}</p>
                   </div>
                </div>
             ))}

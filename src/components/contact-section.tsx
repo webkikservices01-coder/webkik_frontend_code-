@@ -100,7 +100,7 @@ export default function ContactSection() {
   return (
     <section
       id="contact"
-      className="relative overflow-hidden font-mono bg-transparent py-12 lg:py-16" // Added mobile vertical padding
+      className="relative overflow-hidden font-sans bg-transparent py-12 lg:py-16" // Added mobile vertical padding
       ref={sectionRef}
     >
       {/* Subtle Background Grids */}
@@ -132,7 +132,7 @@ export default function ContactSection() {
             transition={{ duration: 0.7, delay: 0.1 }}
             className="text-center md:text-left"
           >
-            <h2 className="text-3xl lg:text-5xl font-bold text-[#EA0B60] mb-3 lg:mb-4 tracking-tight">
+            <h2 className="text-3xl lg:text-5xl font-bold text-[#E30A5C] mb-3 lg:mb-4 tracking-tight">
               Let's Work Together
             </h2>
             <p className="text-sm lg:text-lg text-neutral-600 dark:text-neutral-400 max-w-2xl mx-auto md:mx-0 leading-relaxed">
@@ -157,8 +157,8 @@ export default function ContactSection() {
                 {/* Row 1: Name and Email */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 lg:gap-6">
                   <div className="space-y-2 group">
-                    <label htmlFor="name" className="text-xs font-semibold uppercase tracking-wider text-neutral-500 group-focus-within:text-[#EA0B60] transition-colors">
-                      Name <span className="text-[#EA0B60]">*</span>
+                    <label htmlFor="name" className="text-xs font-semibold uppercase tracking-wider text-neutral-500 group-focus-within:text-[#E30A5C] transition-colors">
+                      Name <span className="text-[#E30A5C]">*</span>
                     </label>
                     <Input
                       id="name"
@@ -166,12 +166,12 @@ export default function ContactSection() {
                       value={name}
                       onChange={(e) => setName(e.target.value)}
                       required
-                      className="border-neutral-300 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-950 focus-visible:ring-[#EA0B60] focus-visible:border-[#EA0B60] rounded-xl h-11 lg:h-12"
+                      className="border-neutral-300 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-950 focus-visible:ring-[#E30A5C] focus-visible:border-[#E30A5C] rounded-xl h-11 lg:h-12"
                     />
                   </div>
                   <div className="space-y-2 group">
-                    <label htmlFor="email" className="text-xs font-semibold uppercase tracking-wider text-neutral-500 group-focus-within:text-[#EA0B60] transition-colors">
-                      Email <span className="text-[#EA0B60]">*</span>
+                    <label htmlFor="email" className="text-xs font-semibold uppercase tracking-wider text-neutral-500 group-focus-within:text-[#E30A5C] transition-colors">
+                      Email <span className="text-[#E30A5C]">*</span>
                     </label>
                     <Input
                       id="email"
@@ -180,7 +180,7 @@ export default function ContactSection() {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       required
-                      className="border-neutral-300 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-950 focus-visible:ring-[#EA0B60] focus-visible:border-[#EA0B60] rounded-xl h-11 lg:h-12"
+                      className="border-neutral-300 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-950 focus-visible:ring-[#E30A5C] focus-visible:border-[#E30A5C] rounded-xl h-11 lg:h-12"
                     />
                   </div>
                 </div>
@@ -188,7 +188,7 @@ export default function ContactSection() {
                 {/* Row 2: Phone and Company */}
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 lg:gap-6">
                   <div className="space-y-2 group">
-                    <label htmlFor="phone" className="text-xs font-semibold uppercase tracking-wider text-neutral-500 group-focus-within:text-[#EA0B60] transition-colors">
+                    <label htmlFor="phone" className="text-xs font-semibold uppercase tracking-wider text-neutral-500 group-focus-within:text-[#E30A5C] transition-colors">
                       Phone Number
                     </label>
                     <Input
@@ -197,11 +197,11 @@ export default function ContactSection() {
                       placeholder="+91 98*** ***80"
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
-                      className="border-neutral-300 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-950 focus-visible:ring-[#EA0B60] focus-visible:border-[#EA0B60] rounded-xl h-11 lg:h-12"
+                      className="border-neutral-300 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-950 focus-visible:ring-[#E30A5C] focus-visible:border-[#E30A5C] rounded-xl h-11 lg:h-12"
                     />
                   </div>
                   <div className="space-y-2 group">
-                    <label htmlFor="company" className="text-xs font-semibold uppercase tracking-wider text-neutral-500 group-focus-within:text-[#EA0B60] transition-colors">
+                    <label htmlFor="company" className="text-xs font-semibold uppercase tracking-wider text-neutral-500 group-focus-within:text-[#E30A5C] transition-colors">
                       Company
                     </label>
                     <Input
@@ -209,14 +209,14 @@ export default function ContactSection() {
                       placeholder="Your company name"
                       value={company}
                       onChange={(e) => setCompany(e.target.value)}
-                      className="border-neutral-300 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-950 focus-visible:ring-[#EA0B60] focus-visible:border-[#EA0B60] rounded-xl h-11 lg:h-12"
+                      className="border-neutral-300 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-950 focus-visible:ring-[#E30A5C] focus-visible:border-[#E30A5C] rounded-xl h-11 lg:h-12"
                     />
                   </div>
                 </div>
 
                 <div className="space-y-2 group">
-                  <label htmlFor="message" className="text-xs font-semibold uppercase tracking-wider text-neutral-500 group-focus-within:text-[#EA0B60] transition-colors">
-                    Message <span className="text-[#EA0B60]">*</span>
+                  <label htmlFor="message" className="text-xs font-semibold uppercase tracking-wider text-neutral-500 group-focus-within:text-[#E30A5C] transition-colors">
+                    Message <span className="text-[#E30A5C]">*</span>
                   </label>
                   <Textarea
                     id="message"
@@ -225,7 +225,7 @@ export default function ContactSection() {
                     value={message}
                     onChange={(e) => setMessage(e.target.value)}
                     required
-                    className="border-neutral-300 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-950 focus-visible:ring-[#EA0B60] focus-visible:border-[#EA0B60] rounded-xl resize-none p-3 lg:p-4"
+                    className="border-neutral-300 dark:border-neutral-700 bg-neutral-50 dark:bg-neutral-950 focus-visible:ring-[#E30A5C] focus-visible:border-[#E30A5C] rounded-xl resize-none p-3 lg:p-4"
                   />
                 </div>
 
@@ -233,7 +233,7 @@ export default function ContactSection() {
                   <Button
                     type="submit"
                     disabled={isSubmitting}
-                    className="w-full lg:w-auto h-11 lg:h-12 px-6 lg:px-8 relative overflow-hidden transition-all duration-300 bg-[#EA0B60] hover:bg-[#c20950] text-white font-bold rounded-xl shadow-lg hover:shadow-[#ea0b60]/25"
+                    className="w-full lg:w-auto h-11 lg:h-12 px-6 lg:px-8 relative overflow-hidden transition-all duration-300 bg-[#E30A5C] hover:bg-[#c20950] text-white font-bold rounded-xl shadow-lg hover:shadow-[#E30A5C]/25"
                   >
                     <span className="relative z-10 flex items-center justify-center gap-2 text-sm lg:text-base">
                       {isSubmitting ? (
@@ -273,7 +273,7 @@ export default function ContactSection() {
             animate={{ opacity: isInView ? 1 : 0, y: isInView ? 0 : 30 }}
             transition={{ duration: 0.6, delay: 0.4 }}
           >
-            <div className="h-full bg-gradient-to-br from-[#EA0B60] to-[#8E24AA] rounded-3xl p-6 lg:p-10 text-white shadow-xl relative overflow-hidden flex flex-col justify-between group">
+            <div className="h-full bg-gradient-to-br from-[#E30A5C] to-[#8E24AA] rounded-3xl p-6 lg:p-10 text-white shadow-xl relative overflow-hidden flex flex-col justify-between group">
               {/* Decorative blobs inside card */}
               <div className="absolute top-0 right-0 -mr-16 -mt-16 w-48 h-48 lg:w-64 lg:h-64 bg-white/10 rounded-full blur-3xl group-hover:bg-white/20 transition-all duration-700"></div>
               <div className="absolute bottom-0 left-0 -ml-16 -mb-16 w-40 h-40 lg:w-48 lg:h-48 bg-black/10 rounded-full blur-2xl"></div>

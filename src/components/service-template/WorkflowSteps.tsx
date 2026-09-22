@@ -27,7 +27,7 @@ export default function WorkflowSteps({ label = "How We Work", title, subtitle, 
           <span className="text-xs md:text-sm font-bold uppercase tracking-widest text-neutral-500 dark:text-neutral-400">
             {label}
           </span>
-          <h2 className="text-2xl md:text-4xl font-bold text-[#EA0B60] mt-2 mb-4">{title}</h2>
+          <h2 className="text-2xl md:text-4xl font-bold text-[#E30A5C] mt-2 mb-4">{title}</h2>
           {subtitle && <p className="text-neutral-600 dark:text-neutral-400">{subtitle}</p>}
         </div>
 

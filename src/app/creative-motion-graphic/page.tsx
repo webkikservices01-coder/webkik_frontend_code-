@@ -23,7 +23,7 @@ const data: ServicePageData = {
     subtitle: "From punchy logo reveals to full explainer videos and UI micro-interactions.",
     cards: [
       { icon: Zap, iconColor: "text-yellow-500", iconBg: "bg-yellow-50 dark:bg-yellow-500/10", title: "Logo Reveals", description: "Short, punchy intro animations.", tags: ["Intros", "Outros"] },
-      { icon: Clapperboard, iconColor: "text-[#EA0B60]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Explainer Videos", description: "Simplify ideas with 2D motion.", tags: ["Storytelling", "Edu"] },
+      { icon: Clapperboard, iconColor: "text-[#E30A5C]", iconBg: "bg-pink-50 dark:bg-pink-500/10", title: "Explainer Videos", description: "Simplify ideas with 2D motion.", tags: ["Storytelling", "Edu"] },
       { icon: Film, iconColor: "text-blue-500", iconBg: "bg-blue-50 dark:bg-blue-500/10", title: "Social Reels", description: "Fast-paced for Insta & YT Shorts.", tags: ["Vertical", "Trendy"] },
       { icon: MousePointer2, iconColor: "text-purple-500", iconBg: "bg-purple-50 dark:bg-purple-500/10", title: "UI Interaction", description: "Lottie animations for web/apps.", tags: ["Micro-interaction", "JSON"] },
     ],

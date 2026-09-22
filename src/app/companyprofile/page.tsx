@@ -36,7 +36,7 @@ export default function CompanyProfile() {
   }
 
   return (
-    <main className="relative min-h-screen bg-white dark:bg-neutral-950 font-mono">
+    <main className="relative min-h-screen bg-white dark:bg-neutral-950 font-sans">
       <HeroNavbar />
 
       {/* Background Texture */}
@@ -62,9 +62,9 @@ export default function CompanyProfile() {
 
       <div className="relative z-10 pt-24 pb-12 flex flex-col items-center px-4">
         <div className="w-full max-w-5xl mb-6 flex justify-between items-center border-b border-neutral-200 dark:border-neutral-800 pb-4">
-          <h2 className="text-sm font-bold uppercase tracking-widest text-[#EA0B60]">
+          <h1 className="text-sm font-bold uppercase tracking-widest text-[#E30A5C]">
             Webkik <span className="text-neutral-900 dark:text-white">Company Profile</span>
-          </h2>
+          </h1>
         </div>
 
         {/* PDF Container */}
@@ -80,7 +80,7 @@ export default function CompanyProfile() {
             className="flex flex-col items-center"
             loading={
               <div className="h-[60vh] flex flex-col items-center justify-center">
-                <div className="w-10 h-10 border-4 border-[#EA0B60] border-t-transparent rounded-full animate-spin mb-4"></div>
+                <div className="w-10 h-10 border-4 border-[#E30A5C] border-t-transparent rounded-full animate-spin mb-4"></div>
                 <p className="text-xs font-bold uppercase animate-pulse">Loading Profile...</p>
               </div>
             }

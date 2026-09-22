@@ -35,7 +35,7 @@ const BlogDetailPage = lazy(() => import("./app/blogs/[id]/page"));
 
 function NotFound() {
   return (
-    <div className="h-screen flex items-center justify-center bg-white dark:bg-neutral-950 text-neutral-900 dark:text-neutral-100 font-mono">
+    <div className="h-screen flex items-center justify-center bg-white dark:bg-neutral-950 text-neutral-900 dark:text-neutral-100 font-sans">
       404 — Page Not Found
     </div>
   );

@@ -14,14 +14,14 @@ export default function WhoWeAre() {
   );
 
   return (
-    <section className="relative px-4 md:px-8 overflow-hidden bg-transparent font-mono" id="contact-home">
+    <section className="relative px-4 md:px-8 overflow-hidden bg-transparent font-sans" id="contact-home">
       {/* Background Grids & Blobs */}
       <div className="absolute inset-0 grid grid-cols-12 pointer-events-none -z-10 opacity-20">
         <div className="col-span-full border-b border-neutral-800 dark:border-neutral-200 mt-[20%]"></div>
       </div>
 
       <div aria-hidden="true" className="pointer-events-none absolute inset-0 -z-20 opacity-10"
-        style={{ background: "radial-gradient(ellipse 80% 50% at 50% 30%, #ea0b60 0%, transparent 70%)" }}
+        style={{ background: "radial-gradient(ellipse 80% 50% at 50% 30%, #E30A5C 0%, transparent 70%)" }}
       />
 
       <div className="max-w-7xl mx-auto">
@@ -35,13 +35,13 @@ export default function WhoWeAre() {
             className="lg:w-[60%] order-2 md:order-1"
           >
             <h2 className="text-3xl md:text-5xl font-bold mb-4 md:mb-6 tracking-tighter text-balance flex items-center justify-center md:justify-start">
-              <span className="bg-gradient-to-r from-neutral-900 via-[#ea0b60] to-purple-600 bg-clip-text text-transparent dark:from-neutral-100 dark:via-[#ea0b60] dark:to-purple-400">
+              <span className="bg-gradient-to-r from-neutral-900 via-[#E30A5C] to-purple-600 bg-clip-text text-transparent dark:from-neutral-100 dark:via-[#E30A5C] dark:to-purple-400">
                 Who We Are
               </span>
             </h2>
             <div className="space-y-4 md:space-y-6">
               <p className="text-base sm:text-lg md:text-xl text-neutral-700 dark:text-neutral-200 leading-relaxed text-center md:text-left">
-                <span className="font-semibold bg-gradient-to-r from-[#ea0b60] to-purple-600 bg-clip-text text-transparent">
+                <span className="font-semibold bg-gradient-to-r from-[#E30A5C] to-purple-600 bg-clip-text text-transparent">
                   Webkik Services
                 </span>{" "}
                 is a New Delhi-based digital agency, founded in 2015. For over a decade, we've been helping startups and businesses build a strong online presence through customized digital solutions — combining creativity, technology, and data to deliver impactful experiences that drive real growth.
@@ -56,7 +56,7 @@ export default function WhoWeAre() {
             viewport={{ once: true }}
             className="lg:w-[40%] w-full relative group order-1 md:order-2 mb-6 md:mb-0 lg:ml-auto lg:pl-6"
           >
-            <div className="absolute -inset-2 bg-gradient-to-r from-[#ea0b60] to-purple-600 rounded-[20px] blur opacity-10 group-hover:opacity-20 transition duration-1000"></div>
+            <div className="absolute -inset-2 bg-gradient-to-r from-[#E30A5C] to-purple-600 rounded-[20px] blur opacity-10 group-hover:opacity-20 transition duration-1000"></div>
             <div className="relative w-full aspect-[4/3] sm:aspect-[5/4] lg:aspect-[4/3] rounded-2xl overflow-hidden border border-neutral-200 dark:border-neutral-800 bg-neutral-100">
  <Image
   src="/home/webkik-team.webp"
@@ -72,7 +72,7 @@ export default function WhoWeAre() {
       </div>
 
       {/* GRADIENT BANNER: sits between "Who We Are" and "What We Do" */}
-      <div className="w-[100vw] relative left-[50%] -translate-x-[50%] py-4 md:py-6 overflow-hidden bg-gradient-to-r from-[#ea0b60] to-[#8E24AA]">
+      <div className="w-[100vw] relative left-[50%] -translate-x-[50%] py-4 md:py-6 overflow-hidden bg-gradient-to-r from-[#E30A5C] to-[#8E24AA]">
 
         {/* Flipped Angled Cutout */}
         <div
@@ -93,10 +93,10 @@ export default function WhoWeAre() {
 
             {/* Buttons */}
             <div className="flex flex-col items-center lg:flex-row lg:justify-start gap-4">
-              <Link href="#services" className="w-full lg:w-auto text-center bg-gradient-to-r from-[#ea0b60] to-purple-600 border border-white text-white hover:opacity-90 font-bold py-2.5 px-6 rounded transition-all text-sm uppercase tracking-wide font-mono">
+              <Link href="#services" className="w-full lg:w-auto text-center bg-gradient-to-r from-[#E30A5C] to-purple-600 border border-white text-white hover:opacity-90 font-bold py-2.5 px-6 rounded transition-all text-sm uppercase tracking-wide font-sans">
                 Our Services
               </Link>
-              <Link href="/projects" className="w-full lg:w-auto justify-center bg-gradient-to-r from-[#ea0b60] to-purple-600 border border-white text-white hover:opacity-90 font-bold py-2.5 px-6 rounded transition-all text-sm uppercase tracking-wide font-mono flex items-center gap-2">
+              <Link href="/projects" className="w-full lg:w-auto justify-center bg-gradient-to-r from-[#E30A5C] to-purple-600 border border-white text-white hover:opacity-90 font-bold py-2.5 px-6 rounded transition-all text-sm uppercase tracking-wide font-sans flex items-center gap-2">
                 Our Portfolio <ChevronRight size={16} />
               </Link>
             </div>
@@ -108,7 +108,7 @@ export default function WhoWeAre() {
             <div className="flex items-center justify-center gap-2 text-center">
               <Trophy className="w-6 h-6 md:w-7 md:h-7 shrink-0" />
               <div className="text-xs md:text-sm font-medium leading-snug tracking-wide text-center">
-                Award-Winning<br className="hidden md:block" />Designs
+                Pixel-Perfect<br className="hidden md:block" />Designs
               </div>
             </div>
 
@@ -155,7 +155,7 @@ export default function WhoWeAre() {
           viewport={{ once: true }}
           className="mb-8 md:mb-12 flex items-center justify-center"
         >
-          <span className="text-3xl md:text-5xl font-bold text-center text-[#EA0B60] tracking-tight">
+          <span className="text-3xl md:text-5xl font-bold text-center text-[#E30A5C] tracking-tight">
             Expertise
           </span>
         </motion.h2>
@@ -165,25 +165,25 @@ export default function WhoWeAre() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
-            className="group relative p-6 md:p-8 bg-white/50 dark:bg-neutral-900/50 rounded-2xl border-2 border-neutral-100 dark:border-neutral-800 transition-all duration-500 ease-out hover:border-[#ea0b60] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:scale-[1.02] hover:-translate-y-1 overflow-hidden"
+            className="group relative p-6 md:p-8 bg-white/50 dark:bg-neutral-900/50 rounded-2xl border-2 border-neutral-100 dark:border-neutral-800 transition-all duration-500 ease-out hover:border-[#E30A5C] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:scale-[1.02] hover:-translate-y-1 overflow-hidden"
           >
-            <div className="p-3 bg-gradient-to-r from-[#ea0b60] to-purple-600 rounded-xl shadow-lg w-12 h-12 mb-4 md:mb-6 flex items-center justify-center shadow-purple-500/20 group-hover:scale-110 transition-transform duration-500 ease-out">
+            <div className="p-3 bg-gradient-to-r from-[#E30A5C] to-purple-600 rounded-xl shadow-lg w-12 h-12 mb-4 md:mb-6 flex items-center justify-center shadow-purple-500/20 group-hover:scale-110 transition-transform duration-500 ease-out">
               <Palette className="w-6 h-6 text-white" />
             </div>
             <h3 className="text-xl md:text-2xl font-bold mb-3 md:mb-4">Design</h3>
             <p className="text-sm md:text-base text-neutral-600 dark:text-neutral-400 mb-6">We create intuitive experiences through UI/UX and branding.</p>
-            <ul className="space-y-2">
+            <div className="space-y-2">
               <Link href="/ui-ux-design" className="block">
-                <li className="flex items-center gap-2 text-sm md:text-base text-gray-600 dark:text-gray-300 transition-colors duration-300 group-hover:text-black dark:group-hover:text-white cursor-pointer">
-                  <CheckIcon className="text-[#ea0b60]" /> UI/UX Design
-                </li>
+                <div className="flex items-center gap-2 text-sm md:text-base text-gray-600 dark:text-gray-300 transition-colors duration-300 group-hover:text-black dark:group-hover:text-white cursor-pointer">
+                  <CheckIcon className="text-[#E30A5C]" /> UI/UX Design
+                </div>
               </Link>
               <Link href="/branding" className="block mt-2">
-                <li className="flex items-center gap-2 text-sm md:text-base text-gray-600 dark:text-gray-300 transition-colors duration-300 group-hover:text-black dark:group-hover:text-white cursor-pointer">
-                  <CheckIcon className="text-[#ea0b60]" /> Branding
-                </li>
+                <div className="flex items-center gap-2 text-sm md:text-base text-gray-600 dark:text-gray-300 transition-colors duration-300 group-hover:text-black dark:group-hover:text-white cursor-pointer">
+                  <CheckIcon className="text-[#E30A5C]" /> Branding
+                </div>
               </Link>
-            </ul>
+            </div>
           </motion.div>
 
           {/* Card 2: Development */}
@@ -191,25 +191,25 @@ export default function WhoWeAre() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.1 }}
-            className="group relative p-6 md:p-8 bg-white/50 dark:bg-neutral-900/50 rounded-2xl border-2 border-neutral-100 dark:border-neutral-800 transition-all duration-500 ease-out hover:border-[#ea0b60] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:scale-[1.02] hover:-translate-y-1 overflow-hidden"
+            className="group relative p-6 md:p-8 bg-white/50 dark:bg-neutral-900/50 rounded-2xl border-2 border-neutral-100 dark:border-neutral-800 transition-all duration-500 ease-out hover:border-[#E30A5C] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:scale-[1.02] hover:-translate-y-1 overflow-hidden"
           >
-            <div className="p-3 bg-gradient-to-r from-[#ea0b60] to-purple-600 rounded-xl shadow-lg w-12 h-12 mb-4 md:mb-6 flex items-center justify-center shadow-purple-500/20 group-hover:scale-110 transition-transform duration-500 ease-out">
+            <div className="p-3 bg-gradient-to-r from-[#E30A5C] to-purple-600 rounded-xl shadow-lg w-12 h-12 mb-4 md:mb-6 flex items-center justify-center shadow-purple-500/20 group-hover:scale-110 transition-transform duration-500 ease-out">
               <Code className="w-6 h-6 text-white" />
             </div>
             <h3 className="text-xl md:text-2xl font-bold mb-3 md:mb-4">Development</h3>
             <p className="text-sm md:text-base text-neutral-600 dark:text-neutral-400 mb-6">High-performance scalable websites and mobile apps.</p>
-            <ul className="space-y-2">
+            <div className="space-y-2">
               <Link href="/web-development" className="block">
-                <li className="flex items-center gap-2 text-sm md:text-base text-gray-600 dark:text-gray-300 transition-colors duration-300 group-hover:text-black dark:group-hover:text-white cursor-pointer">
-                  <CheckIcon className="text-[#ea0b60]" /> Web Development
-                </li>
+                <div className="flex items-center gap-2 text-sm md:text-base text-gray-600 dark:text-gray-300 transition-colors duration-300 group-hover:text-black dark:group-hover:text-white cursor-pointer">
+                  <CheckIcon className="text-[#E30A5C]" /> Web Development
+                </div>
               </Link>
               <Link href="/mobile-app-development" className="block mt-2">
-                <li className="flex items-center gap-2 text-sm md:text-base text-gray-600 dark:text-gray-300 transition-colors duration-300 group-hover:text-black dark:group-hover:text-white cursor-pointer">
-                  <CheckIcon className="text-[#ea0b60]" /> Mobile Apps Development
-                </li>
+                <div className="flex items-center gap-2 text-sm md:text-base text-gray-600 dark:text-gray-300 transition-colors duration-300 group-hover:text-black dark:group-hover:text-white cursor-pointer">
+                  <CheckIcon className="text-[#E30A5C]" /> Mobile Apps Development
+                </div>
               </Link>
-            </ul>
+            </div>
           </motion.div>
 
           {/* Card 3: Marketing */}
@@ -217,30 +217,30 @@ export default function WhoWeAre() {
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.2 }}
-            className="group relative p-6 md:p-8 bg-white/50 dark:bg-neutral-900/50 rounded-2xl border-2 border-neutral-100 dark:border-neutral-800 transition-all duration-500 ease-out hover:border-[#ea0b60] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:scale-[1.02] hover:-translate-y-1 overflow-hidden"
+            className="group relative p-6 md:p-8 bg-white/50 dark:bg-neutral-900/50 rounded-2xl border-2 border-neutral-100 dark:border-neutral-800 transition-all duration-500 ease-out hover:border-[#E30A5C] hover:shadow-[0_8px_30px_rgb(0,0,0,0.12)] hover:scale-[1.02] hover:-translate-y-1 overflow-hidden"
           >
-            <div className="p-3 bg-gradient-to-r from-[#ea0b60] to-purple-600 rounded-xl shadow-lg w-12 h-12 mb-4 md:mb-6 flex items-center justify-center shadow-purple-500/20 group-hover:scale-110 transition-transform duration-500 ease-out">
+            <div className="p-3 bg-gradient-to-r from-[#E30A5C] to-purple-600 rounded-xl shadow-lg w-12 h-12 mb-4 md:mb-6 flex items-center justify-center shadow-purple-500/20 group-hover:scale-110 transition-transform duration-500 ease-out">
               <Target className="w-6 h-6 text-white" />
             </div>
             <h3 className="text-xl md:text-2xl font-bold mb-3 md:mb-4">Marketing</h3>
             <p className="text-sm md:text-base text-neutral-600 dark:text-neutral-400 mb-6">Data-driven strategies to boost your ROI and visibility.</p>
-            <ul className="space-y-2">
+            <div className="space-y-2">
               <Link href="/seo" className="block">
-                <li className="flex items-center gap-2 text-sm md:text-base text-gray-600 dark:text-gray-300 transition-colors duration-300 group-hover:text-black dark:group-hover:text-white cursor-pointer">
-                  <CheckIcon className="text-[#ea0b60]" /> Search Engine Optimization
-                </li>
+                <div className="flex items-center gap-2 text-sm md:text-base text-gray-600 dark:text-gray-300 transition-colors duration-300 group-hover:text-black dark:group-hover:text-white cursor-pointer">
+                  <CheckIcon className="text-[#E30A5C]" /> Search Engine Optimization
+                </div>
               </Link>
               <Link href="/performance-marketing" className="block mt-2">
-                <li className="flex items-center gap-2 text-sm md:text-base text-gray-600 dark:text-gray-300 transition-colors duration-300 group-hover:text-black dark:group-hover:text-white cursor-pointer">
-                  <CheckIcon className="text-[#ea0b60]" /> Performance Marketing
-                </li>
+                <div className="flex items-center gap-2 text-sm md:text-base text-gray-600 dark:text-gray-300 transition-colors duration-300 group-hover:text-black dark:group-hover:text-white cursor-pointer">
+                  <CheckIcon className="text-[#E30A5C]" /> Performance Marketing
+                </div>
               </Link>
               <Link href="/social-media-marketing" className="block mt-2">
-                <li className="flex items-center gap-2 text-sm md:text-base text-gray-600 dark:text-gray-300 transition-colors duration-300 group-hover:text-black dark:group-hover:text-white cursor-pointer">
-                  <CheckIcon className="text-[#ea0b60]" /> Social Media Marketing
-                </li>
+                <div className="flex items-center gap-2 text-sm md:text-base text-gray-600 dark:text-gray-300 transition-colors duration-300 group-hover:text-black dark:group-hover:text-white cursor-pointer">
+                  <CheckIcon className="text-[#E30A5C]" /> Social Media Marketing
+                </div>
               </Link>
-            </ul>
+            </div>
           </motion.div>
         </div>
       </div>

@@ -277,7 +277,7 @@ export default function BrandIdentityComponent() {
               className="relative"
             >
               <div className="relative h-96 lg:h-[500px] rounded-2xl overflow-hidden shadow-2xl">
-                <img
+                <img loading="lazy" decoding="async"
                   src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?w=800&h=600&fit=crop&crop=center"
                   alt="Brand Identity"
                   className="w-full h-full object-cover"
@@ -362,7 +362,7 @@ export default function BrandIdentityComponent() {
               >
                 <Card className="h-full border-0 shadow-lg hover:shadow-2xl transition-all duration-500 bg-white dark:bg-neutral-900 overflow-hidden group-hover:scale-105">
                   <div className="relative h-48 overflow-hidden">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={element.image}
                       alt={element.title}
                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
@@ -428,7 +428,7 @@ export default function BrandIdentityComponent() {
                 >
                   <Card className="border-0 shadow-lg hover:shadow-xl transition-all duration-300 bg-white dark:bg-neutral-900 overflow-hidden">
                     <div className="relative h-40 overflow-hidden">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={step.image}
                         alt={step.title}
                         className="w-full h-full object-cover"
@@ -494,7 +494,7 @@ export default function BrandIdentityComponent() {
               >
                 <Card className="border-0 shadow-lg hover:shadow-2xl transition-all duration-500 bg-white dark:bg-neutral-900 overflow-hidden group-hover:scale-105">
                   <div className="relative h-64 overflow-hidden">
-                    <img
+                    <img loading="lazy" decoding="async"
                       src={item.image}
                       alt={item.title}
                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
@@ -595,7 +595,7 @@ export default function BrandIdentityComponent() {
                       "{testimonial.content}"
                     </p>
                     <div className="flex items-center">
-                      <img
+                      <img loading="lazy" decoding="async"
                         src={testimonial.image}
                         alt={testimonial.name}
                         className="w-12 h-12 rounded-full mr-4"
