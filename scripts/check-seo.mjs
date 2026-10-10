@@ -70,6 +70,10 @@ for (const { file, urlPath } of pages) {
     problems.push(`${urlPath}: contains a banned SEO leftover`);
 }
 
+// .htaccess controls per-page serving, caching and gzip on Hostinger/Apache. Vite's publicDir copy
+// skips dotfiles by default, so this guards against it silently going missing from a build again.
+if (!existsSync(join(dist, ".htaccess"))) problems.push(".htaccess missing from dist/ (check scripts/copy-dotfiles.mjs ran)");
+
 // 404.html must be noindex and must NOT carry any canonical (would point Google at the wrong page)
 const nf = join(dist, "404.html");
 if (!existsSync(nf)) problems.push("404.html missing");
