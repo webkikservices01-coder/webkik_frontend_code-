@@ -25,35 +25,14 @@ class Silent extends Component<{ children: ReactNode }, { failed: boolean }> {
   }
 }
 
-// Only run the decorative WebGL shader where it will be smooth: a real GPU, no reduced-motion
-// preference, and a device that is not tiny. On software rendering (headless/remote/old machines)
-// it can freeze or even crash the tab, so it is skipped there and the CSS gradient behind it stays.
-function canRunWebGLBackground(): boolean {
-  try {
-    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return false;
-    const nav = navigator as Navigator & { deviceMemory?: number };
-    if (nav.deviceMemory !== undefined && nav.deviceMemory < 4) return false;
-    if (navigator.hardwareConcurrency !== undefined && navigator.hardwareConcurrency <= 2) return false;
-    const gl = document.createElement("canvas").getContext("webgl");
-    if (!gl) return false;
-    const info = gl.getExtension("WEBGL_debug_renderer_info");
-    const renderer = info ? String(gl.getParameter(info.UNMASKED_RENDERER_WEBGL)) : "";
-    gl.getExtension("WEBGL_lose_context")?.loseContext();
-    return !/swiftshader|llvmpipe|software|basic render/i.test(renderer);
-  } catch {
-    return false;
-  }
-}
-
+// Always show the background, exactly like before — just skip it inside the build's puppeteer
+// snapshot pass (window.__PRERENDER__), since that process strips <canvas> from the result anyway
+// and starting WebGL inside a headless snapshot browser is only ever wasted work there.
 function DeferredLavaLamp() {
   const [show, setShow] = useState(false);
   useEffect(() => {
-    if (window.__PRERENDER__ || !window.matchMedia("(min-width: 768px)").matches) return;
-    if (!canRunWebGLBackground()) return;
-    const w = window as Window & { requestIdleCallback?: (cb: () => void, o?: { timeout: number }) => number };
-    const start = () => setShow(true);
-    const id = w.requestIdleCallback ? w.requestIdleCallback(start, { timeout: 3000 }) : window.setTimeout(start, 1500);
-    return () => (w.requestIdleCallback ? (window as any).cancelIdleCallback?.(id) : clearTimeout(id));
+    if (window.__PRERENDER__) return;
+    setShow(true);
   }, []);
   return show ? (
     <Silent>
