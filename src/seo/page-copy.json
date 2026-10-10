@@ -6,10 +6,10 @@
     "h1": "We Create Digital Experiences That Matter"
   },
   "/about-us": {
-    "keyword": "About Webkik",
+    "keyword": "WebKik",
     "title": "About Webkik – Web Design & Development Company",
     "description": "Learn about Webkik, a trusted web design and development company delivering branding, app and digital marketing solutions since inception.",
-    "h1": "About Webkik – Web Design & Development Company"
+    "h1": "We Are WebKik"
   },
   "/companyprofile": {
     "keyword": "Company Profile",
@@ -18,141 +18,101 @@
     "h1": "Webkik Company Profile"
   },
   "/projects": {
-    "keyword": "Portfolio",
+    "keyword": "Projects",
     "title": "Our Projects & Portfolio | Webkik",
     "description": "Explore Webkik's portfolio of web design, mobile app and branding projects delivered for clients across diverse industries.",
-    "h1": "Our Projects & Portfolio"
+    "h1": "Projects"
   },
   "/contact": {
-    "keyword": "Contact Webkik",
+    "keyword": "",
     "title": "Contact Webkik | Web Design & Development Company",
     "description": "Get in touch with Webkik for web design, app development, branding and digital marketing services. Request a free quote today.",
-    "h1": "Contact Webkik"
+    "h1": "Let’s talk about your project"
   },
   "/career-page": {
-    "keyword": "Careers at Webkik",
+    "keyword": "Webkik?",
     "title": "Careers at Webkik | Join Our Team",
     "description": "Explore career opportunities at Webkik. Join our team of web developers, designers and marketers building great digital products.",
-    "h1": "Careers at Webkik"
+    "h1": "Why Build With Webkik?"
   },
   "/native-app-development": {
-    "keyword": "Native App Development",
     "title": "Native App Development Company | Webkik",
-    "description": "Webkik builds high-performance native iOS and Android apps tailored to your business needs with seamless UX and scalability.",
-    "h1": "Native App Development Services"
+    "description": "Webkik builds high-performance native iOS and Android apps tailored to your business needs with seamless UX and scalability."
   },
   "/hybrid-app-development": {
-    "keyword": "Hybrid App Development",
     "title": "Hybrid App Development Company | Webkik",
-    "description": "Get cost-effective hybrid app development from Webkik using React Native and Flutter for a seamless cross-platform experience.",
-    "h1": "Hybrid App Development Services"
+    "description": "Get cost-effective hybrid app development from Webkik using React Native and Flutter for a seamless cross-platform experience."
   },
   "/mobile-development": {
-    "keyword": "Mobile Development",
     "title": "Mobile Development Company | Webkik",
-    "description": "Webkik offers end-to-end mobile development services, building fast, secure and scalable apps for iOS and Android platforms.",
-    "h1": "Mobile Development Services"
+    "description": "Webkik offers end-to-end mobile development services, building fast, secure and scalable apps for iOS and Android platforms."
   },
   "/ui-ux-design": {
-    "keyword": "UI/UX Design",
     "title": "UI/UX Design Services | Webkik",
-    "description": "Webkik's UI/UX design services create intuitive, user-friendly interfaces that boost engagement and elevate your digital product.",
-    "h1": "UI/UX Design Services"
+    "description": "Webkik's UI/UX design services create intuitive, user-friendly interfaces that boost engagement and elevate your digital product."
   },
   "/web-mobile-design": {
-    "keyword": "Web & Mobile Design",
     "title": "Web & Mobile Design Services | Webkik",
-    "description": "Webkik designs responsive web and mobile interfaces that deliver seamless user experience across all devices and screen sizes.",
-    "h1": "Web & Mobile Design Services"
+    "description": "Webkik designs responsive web and mobile interfaces that deliver seamless user experience across all devices and screen sizes."
   },
   "/branding": {
-    "keyword": "Branding Services",
     "title": "Branding Services Company | Webkik",
-    "description": "Webkik's branding services help businesses build a strong identity with strategy, design and messaging that connects with customers.",
-    "h1": "Branding Services"
+    "description": "Webkik's branding services help businesses build a strong identity with strategy, design and messaging that connects with customers."
   },
   "/logo-design": {
-    "keyword": "Logo Design",
     "title": "Logo Design Services | Webkik",
-    "description": "Get a unique, professional logo design from Webkik that reflects your brand identity and leaves a lasting impression.",
-    "h1": "Logo Design Services"
+    "description": "Get a unique, professional logo design from Webkik that reflects your brand identity and leaves a lasting impression."
   },
   "/creative-motion-graphic": {
-    "keyword": "Motion Graphic Design",
     "title": "Motion Graphic Design Services | Webkik",
-    "description": "Webkik creates engaging motion graphics and animations that bring your brand story to life across digital platforms.",
-    "h1": "Creative Motion Graphic Design"
+    "description": "Webkik creates engaging motion graphics and animations that bring your brand story to life across digital platforms."
   },
   "/ai-video-generation": {
-    "keyword": "AI Video Generation",
     "title": "AI Video Generation Services | Webkik",
-    "description": "Webkik offers AI video generation services to create stunning, professional videos quickly for marketing and branding needs.",
-    "h1": "AI Video Generation Services"
+    "description": "Webkik offers AI video generation services to create stunning, professional videos quickly for marketing and branding needs."
   },
   "/ai-video-illustrations": {
-    "keyword": "AI Video Illustrations",
     "title": "AI Video Illustrations | Webkik",
-    "description": "Webkik crafts AI-powered video illustrations that combine creativity and technology to make your brand story visually compelling.",
-    "h1": "AI Video Illustrations"
+    "description": "Webkik crafts AI-powered video illustrations that combine creativity and technology to make your brand story visually compelling."
   },
   "/web-development": {
-    "keyword": "Web Development",
     "title": "Web Development Company | Webkik",
-    "description": "Webkik is a leading web development company building fast, secure and scalable websites tailored to your business goals.",
-    "h1": "Web Development Company"
+    "description": "Webkik is a leading web development company building fast, secure and scalable websites tailored to your business goals."
   },
   "/mobile-app-development": {
-    "keyword": "Mobile App Development",
     "title": "Mobile App Development Company | Webkik",
-    "description": "Webkik delivers custom mobile app development services for iOS and Android, turning your ideas into powerful, scalable apps.",
-    "h1": "Mobile App Development Company"
+    "description": "Webkik delivers custom mobile app development services for iOS and Android, turning your ideas into powerful, scalable apps."
   },
   "/full-stack-development": {
-    "keyword": "Full Stack Development",
     "title": "Full Stack Development Services | Webkik",
-    "description": "Webkik provides full stack development services covering front-end, back-end and database solutions for robust web applications.",
-    "h1": "Full Stack Development Services"
+    "description": "Webkik provides full stack development services covering front-end, back-end and database solutions for robust web applications."
   },
   "/performance-marketing": {
-    "keyword": "Performance Marketing",
     "title": "Performance Marketing Services | Webkik",
-    "description": "Webkik's performance marketing services drive measurable ROI through data-driven ad campaigns across Google, Meta and more.",
-    "h1": "Performance Marketing Services"
+    "description": "Webkik's performance marketing services drive measurable ROI through data-driven ad campaigns across Google, Meta and more."
   },
   "/seo": {
-    "keyword": "SEO Services",
     "title": "SEO Services Company | Webkik",
-    "description": "Webkik offers result-driven SEO services to improve rankings, boost organic traffic and grow visibility on search engines.",
-    "h1": "SEO Services"
+    "description": "Webkik offers result-driven SEO services to improve rankings, boost organic traffic and grow visibility on search engines."
   },
   "/social-media-marketing": {
-    "keyword": "Social Media Marketing",
     "title": "Social Media Marketing Services | Webkik",
-    "description": "Webkik's social media marketing services build brand awareness and engagement across Instagram, Facebook, LinkedIn and more.",
-    "h1": "Social Media Marketing Services"
+    "description": "Webkik's social media marketing services build brand awareness and engagement across Instagram, Facebook, LinkedIn and more."
   },
   "/ai-chatbot-development": {
-    "keyword": "AI Chatbot Development",
     "title": "AI Chatbot Development Company | Webkik",
-    "description": "Webkik builds smart AI chatbots that automate customer support, boost engagement and streamline business communication.",
-    "h1": "AI Chatbot Development Services"
+    "description": "Webkik builds smart AI chatbots that automate customer support, boost engagement and streamline business communication."
   },
   "/ai-agent-development": {
-    "keyword": "AI Agent Development",
     "title": "AI Agent Development Company | Webkik",
-    "description": "Webkik develops custom AI agents that automate workflows, enhance productivity and deliver intelligent business solutions.",
-    "h1": "AI Agent Development Services"
+    "description": "Webkik develops custom AI agents that automate workflows, enhance productivity and deliver intelligent business solutions."
   },
   "/ai-website-solutions": {
-    "keyword": "AI Website Solutions",
     "title": "AI Website Solutions | Webkik",
-    "description": "Webkik delivers AI website solutions that combine smart automation and design to create intelligent, high-converting websites.",
-    "h1": "AI Website Solutions"
+    "description": "Webkik delivers AI website solutions that combine smart automation and design to create intelligent, high-converting websites."
   },
   "/landing-page-development": {
-    "keyword": "Landing Page Development",
     "title": "Landing Page Development Services | Webkik",
-    "description": "Webkik designs high-converting landing pages optimized for speed, SEO and lead generation to maximize your campaign results.",
-    "h1": "Landing Page Development Services"
+    "description": "Webkik designs high-converting landing pages optimized for speed, SEO and lead generation to maximize your campaign results."
   }
 }

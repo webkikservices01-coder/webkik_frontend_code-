@@ -1,4 +1,4 @@
-import React, { useRef, useMemo, useEffect, useState } from "react";
+import React, { useRef, useMemo } from "react";
 import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import * as THREE from "three";
 
@@ -162,41 +162,9 @@ function LavaLampShader() {
   );
 }
 
-// Decorative background at ~20% opacity: it does not need native resolution. The fragment shader
-// ray-marches every pixel, so rendering at full devicePixelRatio (up to 4x the pixels on HiDPI
-// screens) with antialiasing was what made the page hang. Now it renders at half resolution and
-// only while it is on screen and the tab is visible.
-const RENDER_SCALE = 0.5;
-
 export const LavaLamp = () => {
-  const ref = useRef<HTMLDivElement>(null);
-  const [active, setActive] = useState(true);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (!el) return;
-    let onScreen = true;
-    let tabVisible = document.visibilityState === "visible";
-    const update = () => setActive(onScreen && tabVisible);
-    const io = new IntersectionObserver(([e]) => {
-      onScreen = e.isIntersecting;
-      update();
-    });
-    io.observe(el);
-    const onVis = () => {
-      tabVisible = document.visibilityState === "visible";
-      update();
-    };
-    document.addEventListener("visibilitychange", onVis);
-    return () => {
-      io.disconnect();
-      document.removeEventListener("visibilitychange", onVis);
-    };
-  }, []);
-
   return (
     <div
-      ref={ref}
       style={{
         width: "100%",
         height: "100%",
@@ -215,10 +183,7 @@ export const LavaLamp = () => {
           position: [0, 0, 2],
         }}
         orthographic
-        dpr={RENDER_SCALE}
-        frameloop={active ? "always" : "never"}
-        gl={{ antialias: false, powerPreference: "low-power" }}
-        style={{ width: "100%", height: "100%" }}
+        gl={{ antialias: true }}
       >
         <LavaLampShader />
       </Canvas>

@@ -9,8 +9,6 @@ import Footer from "@/components/Footer";
 import LogoCloud from "../../components/LogoComponent";
 import { Linkedin, Coffee } from "lucide-react";
 import Link from "@/shims/next-link";
-import HighlightText from "@/components/HighlightText";
-import { usePageH1 } from "@/seo/usePageH1";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
@@ -95,7 +93,6 @@ const teamMembers = [
 ];
 
 export default function AboutPage() {
-  const h1 = usePageH1();
   const { theme } = useTheme();
   const isDark = theme === "dark";
 
@@ -126,7 +123,7 @@ export default function AboutPage() {
       <section className="relative pt-32 pb-16 px-4 md:px-8 max-w-7xl mx-auto z-10 text-center">
         <motion.div initial="hidden" animate="visible" variants={fadeInUp}>
             <h1 className="text-4xl md:text-6xl font-black text-neutral-900 dark:text-white mb-6 tracking-tight">
-              <HighlightText text={h1?.text ?? "About Webkik"} highlight={h1?.highlight} className="text-[#E30A5C]" />
+              We Are <span className="text-[#EA0B60]">WebKik</span>
             </h1>
             <p className="text-lg md:text-xl text-neutral-600 dark:text-neutral-300 max-w-3xl mx-auto leading-relaxed">
               Based in New Delhi, founded in 2015. We don't just invoice businesses; we build solid, long-term relationships.

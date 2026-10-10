@@ -11,10 +11,8 @@ import Footer from "@/components/Footer";
 import { useTheme } from "next-themes";
 import ContactPageForm from "@/components/ContactPageForm";
 import GoogleReviewsSection from "@/components/GoogleReviewsSection";
-import { usePageH1 } from "@/seo/usePageH1";
 
 export default function ContactPage() {
-  const h1 = usePageH1();
   const { theme } = useTheme();
   const isDark = theme === "dark";
 
@@ -50,9 +48,8 @@ export default function ContactPage() {
             Contact
           </span>
           <h1 className="mt-4 text-balance text-4xl font-bold tracking-tight md:text-5xl">
-            {h1?.text ?? "Contact Webkik"}
+            Let’s talk about your project
           </h1>
-          <p className="mt-3 text-xl font-semibold">Let’s talk about your project</p>
           <p className="mt-3 text-pretty text-muted-foreground">
             Tell us a bit about your goals and timeline. We’ll get back within 1
             business day.

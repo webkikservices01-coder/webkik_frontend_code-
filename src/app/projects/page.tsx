@@ -248,9 +248,7 @@ import { useTheme } from "next-themes";
 import { projects, Project } from "@/constants/projectsData";
 import HeroNavbar from "@/components/HeroNavbar";
 import Footer from "@/components/Footer";
-import HighlightText from "@/components/HighlightText";
 import LazyVideo from "@/components/LazyVideo";
-import { usePageH1 } from "@/seo/usePageH1";
 
 // --- Hierarchical Data Structure (UPDATED) ---
 const mainCategories = [
@@ -304,7 +302,6 @@ const subCategoriesMap: Record<string, { id: string, label: string }[]> = {
 };
 
 export default function AllProjectsPage() {
-  const h1 = usePageH1();
   const [activeMain, setActiveMain] = useState("all");
   const [activeSub, setActiveSub] = useState("all");
   const [searchQuery, setSearchQuery] = useState("");
@@ -349,8 +346,8 @@ export default function AllProjectsPage() {
         
         {/* Header & Search */}
         <div className="mb-12 md:flex md:justify-between items-end">
-          <h1 className="text-5xl md:text-7xl font-light tracking-tighter mb-8 md:mb-0 text-neutral-900 dark:text-white">
-            <HighlightText text={h1?.text ?? "Our Projects & Portfolio"} highlight="Projects" className="text-[#E30A5C]" />
+          <h1 className="text-6xl md:text-8xl font-light tracking-tighter mb-8 md:mb-0 text-neutral-900 dark:text-white">
+            <span className="text-[#EA0B60]">Projects</span>
           </h1>
           
           <div className="flex flex-col gap-6 items-start md:items-end">

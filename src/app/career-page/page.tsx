@@ -327,8 +327,6 @@ import { Button } from "@/components/ui/button";
 import { useTheme } from "next-themes";
 import HeroNavbar from "@/components/HeroNavbar";
 import Footer from "@/components/Footer";
-import HighlightText from "@/components/HighlightText";
-import { usePageH1 } from "@/seo/usePageH1";
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
@@ -361,7 +359,6 @@ const EMPLOYMENT_TYPES = [
 ];
 
 export default function CareerPage() {
-  const h1 = usePageH1();
   const { theme } = useTheme();
   const isDark = theme === "dark";
   
@@ -453,9 +450,8 @@ export default function CareerPage() {
             <span className="w-1.5 h-1.5 rounded-full bg-[#E30A5C] animate-pulse"/> Join The Revolution
           </span>
           <h1 className="text-4xl md:text-6xl font-black text-neutral-900 dark:text-white mb-4">
-            <HighlightText text={h1?.text ?? "Careers at Webkik"} highlight="Webkik" className="text-[#E30A5C]" />
+            Why Build With <span className="text-[#EA0B60]">Webkik?</span>
           </h1>
-          <p className="text-2xl font-bold text-neutral-800 dark:text-neutral-200 mb-4">Why Build With Webkik?</p>
           <p className="text-lg text-neutral-600 dark:text-neutral-400 max-w-2xl mx-auto">
             We are not just a service company. We are a tech lab. 
             Join us to build high-performance systems, not just websites.
