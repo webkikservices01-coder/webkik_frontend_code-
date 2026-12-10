@@ -71,9 +71,9 @@ export default function Blogs() {
                   </div>
                   
                   {/* Title - Fixed height layout for consistency */}
-                  <h3 className="text-xl font-bold mb-3 group-hover:text-[#E30A5C] transition-colors line-clamp-2 min-h-[3.5rem]">
+                  <h2 className="text-xl font-bold mb-3 group-hover:text-[#E30A5C] transition-colors line-clamp-2 min-h-[3.5rem]">
                     {blog.title}
-                  </h3>
+                  </h2>
                   
                   {/* Excerpt - line-clamp to keep descriptions uniform */}
                   <p className="text-sm text-neutral-500 line-clamp-3 mb-6 font-sans flex-1">

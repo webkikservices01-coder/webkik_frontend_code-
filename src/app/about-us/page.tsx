@@ -74,13 +74,13 @@ const leaders = [
   {
     name: "Harsh Gupta",
     role: "FULL STACK DEVELOPER",
-    image: "/har.png", // image path
+    image: "/har.webp", // image path
     linkedin: "#",
   },
   {
     name: "Gulshan Sagar",
     role: "SEO SPECIALIST",
-    image: "/roh.png", // image path
+    image: "/roh.webp", // image path
     linkedin: "#",
   },
 ];

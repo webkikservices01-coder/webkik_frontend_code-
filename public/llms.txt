@@ -4,7 +4,7 @@
 
 Webkik Services was founded in 2015 by Shubham Khurana and operates from Tagore Garden, West Delhi. It serves clients across India and internationally.
 
-Last updated: September 2026
+Last updated: October 2026
 
 ## Services
 
@@ -19,7 +19,18 @@ Last updated: September 2026
 - [Performance Marketing](https://webkik.co.in/performance-marketing/): Google Ads and Meta Ads management.
 - [Social Media Marketing](https://webkik.co.in/social-media-marketing/): Content strategy, creatives, community management and influencer collaborations.
 
-AI services also offered (dedicated pages coming soon): AI chatbot development (customer support, lead generation, WhatsApp), AI agents for business automation, AI-powered websites.
+- [Landing Page Development](https://webkik.co.in/landing-page-development/): High-conversion landing pages for launches, events and ad campaigns.
+- [Native App Development](https://webkik.co.in/native-app-development/): Native iOS and Android apps built with Swift and Kotlin.
+- [Hybrid App Development](https://webkik.co.in/hybrid-app-development/): Cross-platform iOS and Android apps with React Native and Flutter.
+- [Web and Mobile App Design](https://webkik.co.in/web-mobile-design/): Interface design for web and mobile products.
+
+## AI Services
+
+- [AI Chatbot Development](https://webkik.co.in/ai-chatbot-development/): Custom AI chatbots for customer support, lead generation and WhatsApp automation.
+- [AI Agent Development](https://webkik.co.in/ai-agent-development/): Autonomous AI agents that automate business processes across your tools.
+- [AI Website Solutions](https://webkik.co.in/ai-website-solutions/): Websites with built-in personalization, content automation and smart features.
+- [AI Video Generation](https://webkik.co.in/ai-video-generation/): AI-assisted marketing video: storyboarding, voiceover, music and editing.
+- [AI Illustrations](https://webkik.co.in/ai-video-illustrations/): Original AI-assisted illustrations and video directed by designers.
 
 ## Company Info
 

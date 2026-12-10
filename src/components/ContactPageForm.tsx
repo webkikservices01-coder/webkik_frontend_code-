@@ -398,7 +398,7 @@ export default function ContactPageForm() {
     try {
       // API call to your Node.js backend
       // Production me isko process.env.NEXT_PUBLIC_API_URL jaisi variable se replace kar sakte ho
-      const response = await fetch('https://webkik-backend-website.vercel.app/api/contact', {
+      const response = await fetch('https://webkik-backend-api.vercel.app/api/contact', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

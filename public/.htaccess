@@ -17,6 +17,21 @@ DirectorySlash On
 
 ErrorDocument 404 /404.html
 
+# ---- One canonical host: https://webkik.co.in -------------------------------------------------
+# http:// and www. versions 301 to the canonical URL so Google never indexes duplicates of a page.
+# X-Forwarded-Proto covers Hostinger's CDN, which terminates HTTPS before Apache.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^www\. [NC]
+  RewriteRule ^ https://webkik.co.in%{REQUEST_URI} [L,R=301]
+  RewriteCond %{HTTPS} off
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^ https://webkik.co.in%{REQUEST_URI} [L,R=301]
+  # /index.html -> / (avoids a duplicate URL of every page)
+  RewriteCond %{THE_REQUEST} \s/+(.*/)?index\.html[\s?] [NC]
+  RewriteRule ^ /%1 [L,R=301]
+</IfModule>
+
 # ---- Speed: compression -----------------------------------------------------------------------
 <IfModule mod_deflate.c>
   AddOutputFilterByType DEFLATE text/html text/css text/plain text/xml application/xml application/json
@@ -49,4 +64,12 @@ ErrorDocument 404 /404.html
   <FilesMatch "\.(html)$">
     Header set Cache-Control "no-cache"
   </FilesMatch>
+  # Trust signals (also checked by SEO/security audits). No CSP here: GTM/Meta/Calendly need a
+  # carefully tuned one, and a wrong CSP would silently break tracking and forms.
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
 </IfModule>
+
+AddType application/manifest+json .webmanifest

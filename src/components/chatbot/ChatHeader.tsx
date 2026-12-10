@@ -1,14 +1,18 @@
 "use client";
 import React from 'react';
+import { Phone, Video } from 'lucide-react';
+import type { CallAvailability, CallMode } from './services/aiCall';
 
 interface Props {
   onOpenSidebar: () => void;
   onNewChat: () => void;
   onClose: () => void;
   onClearChat: () => void;
+  calls: CallAvailability;
+  onCall: (mode: CallMode) => void;
 }
 
-const ChatHeader = ({ onOpenSidebar, onNewChat, onClose, onClearChat }: Props) => (
+const ChatHeader = ({ onOpenSidebar, onNewChat, onClose, onClearChat, calls, onCall }: Props) => (
   <div className="bg-[#0f0f0f] border-b border-[#232323] px-3 py-2.5 flex items-center justify-between flex-shrink-0">
     <div className="flex items-center gap-2">
       <button onClick={onOpenSidebar}
@@ -33,6 +37,20 @@ const ChatHeader = ({ onOpenSidebar, onNewChat, onClose, onClearChat }: Props) =
       </div>
     </div>
     <div className="flex items-center gap-1">
+      {calls.voice && (
+        <button onClick={() => onCall('voice')}
+          className="text-emerald-400 hover:text-emerald-300 transition-colors p-1.5 rounded-lg hover:bg-emerald-500/10"
+          title="AI voice call" aria-label="AI voice call">
+          <Phone className="w-3.5 h-3.5" />
+        </button>
+      )}
+      {calls.video && (
+        <button onClick={() => onCall('video')}
+          className="text-emerald-400 hover:text-emerald-300 transition-colors p-1.5 rounded-lg hover:bg-emerald-500/10"
+          title="AI video call" aria-label="AI video call">
+          <Video className="w-4 h-4" />
+        </button>
+      )}
       <button onClick={onNewChat}
         className="text-gray-600 hover:text-white transition-colors p-1.5 rounded-lg hover:bg-white/5"
         title="New chat">

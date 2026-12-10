@@ -444,6 +444,13 @@ export type SeoData = {
 
 const ROBOTS_INDEX = "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
 
+// <title> overrides for posts whose on-page heading is too long for search results (~60 chars).
+// The visible heading on the page is unchanged.
+const BLOG_SEO_TITLES: Record<number, string> = {
+  2: "Why Business Websites Matter for Growth",
+  4: "How to Write Content That Drives Targeted Traffic",
+};
+
 function blogSeo(id: number, path: string): SeoData | null {
   const blog = blogsData.find((b) => b.id === id);
   if (!blog) return null;
@@ -451,7 +458,7 @@ function blogSeo(id: number, path: string): SeoData | null {
   const url = absoluteUrl(path);
   const published = toIsoDate(blog.date);
   return {
-    title: `${blog.title} | ${BRAND}`,
+    title: `${BLOG_SEO_TITLES[id] ?? blog.title} | ${BRAND}`,
     description,
     canonical: url,
     robots: ROBOTS_INDEX,
@@ -551,6 +558,13 @@ export function allPaths(): string[] {
 /** Paths that belong in sitemap.xml (skips duplicates that canonicalise elsewhere). */
 export function sitemapPaths(): string[] {
   return allPaths().filter((p) => !ROUTES[p]?.canonicalTo);
+}
+
+/** Publish date (YYYY-MM-DD) of a blog post path, used as its sitemap <lastmod>. */
+export function blogDate(path: string): string | undefined {
+  const m = normalizePath(path).match(/^\/blogs\/(\d+)$/);
+  const blog = m && blogsData.find((b) => b.id === Number(m[1]));
+  return blog ? toIsoDate(blog.date) : undefined;
 }
 
 // ---------------------------------------------------------------------------

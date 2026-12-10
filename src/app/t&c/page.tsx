@@ -19,7 +19,7 @@ export default function TermsConditions() {
       <section className="relative pt-32 pb-20 px-6 md:px-12 z-10">
         <div className="max-w-4xl mx-auto">
           
-          <Link href="/services" className="flex items-center gap-2 text-neutral-500 hover:text-[#E40B53] transition-colors mb-12 text-[10px] font-black uppercase tracking-widest">
+          <Link href="/" className="flex items-center gap-2 text-neutral-500 hover:text-[#E40B53] transition-colors mb-12 text-[10px] font-black uppercase tracking-widest">
             <ArrowLeft size={14} /> Back to Services
           </Link>
 
@@ -82,7 +82,7 @@ export default function TermsConditions() {
           <div className="mt-20 p-8 rounded-[2rem] bg-pink-50 dark:bg-neutral-900 border border-[#E40B53]/20">
              <div className="flex items-center gap-3 mb-4">
                 <Scale className="text-[#E40B53]" size={20} />
-                <h4 className="font-bold dark:text-white">Aapka Bharosa Hamari Priority Hai</h4>
+                <h3 className="font-bold dark:text-white">Aapka Bharosa Hamari Priority Hai</h3>
              </div>
              <p className="text-xs text-neutral-600 dark:text-neutral-400">Hum transparent kaam mein believe karte hain. Agar aapko koi bhi point samajh na aaye, toh please payment se pehle support team se baat karein.</p>
           </div>

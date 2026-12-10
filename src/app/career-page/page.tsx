@@ -383,7 +383,7 @@ export default function CareerPage() {
 
     try {
       // Backend ke /api/career endpoint pe request bhej rahe hain
-      const response = await fetch('https://webkik-backend-website.vercel.app/api/career', {
+      const response = await fetch('https://webkik-backend-api.vercel.app/api/career', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -471,7 +471,7 @@ export default function CareerPage() {
                 <div className="w-10 h-10 bg-white dark:bg-black rounded-lg flex items-center justify-center mb-4 shadow-sm border border-neutral-200 dark:border-neutral-800 group-hover:scale-110 transition-transform">
                   {feat.icon}
                 </div>
-                <h3 className="text-lg font-bold text-neutral-900 dark:text-white mb-1">{feat.title}</h3>
+                <h2 className="text-lg font-bold text-neutral-900 dark:text-white mb-1">{feat.title}</h2>
                 <p className="text-xs text-neutral-500 dark:text-neutral-400 leading-relaxed">{feat.desc}</p>
              </motion.div>
           ))}

@@ -1,9 +1,9 @@
 "use client";
 
-import React, { useState, useRef, useEffect, useCallback } from 'react';
+import React, { useState, useRef, useEffect, useCallback, lazy, Suspense } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useRouter, usePathname } from "@/shims/next-navigation";
-import { buildSystemPrompt } from '@/constants/websiteKnowledge';
+import { buildSystemPrompt, isKnownProjectSlug } from '@/constants/websiteKnowledge';
 
 import type { ChatMessage, ChatSession, UploadedFile, Reaction } from './types';
 import { streamClaude } from './services/anthropic';
@@ -12,6 +12,7 @@ import {
   deleteSession, getActiveSessionId, setActiveSessionId, generateId,
 } from './services/storage';
 import { parseResponse, buildApiHistory, getQuickReplies } from './utils/parser';
+import { fetchCallStatus, WA_NUM, type CallAvailability, type CallMode } from './services/aiCall';
 
 import ChatHeader    from './ChatHeader';
 import ChatSidebar   from './ChatSidebar';
@@ -20,14 +21,17 @@ import ProjectSlider from './ProjectSlider';
 import TypingIndicator from './TypingIndicator';
 import ChatInput     from './ChatInput';
 
-// ── Constants ────────────────────────────────────────────────────────────────
-const WA_NUM = '919868698698';
+// The call screen (and Calendly) loads only when a call is opened.
+const AiCallHost = lazy(() => import('./AiCallHost'));
 
+// ── Constants ────────────────────────────────────────────────────────────────
 const INITIAL_BOT_MSG: ChatMessage = {
   role: 'bot',
   id: 'init',
   content: "Hi! I'm **Webkik Bot** — your Webkik Services assistant. Ask me about our **services**, **projects**, **pricing**, or how to **get started!**",
 };
+
+const CALL_CHIP = '📞 Talk to AI on a call';
 
 const INIT_SUGGESTIONS = [
   'What services do you offer?',
@@ -53,6 +57,9 @@ const ChatbotWidget = () => {
   const [reactions, setReactions]     = useState<Record<string, 'like' | 'dislike'>>({});
   const [pendingFiles, setPendingFiles] = useState<UploadedFile[]>([]);
   const [showScrollBtn, setShowScrollBtn] = useState(false);
+  const [calls, setCalls]             = useState<CallAvailability>({ voice: false, video: false });
+  const [callMode, setCallMode]       = useState<CallMode | null>(null);
+  const callsChecked                  = useRef(false);
 
   const endRef           = useRef<HTMLDivElement>(null);
   const inputRef         = useRef<HTMLInputElement>(null);
@@ -92,6 +99,13 @@ const ChatbotWidget = () => {
   useEffect(() => {
     endRef.current?.scrollIntoView({ behavior: 'smooth' });
   }, [messages, isLoading]);
+
+  // ── AI calls: ask the backend once, when the chat is first opened ──────────
+  useEffect(() => {
+    if (!isOpen || callsChecked.current) return;
+    callsChecked.current = true;
+    fetchCallStatus().then(setCalls);
+  }, [isOpen]);
 
   useEffect(() => {
     if (isOpen) {
@@ -208,6 +222,9 @@ const ChatbotWidget = () => {
     setQuickReplies([]);
 
     const sid = `stream_${Date.now()}`;
+    const botId = generateId();
+    let streamed = '';
+    let botShown = false;
     firstTokenRef.current = false;
 
     try {
@@ -216,37 +233,43 @@ const ChatbotWidget = () => {
         buildApiHistory(messages),
         buildSystemPrompt(pathname),
         (delta) => {
-          const cleanDelta = delta.replace(/\[\[[\s\S]*?\]\]/g, '');
           if (!firstTokenRef.current) {
             firstTokenRef.current = true;
             setIsLoading(false);
             setStreamingId(sid);
-            if (cleanDelta) setMessages(prev => [...prev, { role: 'bot', content: cleanDelta, id: generateId() }]);
+          }
+          // Commands like [[SHOW_PROJECT:…]] arrive split across tokens: hide finished ones and any
+          // half-received one at the end, so they never flash in the bubble.
+          streamed += delta;
+          const shown = streamed.replace(/\[\[[\s\S]*?\]\]/g, '').replace(/\[\[(?:(?!\]\])[\s\S])*$|\[$/, '').trimEnd();
+          if (!shown) return;
+          if (!botShown) {
+            botShown = true;
+            setMessages(prev => [...prev, { role: 'bot', content: shown, id: botId }]);
             return;
           }
-          if (!cleanDelta) return;
-          setMessages(prev => {
-            const len = prev.length;
-            if (len > 0 && prev[len - 1].role === 'bot') {
-              const updated = [...prev] as ChatMessage[];
-              (updated[len - 1] as { role: 'bot'; content: string }).content += cleanDelta;
-              return updated;
-            }
-            return prev;
-          });
+          setMessages(prev => prev.map(m => (m.id === botId ? { ...m, content: shown } as ChatMessage : m)));
         },
       );
 
       setStreamingId(null);
-      const { reply, redirectTo, projectSlugs, formData, bookCall } = parseResponse(rawReply);
+      const parsed = parseResponse(rawReply);
+      const { redirectTo, formData, bookCall } = parsed;
+      const projectSlugs = parsed.projectSlugs.filter(isKnownProjectSlug);
+      const reply = parsed.reply || (projectSlugs.length ? 'Here are some of our projects 👇' : '');
 
       if (reply) {
-        setMessages(prev => {
-          const last = prev[prev.length - 1];
-          if (last?.role === 'bot')
-            return [...prev.slice(0, -1), { role: 'bot', content: reply, id: last.id ?? generateId() }];
-          return [...prev, { role: 'bot', content: reply, id: generateId() }];
-        });
+        setMessages(prev => botShown
+          ? prev.map(m => (m.id === botId ? { role: 'bot', content: reply, id: botId } : m))
+          : [...prev, { role: 'bot', content: reply, id: botId }]);
+      } else if (botShown) {
+        setMessages(prev => prev.filter(m => m.id !== botId));
+      }
+
+      if (!reply && !projectSlugs.length && !bookCall && !formData) {
+        addMsg({ role: 'bot', content: "Sorry, I couldn't answer that. Could you rephrase, or reach us on **WhatsApp**?" });
+        setQuickReplies(['Show projects', 'Our services', 'Contact us']);
+        return;
       }
 
       if (bookCall) {
@@ -308,8 +331,16 @@ const ChatbotWidget = () => {
     setTimeout(() => sendMessage(newText), 50);
   }, [sendMessage]);
 
+  const handleCallEnded = useCallback((mode: CallMode, secs: number, lead: { name: string } | null) => {
+    const time = `${Math.floor(secs / 60)}:${String(secs % 60).padStart(2, '0')}`;
+    addMsg({
+      role: 'bot',
+      content: `📞 AI ${mode} call ended · ${time}.${lead ? " Your details are with the Webkik team, we'll call you back soon." : ''} Anything else I can help with?`,
+    });
+  }, [addMsg]);
+
   const waLink = `https://wa.me/${WA_NUM}?text=${encodeURIComponent("Hi! I visited Webkik's website and I'd like to discuss a project.")}`;
-  const chips     = isFirstMsg ? INIT_SUGGESTIONS : quickReplies;
+  const chips     = isFirstMsg ? (calls.voice ? [CALL_CHIP, ...INIT_SUGGESTIONS] : INIT_SUGGESTIONS) : quickReplies;
   const showChips = !isLoading && !streamingId && chips.length > 0;
   const isBusy    = isLoading || !!streamingId;
 
@@ -347,6 +378,8 @@ const ChatbotWidget = () => {
               onNewChat={newChat}
               onClose={() => setIsOpen(false)}
               onClearChat={clearChat}
+              calls={calls}
+              onCall={setCallMode}
             />
 
             {/* Quick actions bar */}
@@ -424,7 +457,7 @@ const ChatbotWidget = () => {
                   className="px-3 pb-2 pt-2 flex flex-wrap gap-1.5 flex-shrink-0 border-t border-[#1a1a1a]"
                 >
                   {chips.map(s => (
-                    <button key={s} onClick={() => sendMessage(s)}
+                    <button key={s} onClick={() => (s === CALL_CHIP ? setCallMode('voice') : sendMessage(s))}
                       className="text-[11px] text-gray-400 border border-[#2a2a2a] rounded-full px-3 py-1 hover:border-gray-500 hover:text-white hover:bg-white/5 transition-all bg-[#111]">
                       {s}
                     </button>
@@ -500,6 +533,12 @@ const ChatbotWidget = () => {
         )}
       </motion.button>
       </div>
+
+      {callMode && (
+        <Suspense fallback={null}>
+          <AiCallHost mode={callMode} onClose={() => setCallMode(null)} onEnded={handleCallEnded} />
+        </Suspense>
+      )}
 
       <style>{`
         .chat-scroll{scrollbar-width:thin;scrollbar-color:#2a2a2a transparent}

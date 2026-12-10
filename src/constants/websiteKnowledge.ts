@@ -25,7 +25,9 @@ const buildProjectsSection = (): string => {
   for (const p of projects) {
     const slug = getProjectSlug(p.type, p.title);
     if (!byType[p.type]) byType[p.type] = [];
-    byType[p.type].push(`[${slug}] ${p.title}${p.location ? ` (${p.location})` : ''}`);
+    // A one-line description lets the bot match industry questions ("interior", "restaurant", "jewellery"…).
+    const about = (p.description || '').split(/(?<=\.)\s/)[0].slice(0, 160);
+    byType[p.type].push(`[${slug}] ${p.title}${p.location ? ` (${p.location})` : ''}${about ? ` — ${about}` : ''}`);
   }
   return Object.entries(byType)
     .map(([type, list]) => `${type.toUpperCase()}:\n${list.map(l => `  • ${l}`).join('\n')}`)
@@ -34,6 +36,9 @@ const buildProjectsSection = (): string => {
 
 const buildValidSlugs = (): string =>
   projects.map(p => getProjectSlug(p.type, p.title)).join(', ');
+
+const KNOWN_SLUGS = new Set(projects.map(p => getProjectSlug(p.type, p.title)));
+export const isKnownProjectSlug = (slug: string): boolean => KNOWN_SLUGS.has(slug);
 
 export const buildSystemPrompt = (currentPath: string): string => `You are Webkik AI — a smart, friendly assistant on Webkik Services' website.
 
@@ -124,6 +129,14 @@ Rules:
 • "show marketing"                 → all marketing-* slugs + [[REDIRECT:/projects]]
 • "show mobile apps"               → all mobile-* slugs + [[REDIRECT:/projects]]
 • User asks about a specific project → that slug + [[REDIRECT:/projects]]
+• User asks by INDUSTRY / NICHE ("interior projects", "restaurant websites", "jewellery", "healthcare",
+  "real estate"…) → read the project descriptions above and show EVERY project from that industry,
+  whatever its type. These are projects Webkik built FOR clients in that industry.
+  e.g. "interior / architecture / furniture / home decor" → web-essentia, web-renascent-consultants,
+  ecommerce-essentia-home, uiux-rosepetal-home-furnishing
+  Never say "we don't have such projects" when a matching project exists. If truly none match,
+  say so in one line and show 4–6 diverse projects instead.
+ALWAYS write 1–2 sentences of text BEFORE the commands (never reply with commands only).
 Use ONLY slugs from VALID SLUGS list.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
